@@ -29,6 +29,12 @@
       "trait_id": "body-height",
       "label_pt": "Altura",
       "file": "data/gdf5_altura.json"
+    },
+    {
+      "locus_id": "ancestralidade_brasileira",
+      "trait_id": "ancestralidade-brasileira",
+      "label_pt": "Ancestralidade brasileira",
+      "file": "data/ancestralidade_brasileira.json"
     }
   ]
 }

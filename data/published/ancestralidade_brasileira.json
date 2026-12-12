@@ -1,0 +1,211 @@
+{
+  "schema_version": "0.2.0",
+  "project": "Genoma Espacial",
+  "subtitle_pt": "Atlas visual do território do DNA humano",
+  "locus_id": "ancestralidade_brasileira",
+  "kind": "ancestry",
+  "trait": {
+    "id": "ancestralidade-brasileira",
+    "label_pt": "Ancestralidade brasileira",
+    "status": "Fase 5B — o genoma admisto que explica as outras fichas"
+  },
+  "assembly": "GRCh38",
+  "coord_system": "1-based-inclusive",
+  "generated_at_utc": "2026-12-12T23:34:30.936107+00:00",
+  "genes": {},
+  "cross_checks": [],
+  "variants": [],
+  "gwas": null,
+  "ancestry_estimates": [
+    {
+      "label_pt": "DNA do Brasil (Science, 2025) — 2.723 genomas, cinco regiões",
+      "note_pt": "Média nacional do maior sequenciamento brasileiro até aqui; cada pessoa varia muito em torno dela.",
+      "components": [
+        {
+          "label_pt": "Europeia",
+          "percent": 59
+        },
+        {
+          "label_pt": "Africana",
+          "percent": 27
+        },
+        {
+          "label_pt": "Indígena",
+          "percent": 13
+        }
+      ]
+    },
+    {
+      "label_pt": "Idosos de São Paulo (SABE/ABraOM, 2022) — a amostra das barras verdes",
+      "note_pt": "São Paulo recebeu imigração europeia e asiática intensa; por isso difere da média nacional. É esta amostra, não o país, que aparece nas outras fichas.",
+      "components": [
+        {
+          "label_pt": "Europeia",
+          "percent": 72.6
+        },
+        {
+          "label_pt": "Africana",
+          "percent": 17.8
+        },
+        {
+          "label_pt": "Indígena",
+          "percent": 6.7
+        },
+        {
+          "label_pt": "Leste-asiática",
+          "percent": 2.8
+        }
+      ]
+    }
+  ],
+  "claims": [
+    {
+      "claim_id": "tres-raizes",
+      "section": "onde_atua",
+      "layer": 1,
+      "text_pt": "O genoma brasileiro médio mistura três raízes principais — europeia, africana e indígena — em proporções que variam por região e, sobretudo, de pessoa para pessoa.",
+      "evidence": [
+        {
+          "id_type": "DOI",
+          "identifier": "10.1126/science.adl3564",
+          "title": "Admixture’s impact on Brazilian population evolution and health",
+          "journal": "Science",
+          "pubdate": "2025",
+          "url": "https://doi.org/10.1126/science.adl3564",
+          "verified_via": "Crossref REST (título conferido)",
+          "verified_at_utc": "2026-12-12T23:34:32.102700+00:00"
+        }
+      ]
+    },
+    {
+      "claim_id": "linhagens-assimetricas",
+      "section": "como_funciona",
+      "layer": 2,
+      "text_pt": "As linhagens contam uma história assimétrica e violenta: os cromossomos Y (linhagem paterna) são majoritariamente europeus, enquanto o DNA mitocondrial (linhagem materna) é majoritariamente africano e indígena — assinatura de séculos de colonização e escravidão.",
+      "evidence": [
+        {
+          "id_type": "DOI",
+          "identifier": "10.1126/science.adl3564",
+          "title": "Admixture’s impact on Brazilian population evolution and health",
+          "journal": "Science",
+          "pubdate": "2025",
+          "url": "https://doi.org/10.1126/science.adl3564",
+          "verified_via": "Crossref REST (título conferido)",
+          "verified_at_utc": "2026-12-12T23:34:33.234768+00:00"
+        }
+      ]
+    },
+    {
+      "claim_id": "cor-nao-preve",
+      "section": "como_funciona",
+      "layer": 1,
+      "text_pt": "No Brasil, cor autodeclarada não prevê ancestralidade genômica, nem o contrário: dentro de cada categoria de cor há uma dispersão enorme, e irmãos podem se declarar de cores diferentes.",
+      "evidence": [
+        {
+          "id_type": "PMID",
+          "identifier": "21359226",
+          "title": "The genomic ancestry of individuals from different geographical regions of Brazil is more uniform than expected.",
+          "journal": "PloS one",
+          "pubdate": "2011 Feb 16",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/21359226/",
+          "verified_via": "NCBI PubMed E-utilities esummary (título conferido)",
+          "verified_at_utc": "2026-12-12T23:34:37.009812+00:00"
+        }
+      ]
+    },
+    {
+      "claim_id": "amostra-sabe",
+      "section": "o_que_nao_vemos",
+      "layer": 2,
+      "text_pt": "A barra verde das outras fichas vem de 1.171 idosos paulistanos sequenciados por completo. É dado brasileiro de verdade, mas de uma cidade e de uma geração — o Norte e o Nordeste, por exemplo, têm proporções diferentes.",
+      "evidence": [
+        {
+          "id_type": "DOI",
+          "identifier": "10.1038/s41467-022-28648-3",
+          "title": "Whole-genome sequencing of 1,171 elderly admixed individuals from Brazil",
+          "journal": "Nature Communications",
+          "pubdate": "2022",
+          "url": "https://doi.org/10.1038/s41467-022-28648-3",
+          "verified_via": "Crossref REST (título conferido)",
+          "verified_at_utc": "2026-12-12T23:34:34.803907+00:00"
+        }
+      ]
+    },
+    {
+      "claim_id": "exemplos-vivos",
+      "section": "o_que_nao_vemos",
+      "layer": 1,
+      "text_pt": "É essa mistura que explica as outras fichas: a versão dos olhos azuis a 26,9% e a lactase europeia a 25,4% nos idosos paulistanos são ecos da raiz europeia; as soluções africanas da lactase não aparecerem na amostra mostra como povos específicos ainda estão mal representados nos bancos.",
+      "evidence": [
+        {
+          "id_type": "DOI",
+          "identifier": "10.1038/s41467-022-28648-3",
+          "title": "Whole-genome sequencing of 1,171 elderly admixed individuals from Brazil",
+          "journal": "Nature Communications",
+          "pubdate": "2022",
+          "url": "https://doi.org/10.1038/s41467-022-28648-3",
+          "verified_via": "Crossref REST (título conferido)",
+          "verified_at_utc": "2026-12-12T23:34:35.880332+00:00"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "provenance_id": "ancestralidade_brasileira-crossref-science.adl3564",
+      "database": "Crossref REST",
+      "query_url": "https://api.crossref.org/works/10.1126%2Fscience.adl3564",
+      "retrieved_at_utc": "2026-12-12T23:34:32.101846+00:00",
+      "response_sha256": "f9e3ab0d09c4cd3c7979ef2338665d1cb7f7f1c05e195d63c3a846e2471cedb0",
+      "raw_file": "data/raw/ancestralidade_brasileira-crossref-science.adl3564.json",
+      "database_version": "metadados bibliográficos; sem republicar resumos",
+      "assembly": "GRCh38",
+      "method": "GET"
+    },
+    {
+      "provenance_id": "ancestralidade_brasileira-crossref-science.adl3564",
+      "database": "Crossref REST",
+      "query_url": "https://api.crossref.org/works/10.1126%2Fscience.adl3564",
+      "retrieved_at_utc": "2026-12-12T23:34:33.234024+00:00",
+      "response_sha256": "f9e3ab0d09c4cd3c7979ef2338665d1cb7f7f1c05e195d63c3a846e2471cedb0",
+      "raw_file": "data/raw/ancestralidade_brasileira-crossref-science.adl3564.json",
+      "database_version": "metadados bibliográficos; sem republicar resumos",
+      "assembly": "GRCh38",
+      "method": "GET"
+    },
+    {
+      "provenance_id": "ancestralidade_brasileira-crossref-s41467-022-28648-3",
+      "database": "Crossref REST",
+      "query_url": "https://api.crossref.org/works/10.1038%2Fs41467-022-28648-3",
+      "retrieved_at_utc": "2026-12-12T23:34:34.803124+00:00",
+      "response_sha256": "b9bf0900505a5b77f865983d1f3a7f5bd74bd4fa96f770b53da4fcb1d374ba13",
+      "raw_file": "data/raw/ancestralidade_brasileira-crossref-s41467-022-28648-3.json",
+      "database_version": "metadados bibliográficos; sem republicar resumos",
+      "assembly": "GRCh38",
+      "method": "GET"
+    },
+    {
+      "provenance_id": "ancestralidade_brasileira-crossref-s41467-022-28648-3",
+      "database": "Crossref REST",
+      "query_url": "https://api.crossref.org/works/10.1038%2Fs41467-022-28648-3",
+      "retrieved_at_utc": "2026-12-12T23:34:35.879516+00:00",
+      "response_sha256": "b9bf0900505a5b77f865983d1f3a7f5bd74bd4fa96f770b53da4fcb1d374ba13",
+      "raw_file": "data/raw/ancestralidade_brasileira-crossref-s41467-022-28648-3.json",
+      "database_version": "metadados bibliográficos; sem republicar resumos",
+      "assembly": "GRCh38",
+      "method": "GET"
+    },
+    {
+      "provenance_id": "ancestralidade_brasileira-pubmed-claims",
+      "database": "NCBI PubMed E-utilities",
+      "query_url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esummary.fcgi?db=pubmed&id=21359226&retmode=json&tool=genoma_espacial",
+      "retrieved_at_utc": "2026-12-12T23:34:37.009544+00:00",
+      "response_sha256": "ed6039196b715a290c6188bc8d20d077ef07d7c6c458f25a293accb8867929b8",
+      "raw_file": "data/raw/ancestralidade_brasileira-pubmed-claims.json",
+      "database_version": "metadados bibliográficos; sem republicar resumos",
+      "assembly": "GRCh38",
+      "method": "GET"
+    }
+  ],
+  "disclaimer_pt": "Atlas educacional — não é ferramenta diagnóstica nem orientação médica."
+}
