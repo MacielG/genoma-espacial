@@ -200,25 +200,162 @@ def cross_check(ensembl, ncbi, ucsc):
     return checks
 
 
+
+POPULATION_LABELS_PT = {
+    "gnomADg:fin": "Finlandeses",
+    "gnomADg:nfe": "Europeus não finlandeses",
+    "gnomADg:ami": "Amish",
+    "gnomADg:asj": "Judeus asquenazes",
+    "gnomADg:amr": "Latino-americanos (amostra admista)",
+    "gnomADg:remaining": "Outros grupos",
+    "gnomADg:mid": "Oriente Médio",
+    "gnomADg:afr": "Africanos",
+    "gnomADg:sas": "Sul-asiáticos",
+    "gnomADg:eas": "Leste-asiáticos",
+}
+
+
+def collect_variant():
+    """Variante do interruptor: posição, alelos e frequências por ancestralidade."""
+    variant_id = CONFIG["variant_id"]
+    url = (f"https://rest.ensembl.org/variation/human/{variant_id}"
+           "?content-type=application/json;pops=1")
+    body = fetch_json(f"ensembl-variation-{variant_id}", "Ensembl REST", url)
+    mappings = [m for m in body.get("mappings", [])
+                if m.get("assembly_name") == ASSEMBLY and m.get("coord_system") == "chromosome"]
+    if len(mappings) != 1:
+        raise SystemExit(f"Variante {variant_id}: {len(mappings)} mapeamentos primários")
+    m = mappings[0]
+    frequencies = []
+    by_population = {}
+    for pop in body.get("populations", []):
+        if pop["population"] in POPULATION_LABELS_PT:
+            by_population.setdefault(pop["population"], {})[pop["allele"]] = pop["frequency"]
+    for code, label in POPULATION_LABELS_PT.items():
+        alleles = by_population.get(code)
+        if alleles:
+            frequencies.append({
+                "population_code": code,
+                "population_label_pt": label,
+                "allele_frequencies": alleles,
+                # G na fita de referência do GRCh38 = C na fita oposta,
+                # a letra citada em parte da literatura clássica.
+                "blue_associated_allele_frequency": alleles.get("G"),
+            })
+    frequencies.sort(key=lambda f: -(f["blue_associated_allele_frequency"] or 0))
+    return {
+        "variant_id": variant_id,
+        "chromosome": str(m["seq_region_name"]),
+        "position_1based": m["start"],
+        "allele_string_reference_strand": m["allele_string"],
+        "ancestral_allele": m.get("ancestral_allele"),
+        "blue_associated_allele_reference_strand": "G",
+        "blue_associated_allele_opposite_strand": "C",
+        "most_severe_consequence": body.get("most_severe_consequence"),
+        "frequencies_by_ancestry": frequencies,
+        "frequency_source_note_pt": "Frequências gnomAD (genomas) servidas pelo Ensembl; "
+                                    "rótulos de ancestralidade são os do gnomAD, traduzidos.",
+    }
+
+
+def collect_gwas():
+    """Camada poligênica: associações do GWAS Catalog para a característica."""
+    trait = CONFIG["gwas_trait"]
+    base = ("https://www.ebi.ac.uk/gwas/rest/api/v2/associations?efo_trait="
+            + urllib.parse.quote(trait))
+    rows, page = [], 0
+    while True:
+        body = fetch_json(f"gwas-associations-p{page}", "GWAS Catalog REST v2",
+                          f"{base}&size=100&page={page}",
+                          version="GWAS Catalog, trait EFO eye colour measurement")
+        batch = body.get("_embedded", {}).get("associations", [])
+        rows.extend(batch)
+        if page + 1 >= body["page"]["totalPages"]:
+            total = body["page"]["totalElements"]
+            break
+        page += 1
+    from collections import Counter
+    genes = Counter(g for r in rows for g in r.get("mapped_genes", []))
+    chroms = Counter(r["locations"][0].split(":")[0] for r in rows if r.get("locations"))
+    reported = Counter(tuple(r.get("reported_trait", [])) for r in rows)
+    return {
+        "trait_query": trait,
+        "association_count": total,
+        "study_count": len({r["accession_id"] for r in rows}),
+        "distinct_mapped_genes": len(genes),
+        "chromosomes_with_associations": sorted(
+            chroms, key=lambda c: (len(c), c)),
+        "top_mapped_genes": [{"gene": g, "associations": n}
+                             for g, n in genes.most_common(8)],
+        "reported_traits": [{"trait": list(k), "associations": n}
+                            for k, n in reported.most_common()],
+        "note_pt": "Associações curadas pelo GWAS Catalog sob o termo de ontologia "
+                   "'eye colour measurement', que reúne medidas diferentes de cor "
+                   "da íris (e até de retina). Contagem de associações não é "
+                   "contagem de causas: GWAS aponta o quarteirão, não o culpado.",
+    }
+
+
+def verify_claims():
+    """Toda afirmação precisa de PMID cujo título confere no PubMed."""
+    claims = json.loads(json.dumps(CONFIG.get("claims", [])))
+    pmids = sorted({ev["identifier"] for c in claims for ev in c["evidence"]
+                    if ev["id_type"] == "PMID"})
+    if not pmids:
+        return claims
+    q = urllib.parse.urlencode({"db": "pubmed", "id": ",".join(pmids),
+                                "retmode": "json", "tool": "genoma_espacial"})
+    url = f"https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esummary.fcgi?{q}"
+    body = fetch_json("pubmed-claims", "NCBI PubMed E-utilities", url,
+                      version="metadados bibliográficos; sem republicar resumos")
+    now = datetime.now(timezone.utc).isoformat()
+    for claim in claims:
+        for ev in claim["evidence"]:
+            if ev["id_type"] != "PMID":
+                continue
+            record = body["result"].get(ev["identifier"])
+            if not record or not record.get("title"):
+                raise SystemExit(f"PMID {ev['identifier']} não encontrado no PubMed")
+            expected = ev.pop("expected_title_contains", "")
+            if expected.lower() not in record["title"].lower():
+                raise SystemExit(
+                    f"PMID {ev['identifier']}: título não confere "
+                    f"({record['title']!r} sem {expected!r})")
+            ev.update({
+                "title": record["title"],
+                "journal": record.get("fulljournalname"),
+                "pubdate": record.get("pubdate"),
+                "url": f"https://pubmed.ncbi.nlm.nih.gov/{ev['identifier']}/",
+                "verified_via": "NCBI PubMed E-utilities esummary (título conferido)",
+                "verified_at_utc": now,
+            })
+    return claims
+
+
 def main():
     ensembl = collect_ensembl()
     ncbi = collect_ncbi()
     check_identity_xrefs(ensembl, ncbi)
     ucsc = collect_ucsc(ensembl)
+    variant = collect_variant()
+    gwas = collect_gwas()
+    claims = verify_claims()
     doc = {
         "schema_version": "0.1.0",
         "project": "Genoma Espacial",
         "subtitle_pt": "Atlas visual do território do DNA humano",
         "locus_id": CONFIG["locus_id"],
         "trait": {"id": CONFIG["trait_id"], "label_pt": CONFIG["trait_label_pt"],
-                  "status": "fase-0-teste"},
+                  "status": "fase-1-mvp"},
         "assembly": ASSEMBLY,
         "coord_system": "1-based-inclusive",
         "generated_at_utc": datetime.now(timezone.utc).isoformat(),
         "genes": {s: {"ensembl": ensembl[s], "ncbi": ncbi[s], "ucsc_ncbi_refseq": ucsc[s]}
                   for s in SYMBOLS},
         "cross_checks": cross_check(ensembl, ncbi, ucsc),
-        "claims": CONFIG.get("claims", []),
+        "variant": variant,
+        "gwas": gwas,
+        "claims": claims,
         "sources": SOURCES,
         "disclaimer_pt": "Atlas educacional — não é ferramenta diagnóstica nem orientação médica.",
     }

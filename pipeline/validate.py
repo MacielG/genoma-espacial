@@ -61,6 +61,18 @@ def validate_doc(path):
         if not (check.get("same_chromosome") and check.get("same_strand")
                 and check.get("intervals_overlap")):
             errors.append(f"cruzamento falho: {check.get('symbol')}")
+    variant = doc.get("variant") or {}
+    if not variant.get("variant_id") or not isinstance(variant.get("position_1based"), int):
+        errors.append("variante do interruptor ausente ou sem posição")
+    for freq in variant.get("frequencies_by_ancestry") or []:
+        value = freq.get("blue_associated_allele_frequency")
+        if not isinstance(value, (int, float)) or not 0 <= value <= 1:
+            errors.append(f"frequência inválida: {freq.get('population_code')}")
+    if len(variant.get("frequencies_by_ancestry") or []) < 5:
+        errors.append("frequências por ancestralidade insuficientes")
+    gwas = doc.get("gwas") or {}
+    if not (gwas.get("association_count", 0) > 0 and gwas.get("distinct_mapped_genes", 0) > 0):
+        errors.append("camada GWAS ausente ou vazia")
     for claim in doc.get("claims") or []:
         evidence = claim.get("evidence") or []
         ok = any(
