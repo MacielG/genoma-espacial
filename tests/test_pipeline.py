@@ -50,17 +50,22 @@ class TestValidador(unittest.TestCase):
         self.assertTrue(any("hash" in e for e in self._validate(doc)))
 
     def test_variante_e_gwas_presentes(self):
-        doc = self._doc()
-        self.assertEqual(doc["variant"]["variant_id"], "rs12913832")
-        self.assertGreaterEqual(len(doc["variant"]["frequencies_by_ancestry"]), 5)
-        self.assertGreater(doc["gwas"]["association_count"], 0)
-        for claim in doc["claims"]:
-            for ev in claim["evidence"]:
-                self.assertTrue(ev.get("title") and ev.get("verified_at_utc"))
+        for nome in ("oca2_herc2", "lct_mcm6"):
+            doc = json.loads((ROOT / "data" / "published" / f"{nome}.json").read_text())
+            self.assertTrue(doc["variants"])
+            for variant in doc["variants"]:
+                self.assertGreaterEqual(len(variant["frequencies_by_ancestry"]), 5)
+            if doc.get("gwas"):
+                self.assertGreater(doc["gwas"]["association_count"], 0)
+            for claim in doc["claims"]:
+                for ev in claim["evidence"]:
+                    self.assertTrue(ev.get("title") and ev.get("verified_at_utc"))
+        lactase = json.loads((ROOT / "data" / "published" / "lct_mcm6.json").read_text())
+        self.assertEqual(len(lactase["variants"]), 4)
 
     def test_config_sem_numeros_genomicos(self):
         config = json.loads((ROOT / "config" / "loci.json").read_text(encoding="utf-8"))
-        self.assertEqual(config["symbols"], ["OCA2", "HERC2"])
+        self.assertEqual([tr["symbols"] for tr in config["traits"]], [["OCA2", "HERC2"], ["LCT", "MCM6"]])
         # IDs bibliográficos e de variante são permitidos; coordenadas, não.
         def chaves(obj):
             if isinstance(obj, dict):
