@@ -275,7 +275,7 @@ def collect_gwas():
     while True:
         body = fetch_json(f"{CURRENT['locus_id']}-gwas-associations-p{page}", "GWAS Catalog REST v2",
                           f"{base}&size=100&page={page}",
-                          version="GWAS Catalog, trait EFO eye colour measurement")
+                          version=f"GWAS Catalog, termo de ontologia {trait}")
         batch = body.get("_embedded", {}).get("associations", [])
         rows.extend(batch)
         if page + 1 >= body["page"]["totalPages"]:
@@ -297,10 +297,9 @@ def collect_gwas():
                              for g, n in genes.most_common(8)],
         "reported_traits": [{"trait": list(k), "associations": n}
                             for k, n in reported.most_common()],
-        "note_pt": "Associações curadas pelo GWAS Catalog sob o termo de ontologia "
-                   "'eye colour measurement', que reúne medidas diferentes de cor "
-                   "da íris (e até de retina). Contagem de associações não é "
-                   "contagem de causas: GWAS aponta o quarteirão, não o culpado.",
+        "note_pt": f"Associações curadas pelo GWAS Catalog sob o termo de ontologia "
+                   f"'{trait}'. Contagem de associações não é contagem de causas: "
+                   "GWAS aponta o quarteirão, não o culpado.",
     }
 
 
