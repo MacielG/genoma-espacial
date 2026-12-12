@@ -4,7 +4,7 @@ Para todos: um explorador visual, em português e gratuito,
 que responde por característica **onde atua**, **como funciona** e **o que ainda não vemos**.
 
 - Público: todos, em camadas de profundidade na mesma página (chegando / indo além / técnica).
-- MVP (Fase 1, no ar): cor dos olhos (OCA2/HERC2) com o interruptor rs12913832, frequências por ancestralidade, camada poligênica do GWAS Catalog e afirmações com PMID verificado no PubMed. Fase 2 (no ar): persistência da lactase (LCT/MCM6) com quatro soluções convergentes — europeia, Oriente Médio, leste-africana e etíope/sudanesa — e seletor de características no site. Fase 3 (no ar): coentro com gosto de sabão (OR6A2) e cerume seco/molhado (ABCC11). Depois: altura.
+- MVP (Fase 1, no ar): cor dos olhos (OCA2/HERC2) com o interruptor rs12913832, frequências por ancestralidade, camada poligênica do GWAS Catalog e afirmações com PMID verificado no PubMed. Fase 2 (no ar): persistência da lactase (LCT/MCM6) com quatro soluções convergentes — europeia, Oriente Médio, leste-africana e etíope/sudanesa — e seletor de características no site. Fase 3 (no ar): coentro com gosto de sabão (OR6A2) e cerume seco/molhado (ABCC11). Fase 4 (no ar): altura (GDF5 exemplar + mapa Manhattan traduzido do GWAS Catalog).
 - Núcleo matemático: regressão mede, grafo estrutura, projeção desenha.
 - Custo: R$ 0 (GitHub Actions + GitHub Pages, dados públicos).
 
