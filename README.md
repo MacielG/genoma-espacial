@@ -4,7 +4,7 @@ Para todos: um explorador visual, em português e gratuito,
 que responde por característica **onde atua**, **como funciona** e **o que ainda não vemos**.
 
 - Público: todos, em camadas de profundidade na mesma página (chegando / indo além / técnica).
-- MVP: cor dos olhos (OCA2/HERC2). Depois: persistência da lactase, coentro/cerume, altura.
+- MVP (Fase 1, no ar): cor dos olhos (OCA2/HERC2) com o interruptor rs12913832, frequências por ancestralidade, camada poligênica do GWAS Catalog e afirmações com PMID verificado no PubMed. Depois: persistência da lactase, coentro/cerume, altura.
 - Núcleo matemático: regressão mede, grafo estrutura, projeção desenha.
 - Custo: R$ 0 (GitHub Actions + GitHub Pages, dados públicos).
 
@@ -20,7 +20,7 @@ que responde por característica **onde atua**, **como funciona** e **o que aind
 ## Estrutura
 
 - `config/loci.json` — apenas símbolos e metadados de consulta; zero números genômicos.
-- `pipeline/collect.py` — coleta Ensembl + NCBI Datasets v2 + UCSC (só biblioteca padrão), salva brutos em `data/raw/` e gera `data/published/*.json`.
+- `pipeline/collect.py` — coleta Ensembl + NCBI Datasets v2 + UCSC + GWAS Catalog v2 e verifica PMIDs no PubMed (só biblioteca padrão), salva brutos em `data/raw/` e gera `data/published/*.json`.
 - `pipeline/validate.py` — validador que reprova publicação fora das blindagens.
 - `schema/trait.schema.json` — schema da ficha de característica.
 - `data/published/oca2_herc2.json` — ficha da Fase 0 (gerada, não editar à mão).
