@@ -235,6 +235,158 @@
           ]
         }
       ]
+    },
+    {
+      "locus_id": "or6a2_coentro",
+      "trait_id": "cilantro-soap",
+      "trait_label_pt": "Coentro com gosto de sabão",
+      "status": "fase-3",
+      "symbols": [
+        "OR6A2",
+        "OR10A2"
+      ],
+      "species": "homo_sapiens",
+      "assembly": "GRCh38",
+      "gwas_trait": null,
+      "variants": [
+        {
+          "variant_id": "rs72921001",
+          "label_pt": "Interruptor do cheiro de sabão",
+          "origin_label_pt": "associada a sentir sabão no coentro",
+          "associated_allele_reference_strand": "C",
+          "associated_allele_opposite_strand": "G"
+        }
+      ],
+      "claims": [
+        {
+          "claim_id": "bairro-dos-receptores",
+          "section": "onde_atua",
+          "layer": 1,
+          "text_pt": "O endereço fica num bairro de receptores de cheiro no cromossomo 11. O candidato principal é o OR6A2, um receptor especializado justamente nos aldeídos que dão o cheiro característico do coentro.",
+          "evidence": [
+            {
+              "id_type": "DOI",
+              "identifier": "10.1186/2044-7248-1-22",
+              "expected_title_contains": "olfactory receptor genes influences cilantro"
+            }
+          ]
+        },
+        {
+          "claim_id": "aldeidos-sao-o-sabao",
+          "section": "como_funciona",
+          "layer": 1,
+          "text_pt": "O gosto de sabão vem de aldeídos da folha, moléculas também presentes em sabões e perfumes. Quem tem o receptor mais sensível a eles percebe a nota de sabão que os outros nem notam.",
+          "evidence": [
+            {
+              "id_type": "DOI",
+              "identifier": "10.1186/2044-7248-1-22",
+              "expected_title_contains": "cilantro preference"
+            }
+          ]
+        },
+        {
+          "claim_id": "efeito-pequeno",
+          "section": "o_que_nao_vemos",
+          "layer": 1,
+          "text_pt": "Contra-exemplo para guardar: aqui o interruptor explica pouco. A herdabilidade capturada por variantes comuns foi baixa no estudo, então cultura, exposição e hábito pesam muito — muita gente aprende a gostar de coentro.",
+          "evidence": [
+            {
+              "id_type": "DOI",
+              "identifier": "10.1186/2044-7248-1-22",
+              "expected_title_contains": "cilantro preference"
+            }
+          ]
+        },
+        {
+          "claim_id": "estudo-europeu",
+          "section": "o_que_nao_vemos",
+          "layer": 2,
+          "text_pt": "O estudo foi feito em pessoas de ancestralidade europeia. Se o mesmo endereço explica o fenômeno em outros povos — onde o coentro é comida de todo dia — ainda é pergunta aberta.",
+          "evidence": [
+            {
+              "id_type": "DOI",
+              "identifier": "10.1186/2044-7248-1-22",
+              "expected_title_contains": "cilantro preference"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "locus_id": "abcc11_cerume",
+      "trait_id": "earwax-type",
+      "trait_label_pt": "Cerume seco ou molhado",
+      "status": "fase-3",
+      "symbols": [
+        "ABCC11",
+        "LONP2"
+      ],
+      "species": "homo_sapiens",
+      "assembly": "GRCh38",
+      "gwas_trait": null,
+      "variants": [
+        {
+          "variant_id": "rs17822931",
+          "label_pt": "Interruptor do cerume seco",
+          "origin_label_pt": "duas cópias = cerume seco",
+          "associated_allele_reference_strand": "T",
+          "associated_allele_opposite_strand": "A"
+        }
+      ],
+      "claims": [
+        {
+          "claim_id": "um-transportador-decide",
+          "section": "onde_atua",
+          "layer": 1,
+          "text_pt": "Aqui um único endereço decide quase tudo: uma troca dentro do ABCC11, um transportador que bombeia substâncias para fora das células das glândulas do ouvido.",
+          "evidence": [
+            {
+              "id_type": "PMID",
+              "identifier": "16444273",
+              "expected_title_contains": "determinant of human earwax type"
+            }
+          ]
+        },
+        {
+          "claim_id": "recessivo-seco",
+          "section": "como_funciona",
+          "layer": 1,
+          "text_pt": "Cerume seco é recessivo: só aparece com duas cópias da versão alterada, que reduz a atividade do transportador. Com uma cópia só, o cerume continua molhado.",
+          "evidence": [
+            {
+              "id_type": "PMID",
+              "identifier": "16444273",
+              "expected_title_contains": "earwax type"
+            }
+          ]
+        },
+        {
+          "claim_id": "mesmo-interruptor-odor",
+          "section": "o_que_nao_vemos",
+          "layer": 1,
+          "text_pt": "O mesmo interruptor aparece em outro lugar do corpo: a versão do cerume molhado é a que permite formar o odor das axilas. Quem tem cerume seco tende a ter bem menos odor corporal.",
+          "evidence": [
+            {
+              "id_type": "PMID",
+              "identifier": "19710689",
+              "expected_title_contains": "axillary odor"
+            }
+          ]
+        },
+        {
+          "claim_id": "gradiente-geografico",
+          "section": "o_que_nao_vemos",
+          "layer": 2,
+          "text_pt": "A versão seca é mais frequente no Leste Asiático e diminui em gradiente pelo mundo — as frequências abaixo mostram o mapa. A leitura dos autores é que ela surgiu no nordeste da Ásia e se espalhou dali.",
+          "evidence": [
+            {
+              "id_type": "PMID",
+              "identifier": "16444273",
+              "expected_title_contains": "earwax type"
+            }
+          ]
+        }
+      ]
     }
   ]
 }
