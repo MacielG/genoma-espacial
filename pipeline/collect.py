@@ -515,6 +515,26 @@ def collect_trait(trait):
     global SOURCES
     CURRENT.clear(); CURRENT.update(trait)
     SOURCES = []
+    if trait.get("kind") == "ancestry":
+        doc = {
+            "schema_version": "0.2.0", "project": "Genoma Espacial",
+            "subtitle_pt": "Atlas visual do território do DNA humano",
+            "locus_id": trait["locus_id"], "kind": "ancestry",
+            "trait": {"id": trait["trait_id"], "label_pt": trait["trait_label_pt"],
+                      "status": trait.get("status", "")},
+            "assembly": ASSEMBLY, "coord_system": "1-based-inclusive",
+            "generated_at_utc": datetime.now(timezone.utc).isoformat(),
+            "genes": {}, "cross_checks": [], "variants": [], "gwas": None,
+            "ancestry_estimates": trait.get("ancestry_estimates", []),
+            "claims": verify_claims(), "sources": SOURCES,
+            "disclaimer_pt": "Atlas educacional — não é ferramenta diagnóstica nem orientação médica.",
+        }
+        OUT_DIR.mkdir(parents=True, exist_ok=True)
+        out = OUT_DIR / f"{trait['locus_id']}.json"
+        out.write_text(json.dumps(doc, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+        print(f"OK: {out.relative_to(ROOT)} gerado com {len(SOURCES)} fontes auditadas.")
+        return {"locus_id": trait["locus_id"], "trait_id": trait["trait_id"],
+                "label_pt": trait["trait_label_pt"], "file": f"data/{trait['locus_id']}.json"}
     ensembl = collect_ensembl()
     ncbi = collect_ncbi()
     check_identity_xrefs(ensembl, ncbi)

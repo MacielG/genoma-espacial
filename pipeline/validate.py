@@ -44,7 +44,8 @@ def validate_doc(path):
             errors.append(f"payload bruto ausente: {src.get('raw_file')}")
         elif hashlib.sha256(raw.read_bytes()).hexdigest() != src.get("response_sha256"):
             errors.append(f"hash não confere: {src.get('raw_file')}")
-    for required in ("Ensembl", "NCBI", "UCSC"):
+    required_dbs = ("NCBI",) if doc.get("kind") == "ancestry" else ("Ensembl", "NCBI", "UCSC")
+    for required in required_dbs:
         if required not in databases:
             errors.append(f"fonte obrigatória ausente: {required}")
     for symbol, gene in (doc.get("genes") or {}).items():
@@ -62,7 +63,14 @@ def validate_doc(path):
                 and check.get("intervals_overlap")):
             errors.append(f"cruzamento falho: {check.get('symbol')}")
     variants = doc.get("variants") or []
-    if not variants:
+    if doc.get("kind") == "ancestry":
+        if not doc.get("ancestry_estimates"):
+            errors.append("ficha de ancestralidade sem estimativas")
+        for est in doc.get("ancestry_estimates") or []:
+            total = sum(c.get("percent", 0) for c in est.get("components") or [])
+            if not (95 <= total <= 105):
+                errors.append(f"estimativa não soma ~100%: {est.get('label_pt')} = {total}")
+    elif not variants:
         errors.append("nenhuma variante do interruptor")
     for variant in variants:
         if not variant.get("variant_id") or not isinstance(variant.get("position_1based"), int):
