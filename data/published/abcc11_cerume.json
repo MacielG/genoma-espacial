@@ -1,0 +1,565 @@
+{
+  "schema_version": "0.2.0",
+  "project": "Genoma Espacial",
+  "subtitle_pt": "Atlas visual do território do DNA humano",
+  "locus_id": "abcc11_cerume",
+  "trait": {
+    "id": "earwax-type",
+    "label_pt": "Cerume seco ou molhado",
+    "status": "fase-3"
+  },
+  "assembly": "GRCh38",
+  "coord_system": "1-based-inclusive",
+  "generated_at_utc": "2026-12-12T20:45:26.791877+00:00",
+  "genes": {
+    "ABCC11": {
+      "ensembl": {
+        "ensembl_id": "ENSG00000121270",
+        "display_name": "ABCC11",
+        "biotype": "protein_coding",
+        "description": "ATP binding cassette subfamily C member 11 [Source:HGNC Symbol;Acc:HGNC:14639]",
+        "chromosome": "16",
+        "start_1based_inclusive": 48165773,
+        "end_1based_inclusive": 48247568,
+        "strand": -1,
+        "assembly": "GRCh38"
+      },
+      "ncbi": {
+        "ncbi_gene_id": "85320",
+        "name": "ABCC11",
+        "description": "ATP binding cassette subfamily C member 11",
+        "chromosome": "16",
+        "chromosome_accession": "NC_000016.10",
+        "start_1based_inclusive": 48164819,
+        "end_1based_inclusive": 48247539,
+        "strand": -1,
+        "ensembl_gene_ids": [
+          "ENSG00000121270"
+        ],
+        "annotation_name": "GCF_000001405.40-RS_2026_11",
+        "annotation_release_date": "2026-11-07",
+        "assembly_name": "GRCh38.p14"
+      },
+      "ucsc_ncbi_refseq": {
+        "transcript_count": 15,
+        "transcripts": [
+          {
+            "transcript": "XR_007064925.1",
+            "chrom": "chr16",
+            "start_1based_inclusive": 48164819,
+            "end_1based_inclusive": 48244588,
+            "strand": "-"
+          },
+          {
+            "transcript": "XM_011523398.4",
+            "chrom": "chr16",
+            "start_1based_inclusive": 48165773,
+            "end_1based_inclusive": 48204569,
+            "strand": "-"
+          },
+          {
+            "transcript": "XM_017023802.3",
+            "chrom": "chr16",
+            "start_1based_inclusive": 48165773,
+            "end_1based_inclusive": 48216086,
+            "strand": "-"
+          },
+          {
+            "transcript": "XM_024450475.2",
+            "chrom": "chr16",
+            "start_1based_inclusive": 48165773,
+            "end_1based_inclusive": 48216731,
+            "strand": "-"
+          },
+          {
+            "transcript": "NM_033151.4",
+            "chrom": "chr16",
+            "start_1based_inclusive": 48165773,
+            "end_1based_inclusive": 48232271,
+            "strand": "-"
+          },
+          {
+            "transcript": "NM_032583.4",
+            "chrom": "chr16",
+            "start_1based_inclusive": 48165773,
+            "end_1based_inclusive": 48244588,
+            "strand": "-"
+          },
+          {
+            "transcript": "NM_145186.3",
+            "chrom": "chr16",
+            "start_1based_inclusive": 48165773,
+            "end_1based_inclusive": 48244588,
+            "strand": "-"
+          },
+          {
+            "transcript": "NM_001370496.1",
+            "chrom": "chr16",
+            "start_1based_inclusive": 48165773,
+            "end_1based_inclusive": 48244588,
+            "strand": "-"
+          },
+          {
+            "transcript": "XM_017023799.3",
+            "chrom": "chr16",
+            "start_1based_inclusive": 48165773,
+            "end_1based_inclusive": 48244588,
+            "strand": "-"
+          },
+          {
+            "transcript": "XM_017023800.3",
+            "chrom": "chr16",
+            "start_1based_inclusive": 48165773,
+            "end_1based_inclusive": 48245003,
+            "strand": "-"
+          },
+          {
+            "transcript": "NM_001370497.1",
+            "chrom": "chr16",
+            "start_1based_inclusive": 48165773,
+            "end_1based_inclusive": 48247539,
+            "strand": "-"
+          },
+          {
+            "transcript": "XM_017023801.3",
+            "chrom": "chr16",
+            "start_1based_inclusive": 48165773,
+            "end_1based_inclusive": 48247539,
+            "strand": "-"
+          },
+          {
+            "transcript": "XM_017023797.3",
+            "chrom": "chr16",
+            "start_1based_inclusive": 48165773,
+            "end_1based_inclusive": 48247539,
+            "strand": "-"
+          },
+          {
+            "transcript": "XM_017023798.3",
+            "chrom": "chr16",
+            "start_1based_inclusive": 48165773,
+            "end_1based_inclusive": 48247539,
+            "strand": "-"
+          },
+          {
+            "transcript": "XM_047434818.1",
+            "chrom": "chr16",
+            "start_1based_inclusive": 48192725,
+            "end_1based_inclusive": 48244588,
+            "strand": "-"
+          }
+        ],
+        "gene_span_1based_inclusive": [
+          48164819,
+          48247539
+        ]
+      }
+    },
+    "LONP2": {
+      "ensembl": {
+        "ensembl_id": "ENSG00000102910",
+        "display_name": "LONP2",
+        "biotype": "protein_coding",
+        "description": "lon peptidase 2, peroxisomal [Source:HGNC Symbol;Acc:HGNC:20598]",
+        "chromosome": "16",
+        "start_1based_inclusive": 48244250,
+        "end_1based_inclusive": 48363122,
+        "strand": 1,
+        "assembly": "GRCh38"
+      },
+      "ncbi": {
+        "ncbi_gene_id": "83752",
+        "name": "LONP2",
+        "description": "lon peptidase 2, peroxisomal",
+        "chromosome": "16",
+        "chromosome_accession": "NC_000016.10",
+        "start_1based_inclusive": 48244300,
+        "end_1based_inclusive": 48363003,
+        "strand": 1,
+        "ensembl_gene_ids": [
+          "ENSG00000102910"
+        ],
+        "annotation_name": "GCF_000001405.40-RS_2026_11",
+        "annotation_release_date": "2026-11-07",
+        "assembly_name": "GRCh38.p14"
+      },
+      "ucsc_ncbi_refseq": {
+        "transcript_count": 7,
+        "transcripts": [
+          {
+            "transcript": "XM_017023755.3",
+            "chrom": "chr16",
+            "start_1based_inclusive": 48244300,
+            "end_1based_inclusive": 48336522,
+            "strand": "+"
+          },
+          {
+            "transcript": "XM_017023756.2",
+            "chrom": "chr16",
+            "start_1based_inclusive": 48244300,
+            "end_1based_inclusive": 48336525,
+            "strand": "+"
+          },
+          {
+            "transcript": "XM_047434737.1",
+            "chrom": "chr16",
+            "start_1based_inclusive": 48244300,
+            "end_1based_inclusive": 48346911,
+            "strand": "+"
+          },
+          {
+            "transcript": "NM_001300948.3",
+            "chrom": "chr16",
+            "start_1based_inclusive": 48244300,
+            "end_1based_inclusive": 48357349,
+            "strand": "+"
+          },
+          {
+            "transcript": "NM_031490.5",
+            "chrom": "chr16",
+            "start_1based_inclusive": 48244300,
+            "end_1based_inclusive": 48357349,
+            "strand": "+"
+          },
+          {
+            "transcript": "XM_047434738.1",
+            "chrom": "chr16",
+            "start_1based_inclusive": 48244300,
+            "end_1based_inclusive": 48362596,
+            "strand": "+"
+          },
+          {
+            "transcript": "NM_001348078.2",
+            "chrom": "chr16",
+            "start_1based_inclusive": 48244300,
+            "end_1based_inclusive": 48363003,
+            "strand": "+"
+          }
+        ],
+        "gene_span_1based_inclusive": [
+          48244300,
+          48363003
+        ]
+      }
+    }
+  },
+  "cross_checks": [
+    {
+      "symbol": "ABCC11",
+      "same_chromosome": true,
+      "same_strand": true,
+      "intervals_overlap": true,
+      "boundary_difference_bp": {
+        "start_ensembl_minus_ncbi": 954,
+        "end_ensembl_minus_ncbi": 29
+      },
+      "note": "Ensembl/GENCODE e NCBI RefSeq anotam fronteiras de gene de formas diferentes; exigimos mesmo cromossomo, mesma fita, identidade cruzada e sobreposição comum — e exibimos a diferença, nunca a escondemos."
+    },
+    {
+      "symbol": "LONP2",
+      "same_chromosome": true,
+      "same_strand": true,
+      "intervals_overlap": true,
+      "boundary_difference_bp": {
+        "start_ensembl_minus_ncbi": -50,
+        "end_ensembl_minus_ncbi": 119
+      },
+      "note": "Ensembl/GENCODE e NCBI RefSeq anotam fronteiras de gene de formas diferentes; exigimos mesmo cromossomo, mesma fita, identidade cruzada e sobreposição comum — e exibimos a diferença, nunca a escondemos."
+    }
+  ],
+  "variants": [
+    {
+      "variant_id": "rs17822931",
+      "chromosome": "16",
+      "position_1based": 48224287,
+      "allele_string_reference_strand": "C/G/T",
+      "ancestral_allele": "C",
+      "label_pt": "Interruptor do cerume seco",
+      "origin_label_pt": "duas cópias = cerume seco",
+      "associated_allele_reference_strand": "T",
+      "associated_allele_opposite_strand": "A",
+      "most_severe_consequence": "missense_variant",
+      "frequencies_by_ancestry": [
+        {
+          "population_code": "gnomADg:eas",
+          "population_label_pt": "Leste-asiáticos",
+          "allele_frequencies": {
+            "T": 0.8388,
+            "C": 0.1612
+          },
+          "associated_allele_frequency": 0.8388
+        },
+        {
+          "population_code": "gnomADg:sas",
+          "population_label_pt": "Sul-asiáticos",
+          "allele_frequencies": {
+            "C": 0.5738,
+            "T": 0.4262
+          },
+          "associated_allele_frequency": 0.4262
+        },
+        {
+          "population_code": "gnomADg:ami",
+          "population_label_pt": "Amish",
+          "allele_frequencies": {
+            "T": 0.3103,
+            "C": 0.6897
+          },
+          "associated_allele_frequency": 0.3103
+        },
+        {
+          "population_code": "gnomADg:fin",
+          "population_label_pt": "Finlandeses",
+          "allele_frequencies": {
+            "C": 0.7568,
+            "T": 0.2432
+          },
+          "associated_allele_frequency": 0.2432
+        },
+        {
+          "population_code": "gnomADg:nfe",
+          "population_label_pt": "Europeus não finlandeses",
+          "allele_frequencies": {
+            "C": 0.8719,
+            "T": 0.1281
+          },
+          "associated_allele_frequency": 0.1281
+        },
+        {
+          "population_code": "gnomADg:remaining",
+          "population_label_pt": "Outros grupos",
+          "allele_frequencies": {
+            "C": 0.8748,
+            "T": 0.1252
+          },
+          "associated_allele_frequency": 0.1252
+        },
+        {
+          "population_code": "gnomADg:asj",
+          "population_label_pt": "Judeus asquenazes",
+          "allele_frequencies": {
+            "C": 0.8868,
+            "T": 0.1132
+          },
+          "associated_allele_frequency": 0.1132
+        },
+        {
+          "population_code": "gnomADg:amr",
+          "population_label_pt": "Latino-americanos (amostra admista)",
+          "allele_frequencies": {
+            "T": 0.1125,
+            "C": 0.8875
+          },
+          "associated_allele_frequency": 0.1125
+        },
+        {
+          "population_code": "gnomADg:mid",
+          "population_label_pt": "Oriente Médio",
+          "allele_frequencies": {
+            "C": 0.9252,
+            "T": 0.07483
+          },
+          "associated_allele_frequency": 0.07483
+        },
+        {
+          "population_code": "gnomADg:afr",
+          "population_label_pt": "Africanos",
+          "allele_frequencies": {
+            "T": 0.02848,
+            "C": 0.9715
+          },
+          "associated_allele_frequency": 0.02848
+        }
+      ],
+      "frequency_source_note_pt": "Frequências gnomAD (genomas) servidas pelo Ensembl; rótulos de ancestralidade são os do gnomAD, traduzidos."
+    }
+  ],
+  "gwas": null,
+  "claims": [
+    {
+      "claim_id": "um-transportador-decide",
+      "section": "onde_atua",
+      "layer": 1,
+      "text_pt": "Aqui um único endereço decide quase tudo: uma troca dentro do ABCC11, um transportador que bombeia substâncias para fora das células das glândulas do ouvido.",
+      "evidence": [
+        {
+          "id_type": "PMID",
+          "identifier": "16444273",
+          "title": "A SNP in the ABCC11 gene is the determinant of human earwax type.",
+          "journal": "Nature genetics",
+          "pubdate": "2006 Mar",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/16444273/",
+          "verified_via": "NCBI PubMed E-utilities esummary (título conferido)",
+          "verified_at_utc": "2026-12-12T20:45:29.423628+00:00"
+        }
+      ]
+    },
+    {
+      "claim_id": "recessivo-seco",
+      "section": "como_funciona",
+      "layer": 1,
+      "text_pt": "Cerume seco é recessivo: só aparece com duas cópias da versão alterada, que reduz a atividade do transportador. Com uma cópia só, o cerume continua molhado.",
+      "evidence": [
+        {
+          "id_type": "PMID",
+          "identifier": "16444273",
+          "title": "A SNP in the ABCC11 gene is the determinant of human earwax type.",
+          "journal": "Nature genetics",
+          "pubdate": "2006 Mar",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/16444273/",
+          "verified_via": "NCBI PubMed E-utilities esummary (título conferido)",
+          "verified_at_utc": "2026-12-12T20:45:29.423628+00:00"
+        }
+      ]
+    },
+    {
+      "claim_id": "mesmo-interruptor-odor",
+      "section": "o_que_nao_vemos",
+      "layer": 1,
+      "text_pt": "O mesmo interruptor aparece em outro lugar do corpo: a versão do cerume molhado é a que permite formar o odor das axilas. Quem tem cerume seco tende a ter bem menos odor corporal.",
+      "evidence": [
+        {
+          "id_type": "PMID",
+          "identifier": "19710689",
+          "title": "A functional ABCC11 allele is essential in the biochemical formation of human axillary odor.",
+          "journal": "The Journal of investigative dermatology",
+          "pubdate": "2010 Feb",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/19710689/",
+          "verified_via": "NCBI PubMed E-utilities esummary (título conferido)",
+          "verified_at_utc": "2026-12-12T20:45:29.423628+00:00"
+        }
+      ]
+    },
+    {
+      "claim_id": "gradiente-geografico",
+      "section": "o_que_nao_vemos",
+      "layer": 2,
+      "text_pt": "A versão seca é mais frequente no Leste Asiático e diminui em gradiente pelo mundo — as frequências abaixo mostram o mapa. A leitura dos autores é que ela surgiu no nordeste da Ásia e se espalhou dali.",
+      "evidence": [
+        {
+          "id_type": "PMID",
+          "identifier": "16444273",
+          "title": "A SNP in the ABCC11 gene is the determinant of human earwax type.",
+          "journal": "Nature genetics",
+          "pubdate": "2006 Mar",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/16444273/",
+          "verified_via": "NCBI PubMed E-utilities esummary (título conferido)",
+          "verified_at_utc": "2026-12-12T20:45:29.423628+00:00"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "provenance_id": "abcc11_cerume-ensembl-info-data",
+      "database": "Ensembl REST",
+      "query_url": "https://rest.ensembl.org/info/data/?content-type=application/json",
+      "retrieved_at_utc": "2026-12-12T20:45:15.910115+00:00",
+      "response_sha256": "86e87c46ae1a424702676493d024d0508ce60f6c951b0b2803ce10269e09c20c",
+      "raw_file": "data/raw/abcc11_cerume-ensembl-info-data.json",
+      "database_version": "versão não retornada neste endpoint; vale a data da coleta",
+      "assembly": "GRCh38",
+      "method": "GET"
+    },
+    {
+      "provenance_id": "abcc11_cerume-ensembl-info-assembly",
+      "database": "Ensembl REST",
+      "query_url": "https://rest.ensembl.org/info/assembly/homo_sapiens?content-type=application/json",
+      "retrieved_at_utc": "2026-12-12T20:45:17.558165+00:00",
+      "response_sha256": "b00034c6cd88e9a9ce6de1245e1e8643767712e1130f04afb34ee91a3a5637e1",
+      "raw_file": "data/raw/abcc11_cerume-ensembl-info-assembly.json",
+      "database_version": "Ensembl release 116",
+      "assembly": "GRCh38",
+      "method": "GET"
+    },
+    {
+      "provenance_id": "abcc11_cerume-ensembl-lookup-symbol",
+      "database": "Ensembl REST",
+      "query_url": "https://rest.ensembl.org/lookup/symbol/homo_sapiens",
+      "retrieved_at_utc": "2026-12-12T20:45:18.841330+00:00",
+      "response_sha256": "2012e8a728715b7e73456a599041b585e35c42de38896607fe48393216ee6de3",
+      "raw_file": "data/raw/abcc11_cerume-ensembl-lookup-symbol.json",
+      "database_version": "Ensembl release 116",
+      "assembly": "GRCh38",
+      "method": "POST JSON"
+    },
+    {
+      "provenance_id": "abcc11_cerume-ncbi-datasets-abcc11",
+      "database": "NCBI Datasets v2",
+      "query_url": "https://api.ncbi.nlm.nih.gov/datasets/v2/gene/symbol/ABCC11/taxon/human",
+      "retrieved_at_utc": "2026-12-12T20:45:19.847133+00:00",
+      "response_sha256": "82e42ebac9bf6f5cc28c6d856075a7d7f9c0677fb71700a6eecb2138670f46dd",
+      "raw_file": "data/raw/abcc11_cerume-ncbi-datasets-abcc11.json",
+      "database_version": "anotação GCF_000001405.40-RS_2026_11 (GRCh38.p14, 2026-11-07)",
+      "assembly": "GRCh38",
+      "method": "GET"
+    },
+    {
+      "provenance_id": "abcc11_cerume-ncbi-datasets-lonp2",
+      "database": "NCBI Datasets v2",
+      "query_url": "https://api.ncbi.nlm.nih.gov/datasets/v2/gene/symbol/LONP2/taxon/human",
+      "retrieved_at_utc": "2026-12-12T20:45:21.606216+00:00",
+      "response_sha256": "1b52daa51411e4292212ebde67a064c1478cd460954f1fa493a33a76226d79d9",
+      "raw_file": "data/raw/abcc11_cerume-ncbi-datasets-lonp2.json",
+      "database_version": "anotação GCF_000001405.40-RS_2026_11 (GRCh38.p14, 2026-11-07)",
+      "assembly": "GRCh38",
+      "method": "GET"
+    },
+    {
+      "provenance_id": "abcc11_cerume-ensembl-xrefs-abcc11",
+      "database": "Ensembl REST",
+      "query_url": "https://rest.ensembl.org/xrefs/id/ENSG00000121270?content-type=application/json",
+      "retrieved_at_utc": "2026-12-12T20:45:22.950590+00:00",
+      "response_sha256": "8e4c85b8e1e1d774e8f02d1dc9a0f337cecad621b38227b3d517276acde735f6",
+      "raw_file": "data/raw/abcc11_cerume-ensembl-xrefs-abcc11.json",
+      "database_version": "versão não retornada neste endpoint; vale a data da coleta",
+      "assembly": "GRCh38",
+      "method": "GET"
+    },
+    {
+      "provenance_id": "abcc11_cerume-ensembl-xrefs-lonp2",
+      "database": "Ensembl REST",
+      "query_url": "https://rest.ensembl.org/xrefs/id/ENSG00000102910?content-type=application/json",
+      "retrieved_at_utc": "2026-12-12T20:45:24.811961+00:00",
+      "response_sha256": "9937320842dd7da4d092cba6ba72fcb2ac54b965287a7bff2d24005da9e96b53",
+      "raw_file": "data/raw/abcc11_cerume-ensembl-xrefs-lonp2.json",
+      "database_version": "versão não retornada neste endpoint; vale a data da coleta",
+      "assembly": "GRCh38",
+      "method": "GET"
+    },
+    {
+      "provenance_id": "abcc11_cerume-ucsc-ncbirefseq",
+      "database": "UCSC Genome Browser REST",
+      "query_url": "https://api.genome.ucsc.edu/getData/track?genome=hg38&track=ncbiRefSeq&chrom=chr16&start=48165772&end=48363122&maxItemsOutput=10000",
+      "retrieved_at_utc": "2026-12-12T20:45:26.791416+00:00",
+      "response_sha256": "d7e9f2f79bd7e08ed92828cd06c7b3f02cdf354513da325aadc9b073f7d831bd",
+      "raw_file": "data/raw/abcc11_cerume-ucsc-ncbirefseq.json",
+      "database_version": "hg38, trilha ncbiRefSeq (RefSeq público); dataTime retornado: 2025-08-13T08:30:38",
+      "assembly": "GRCh38",
+      "method": "GET"
+    },
+    {
+      "provenance_id": "abcc11_cerume-ensembl-variation-rs17822931",
+      "database": "Ensembl REST",
+      "query_url": "https://rest.ensembl.org/variation/human/rs17822931?content-type=application/json;pops=1",
+      "retrieved_at_utc": "2026-12-12T20:45:28.250836+00:00",
+      "response_sha256": "c25686c96016df1e1e7feed18acfaf823249ad8d33ebc4c076e848d8c5f5b83b",
+      "raw_file": "data/raw/abcc11_cerume-ensembl-variation-rs17822931.json",
+      "database_version": "versão não retornada neste endpoint; vale a data da coleta",
+      "assembly": "GRCh38",
+      "method": "GET"
+    },
+    {
+      "provenance_id": "abcc11_cerume-pubmed-claims",
+      "database": "NCBI PubMed E-utilities",
+      "query_url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esummary.fcgi?db=pubmed&id=16444273%2C19710689&retmode=json&tool=genoma_espacial",
+      "retrieved_at_utc": "2026-12-12T20:45:29.423341+00:00",
+      "response_sha256": "2fb8f73a2535f3e92e69477845dfdaeb08e0b57db5cea72034e29226ca4ea0e5",
+      "raw_file": "data/raw/abcc11_cerume-pubmed-claims.json",
+      "database_version": "metadados bibliográficos; sem republicar resumos",
+      "assembly": "GRCh38",
+      "method": "GET"
+    }
+  ],
+  "disclaimer_pt": "Atlas educacional — não é ferramenta diagnóstica nem orientação médica."
+}

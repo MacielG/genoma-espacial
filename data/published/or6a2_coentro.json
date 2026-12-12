@@ -1,0 +1,458 @@
+{
+  "schema_version": "0.2.0",
+  "project": "Genoma Espacial",
+  "subtitle_pt": "Atlas visual do território do DNA humano",
+  "locus_id": "or6a2_coentro",
+  "trait": {
+    "id": "cilantro-soap",
+    "label_pt": "Coentro com gosto de sabão",
+    "status": "fase-3"
+  },
+  "assembly": "GRCh38",
+  "coord_system": "1-based-inclusive",
+  "generated_at_utc": "2026-12-12T20:45:09.190323+00:00",
+  "genes": {
+    "OR6A2": {
+      "ensembl": {
+        "ensembl_id": "ENSG00000184933",
+        "display_name": "OR6A2",
+        "biotype": "protein_coding",
+        "description": "olfactory receptor family 6 subfamily A member 2 [Source:HGNC Symbol;Acc:HGNC:15301]",
+        "chromosome": "11",
+        "start_1based_inclusive": 6791736,
+        "end_1based_inclusive": 6799689,
+        "strand": -1,
+        "assembly": "GRCh38"
+      },
+      "ncbi": {
+        "ncbi_gene_id": "8590",
+        "name": "OR6A2",
+        "description": "olfactory receptor family 6 subfamily A member 2",
+        "chromosome": "11",
+        "chromosome_accession": "NC_000011.10",
+        "start_1based_inclusive": 6791736,
+        "end_1based_inclusive": 6799689,
+        "strand": -1,
+        "ensembl_gene_ids": [
+          "ENSG00000184933"
+        ],
+        "annotation_name": "GCF_000001405.40-RS_2026_11",
+        "annotation_release_date": "2026-11-07",
+        "assembly_name": "GRCh38.p14"
+      },
+      "ucsc_ncbi_refseq": {
+        "transcript_count": 1,
+        "transcripts": [
+          {
+            "transcript": "NM_003696.3",
+            "chrom": "chr11",
+            "start_1based_inclusive": 6791736,
+            "end_1based_inclusive": 6799689,
+            "strand": "-"
+          }
+        ],
+        "gene_span_1based_inclusive": [
+          6791736,
+          6799689
+        ]
+      }
+    },
+    "OR10A2": {
+      "ensembl": {
+        "ensembl_id": "ENSG00000170790",
+        "display_name": "OR10A2",
+        "biotype": "protein_coding",
+        "description": "olfactory receptor family 10 subfamily A member 2 [Source:HGNC Symbol;Acc:HGNC:8161]",
+        "chromosome": "11",
+        "start_1based_inclusive": 6863057,
+        "end_1based_inclusive": 6874717,
+        "strand": 1,
+        "assembly": "GRCh38"
+      },
+      "ncbi": {
+        "ncbi_gene_id": "341276",
+        "name": "OR10A2",
+        "description": "olfactory receptor family 10 subfamily A member 2",
+        "chromosome": "11",
+        "chromosome_accession": "NC_000011.10",
+        "start_1based_inclusive": 6863057,
+        "end_1based_inclusive": 6874717,
+        "strand": 1,
+        "ensembl_gene_ids": [
+          "ENSG00000170790"
+        ],
+        "annotation_name": "GCF_000001405.40-RS_2026_11",
+        "annotation_release_date": "2026-11-07",
+        "assembly_name": "GRCh38.p14"
+      },
+      "ucsc_ncbi_refseq": {
+        "transcript_count": 1,
+        "transcripts": [
+          {
+            "transcript": "NM_001004460.2",
+            "chrom": "chr11",
+            "start_1based_inclusive": 6863057,
+            "end_1based_inclusive": 6874717,
+            "strand": "+"
+          }
+        ],
+        "gene_span_1based_inclusive": [
+          6863057,
+          6874717
+        ]
+      }
+    }
+  },
+  "cross_checks": [
+    {
+      "symbol": "OR6A2",
+      "same_chromosome": true,
+      "same_strand": true,
+      "intervals_overlap": true,
+      "boundary_difference_bp": {
+        "start_ensembl_minus_ncbi": 0,
+        "end_ensembl_minus_ncbi": 0
+      },
+      "note": "Ensembl/GENCODE e NCBI RefSeq anotam fronteiras de gene de formas diferentes; exigimos mesmo cromossomo, mesma fita, identidade cruzada e sobreposição comum — e exibimos a diferença, nunca a escondemos."
+    },
+    {
+      "symbol": "OR10A2",
+      "same_chromosome": true,
+      "same_strand": true,
+      "intervals_overlap": true,
+      "boundary_difference_bp": {
+        "start_ensembl_minus_ncbi": 0,
+        "end_ensembl_minus_ncbi": 0
+      },
+      "note": "Ensembl/GENCODE e NCBI RefSeq anotam fronteiras de gene de formas diferentes; exigimos mesmo cromossomo, mesma fita, identidade cruzada e sobreposição comum — e exibimos a diferença, nunca a escondemos."
+    }
+  ],
+  "variants": [
+    {
+      "variant_id": "rs72921001",
+      "chromosome": "11",
+      "position_1based": 6868417,
+      "allele_string_reference_strand": "C/A",
+      "ancestral_allele": "C",
+      "label_pt": "Interruptor do cheiro de sabão",
+      "origin_label_pt": "associada a sentir sabão no coentro",
+      "associated_allele_reference_strand": "C",
+      "associated_allele_opposite_strand": "G",
+      "most_severe_consequence": "intron_variant",
+      "frequencies_by_ancestry": [
+        {
+          "population_code": "gnomADg:afr",
+          "population_label_pt": "Africanos",
+          "allele_frequencies": {
+            "C": 0.7955,
+            "A": 0.2045
+          },
+          "associated_allele_frequency": 0.7955
+        },
+        {
+          "population_code": "gnomADg:eas",
+          "population_label_pt": "Leste-asiáticos",
+          "allele_frequencies": {
+            "A": 0.2881,
+            "C": 0.7119
+          },
+          "associated_allele_frequency": 0.7119
+        },
+        {
+          "population_code": "gnomADg:mid",
+          "population_label_pt": "Oriente Médio",
+          "allele_frequencies": {
+            "C": 0.7021,
+            "A": 0.2979
+          },
+          "associated_allele_frequency": 0.7021
+        },
+        {
+          "population_code": "gnomADg:amr",
+          "population_label_pt": "Latino-americanos (amostra admista)",
+          "allele_frequencies": {
+            "C": 0.6654,
+            "A": 0.3346
+          },
+          "associated_allele_frequency": 0.6654
+        },
+        {
+          "population_code": "gnomADg:remaining",
+          "population_label_pt": "Outros grupos",
+          "allele_frequencies": {
+            "A": 0.3501,
+            "C": 0.6499
+          },
+          "associated_allele_frequency": 0.6499
+        },
+        {
+          "population_code": "gnomADg:asj",
+          "population_label_pt": "Judeus asquenazes",
+          "allele_frequencies": {
+            "C": 0.6352,
+            "A": 0.3648
+          },
+          "associated_allele_frequency": 0.6352
+        },
+        {
+          "population_code": "gnomADg:fin",
+          "population_label_pt": "Finlandeses",
+          "allele_frequencies": {
+            "C": 0.6207,
+            "A": 0.3793
+          },
+          "associated_allele_frequency": 0.6207
+        },
+        {
+          "population_code": "gnomADg:nfe",
+          "population_label_pt": "Europeus não finlandeses",
+          "allele_frequencies": {
+            "C": 0.6197,
+            "A": 0.3803
+          },
+          "associated_allele_frequency": 0.6197
+        },
+        {
+          "population_code": "gnomADg:sas",
+          "population_label_pt": "Sul-asiáticos",
+          "allele_frequencies": {
+            "C": 0.5889,
+            "A": 0.4111
+          },
+          "associated_allele_frequency": 0.5889
+        },
+        {
+          "population_code": "gnomADg:ami",
+          "population_label_pt": "Amish",
+          "allele_frequencies": {
+            "C": 0.5636,
+            "A": 0.4364
+          },
+          "associated_allele_frequency": 0.5636
+        }
+      ],
+      "frequency_source_note_pt": "Frequências gnomAD (genomas) servidas pelo Ensembl; rótulos de ancestralidade são os do gnomAD, traduzidos."
+    }
+  ],
+  "gwas": null,
+  "claims": [
+    {
+      "claim_id": "bairro-dos-receptores",
+      "section": "onde_atua",
+      "layer": 1,
+      "text_pt": "O endereço fica num bairro de receptores de cheiro no cromossomo 11. O candidato principal é o OR6A2, um receptor especializado justamente nos aldeídos que dão o cheiro característico do coentro.",
+      "evidence": [
+        {
+          "id_type": "DOI",
+          "identifier": "10.1186/2044-7248-1-22",
+          "title": "A genetic variant near olfactory receptor genes influences cilantro preference",
+          "journal": "Flavour",
+          "pubdate": "2012",
+          "url": "https://doi.org/10.1186/2044-7248-1-22",
+          "verified_via": "Crossref REST (título conferido)",
+          "verified_at_utc": "2026-12-12T20:45:11.700980+00:00"
+        }
+      ]
+    },
+    {
+      "claim_id": "aldeidos-sao-o-sabao",
+      "section": "como_funciona",
+      "layer": 1,
+      "text_pt": "O gosto de sabão vem de aldeídos da folha, moléculas também presentes em sabões e perfumes. Quem tem o receptor mais sensível a eles percebe a nota de sabão que os outros nem notam.",
+      "evidence": [
+        {
+          "id_type": "DOI",
+          "identifier": "10.1186/2044-7248-1-22",
+          "title": "A genetic variant near olfactory receptor genes influences cilantro preference",
+          "journal": "Flavour",
+          "pubdate": "2012",
+          "url": "https://doi.org/10.1186/2044-7248-1-22",
+          "verified_via": "Crossref REST (título conferido)",
+          "verified_at_utc": "2026-12-12T20:45:12.819183+00:00"
+        }
+      ]
+    },
+    {
+      "claim_id": "efeito-pequeno",
+      "section": "o_que_nao_vemos",
+      "layer": 1,
+      "text_pt": "Contra-exemplo para guardar: aqui o interruptor explica pouco. A herdabilidade capturada por variantes comuns foi baixa no estudo, então cultura, exposição e hábito pesam muito — muita gente aprende a gostar de coentro.",
+      "evidence": [
+        {
+          "id_type": "DOI",
+          "identifier": "10.1186/2044-7248-1-22",
+          "title": "A genetic variant near olfactory receptor genes influences cilantro preference",
+          "journal": "Flavour",
+          "pubdate": "2012",
+          "url": "https://doi.org/10.1186/2044-7248-1-22",
+          "verified_via": "Crossref REST (título conferido)",
+          "verified_at_utc": "2026-12-12T20:45:13.746274+00:00"
+        }
+      ]
+    },
+    {
+      "claim_id": "estudo-europeu",
+      "section": "o_que_nao_vemos",
+      "layer": 2,
+      "text_pt": "O estudo foi feito em pessoas de ancestralidade europeia. Se o mesmo endereço explica o fenômeno em outros povos — onde o coentro é comida de todo dia — ainda é pergunta aberta.",
+      "evidence": [
+        {
+          "id_type": "DOI",
+          "identifier": "10.1186/2044-7248-1-22",
+          "title": "A genetic variant near olfactory receptor genes influences cilantro preference",
+          "journal": "Flavour",
+          "pubdate": "2012",
+          "url": "https://doi.org/10.1186/2044-7248-1-22",
+          "verified_via": "Crossref REST (título conferido)",
+          "verified_at_utc": "2026-12-12T20:45:14.689741+00:00"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "provenance_id": "or6a2_coentro-ensembl-info-data",
+      "database": "Ensembl REST",
+      "query_url": "https://rest.ensembl.org/info/data/?content-type=application/json",
+      "retrieved_at_utc": "2026-12-12T20:44:53.411167+00:00",
+      "response_sha256": "86e87c46ae1a424702676493d024d0508ce60f6c951b0b2803ce10269e09c20c",
+      "raw_file": "data/raw/or6a2_coentro-ensembl-info-data.json",
+      "database_version": "versão não retornada neste endpoint; vale a data da coleta",
+      "assembly": "GRCh38",
+      "method": "GET"
+    },
+    {
+      "provenance_id": "or6a2_coentro-ensembl-info-assembly",
+      "database": "Ensembl REST",
+      "query_url": "https://rest.ensembl.org/info/assembly/homo_sapiens?content-type=application/json",
+      "retrieved_at_utc": "2026-12-12T20:44:54.853550+00:00",
+      "response_sha256": "b00034c6cd88e9a9ce6de1245e1e8643767712e1130f04afb34ee91a3a5637e1",
+      "raw_file": "data/raw/or6a2_coentro-ensembl-info-assembly.json",
+      "database_version": "Ensembl release 116",
+      "assembly": "GRCh38",
+      "method": "GET"
+    },
+    {
+      "provenance_id": "or6a2_coentro-ensembl-lookup-symbol",
+      "database": "Ensembl REST",
+      "query_url": "https://rest.ensembl.org/lookup/symbol/homo_sapiens",
+      "retrieved_at_utc": "2026-12-12T20:45:01.268157+00:00",
+      "response_sha256": "021d7336d5a005757e711c0b2020edf30b7c1af605848e9fd9bef74e3cd31226",
+      "raw_file": "data/raw/or6a2_coentro-ensembl-lookup-symbol.json",
+      "database_version": "Ensembl release 116",
+      "assembly": "GRCh38",
+      "method": "POST JSON"
+    },
+    {
+      "provenance_id": "or6a2_coentro-ncbi-datasets-or6a2",
+      "database": "NCBI Datasets v2",
+      "query_url": "https://api.ncbi.nlm.nih.gov/datasets/v2/gene/symbol/OR6A2/taxon/human",
+      "retrieved_at_utc": "2026-12-12T20:45:02.618846+00:00",
+      "response_sha256": "1f1a1b451dd7c3aea27463bc19c8269db91bc3c8937c6b76af6e318122345611",
+      "raw_file": "data/raw/or6a2_coentro-ncbi-datasets-or6a2.json",
+      "database_version": "anotação GCF_000001405.40-RS_2026_11 (GRCh38.p14, 2026-11-07)",
+      "assembly": "GRCh38",
+      "method": "GET"
+    },
+    {
+      "provenance_id": "or6a2_coentro-ncbi-datasets-or10a2",
+      "database": "NCBI Datasets v2",
+      "query_url": "https://api.ncbi.nlm.nih.gov/datasets/v2/gene/symbol/OR10A2/taxon/human",
+      "retrieved_at_utc": "2026-12-12T20:45:04.090343+00:00",
+      "response_sha256": "bcf34dfc7b8c5253228b3d569927caf8ab32ea3219adcf2ea64c667e6e31a2aa",
+      "raw_file": "data/raw/or6a2_coentro-ncbi-datasets-or10a2.json",
+      "database_version": "anotação GCF_000001405.40-RS_2026_11 (GRCh38.p14, 2026-11-07)",
+      "assembly": "GRCh38",
+      "method": "GET"
+    },
+    {
+      "provenance_id": "or6a2_coentro-ensembl-xrefs-or6a2",
+      "database": "Ensembl REST",
+      "query_url": "https://rest.ensembl.org/xrefs/id/ENSG00000184933?content-type=application/json",
+      "retrieved_at_utc": "2026-12-12T20:45:05.622563+00:00",
+      "response_sha256": "dcb7db69739a54b55594843ef50baeab2ec976e1c2408514376bbaaf24fd604c",
+      "raw_file": "data/raw/or6a2_coentro-ensembl-xrefs-or6a2.json",
+      "database_version": "versão não retornada neste endpoint; vale a data da coleta",
+      "assembly": "GRCh38",
+      "method": "GET"
+    },
+    {
+      "provenance_id": "or6a2_coentro-ensembl-xrefs-or10a2",
+      "database": "Ensembl REST",
+      "query_url": "https://rest.ensembl.org/xrefs/id/ENSG00000170790?content-type=application/json",
+      "retrieved_at_utc": "2026-12-12T20:45:07.178195+00:00",
+      "response_sha256": "44036f25b624c7ed3927e597b68d626f13234ec3e496da0e6e6bfca44d534988",
+      "raw_file": "data/raw/or6a2_coentro-ensembl-xrefs-or10a2.json",
+      "database_version": "versão não retornada neste endpoint; vale a data da coleta",
+      "assembly": "GRCh38",
+      "method": "GET"
+    },
+    {
+      "provenance_id": "or6a2_coentro-ucsc-ncbirefseq",
+      "database": "UCSC Genome Browser REST",
+      "query_url": "https://api.genome.ucsc.edu/getData/track?genome=hg38&track=ncbiRefSeq&chrom=chr11&start=6791735&end=6874717&maxItemsOutput=10000",
+      "retrieved_at_utc": "2026-12-12T20:45:09.190075+00:00",
+      "response_sha256": "49505848fab07b0b10443e05fdd074b5f7af5ea873a089cfa696192c5bbd3d00",
+      "raw_file": "data/raw/or6a2_coentro-ucsc-ncbirefseq.json",
+      "database_version": "hg38, trilha ncbiRefSeq (RefSeq público); dataTime retornado: 2025-08-13T08:30:38",
+      "assembly": "GRCh38",
+      "method": "GET"
+    },
+    {
+      "provenance_id": "or6a2_coentro-ensembl-variation-rs72921001",
+      "database": "Ensembl REST",
+      "query_url": "https://rest.ensembl.org/variation/human/rs72921001?content-type=application/json;pops=1",
+      "retrieved_at_utc": "2026-12-12T20:45:10.433295+00:00",
+      "response_sha256": "d78db84fd529f4298a33b757da185674d7c62cdd4cc18c7a27c5bfb9fe9f8762",
+      "raw_file": "data/raw/or6a2_coentro-ensembl-variation-rs72921001.json",
+      "database_version": "versão não retornada neste endpoint; vale a data da coleta",
+      "assembly": "GRCh38",
+      "method": "GET"
+    },
+    {
+      "provenance_id": "or6a2_coentro-crossref-2044-7248-1-22",
+      "database": "Crossref REST",
+      "query_url": "https://api.crossref.org/works/10.1186%2F2044-7248-1-22",
+      "retrieved_at_utc": "2026-12-12T20:45:11.700426+00:00",
+      "response_sha256": "e351f04ef01219f2c18aa43510b060a38ed60403d58cd220507f34d3b3095c15",
+      "raw_file": "data/raw/or6a2_coentro-crossref-2044-7248-1-22.json",
+      "database_version": "metadados bibliográficos; sem republicar resumos",
+      "assembly": "GRCh38",
+      "method": "GET"
+    },
+    {
+      "provenance_id": "or6a2_coentro-crossref-2044-7248-1-22",
+      "database": "Crossref REST",
+      "query_url": "https://api.crossref.org/works/10.1186%2F2044-7248-1-22",
+      "retrieved_at_utc": "2026-12-12T20:45:12.818744+00:00",
+      "response_sha256": "e351f04ef01219f2c18aa43510b060a38ed60403d58cd220507f34d3b3095c15",
+      "raw_file": "data/raw/or6a2_coentro-crossref-2044-7248-1-22.json",
+      "database_version": "metadados bibliográficos; sem republicar resumos",
+      "assembly": "GRCh38",
+      "method": "GET"
+    },
+    {
+      "provenance_id": "or6a2_coentro-crossref-2044-7248-1-22",
+      "database": "Crossref REST",
+      "query_url": "https://api.crossref.org/works/10.1186%2F2044-7248-1-22",
+      "retrieved_at_utc": "2026-12-12T20:45:13.745821+00:00",
+      "response_sha256": "e351f04ef01219f2c18aa43510b060a38ed60403d58cd220507f34d3b3095c15",
+      "raw_file": "data/raw/or6a2_coentro-crossref-2044-7248-1-22.json",
+      "database_version": "metadados bibliográficos; sem republicar resumos",
+      "assembly": "GRCh38",
+      "method": "GET"
+    },
+    {
+      "provenance_id": "or6a2_coentro-crossref-2044-7248-1-22",
+      "database": "Crossref REST",
+      "query_url": "https://api.crossref.org/works/10.1186%2F2044-7248-1-22",
+      "retrieved_at_utc": "2026-12-12T20:45:14.689267+00:00",
+      "response_sha256": "e351f04ef01219f2c18aa43510b060a38ed60403d58cd220507f34d3b3095c15",
+      "raw_file": "data/raw/or6a2_coentro-crossref-2044-7248-1-22.json",
+      "database_version": "metadados bibliográficos; sem republicar resumos",
+      "assembly": "GRCh38",
+      "method": "GET"
+    }
+  ],
+  "disclaimer_pt": "Atlas educacional — não é ferramenta diagnóstica nem orientação médica."
+}

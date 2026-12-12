@@ -11,6 +11,18 @@
       "trait_id": "lactase-persistence",
       "label_pt": "Persistência da lactase",
       "file": "data/lct_mcm6.json"
+    },
+    {
+      "locus_id": "or6a2_coentro",
+      "trait_id": "cilantro-soap",
+      "label_pt": "Coentro com gosto de sabão",
+      "file": "data/or6a2_coentro.json"
+    },
+    {
+      "locus_id": "abcc11_cerume",
+      "trait_id": "earwax-type",
+      "label_pt": "Cerume seco ou molhado",
+      "file": "data/abcc11_cerume.json"
     }
   ]
 }
