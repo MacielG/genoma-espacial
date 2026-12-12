@@ -1,0 +1,16 @@
+{
+  "traits": [
+    {
+      "locus_id": "oca2_herc2",
+      "trait_id": "eye-color",
+      "label_pt": "Cor dos olhos",
+      "file": "data/oca2_herc2.json"
+    },
+    {
+      "locus_id": "lct_mcm6",
+      "trait_id": "lactase-persistence",
+      "label_pt": "Persistência da lactase",
+      "file": "data/lct_mcm6.json"
+    }
+  ]
+}

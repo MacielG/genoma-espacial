@@ -1,5 +1,5 @@
 {
-  "schema_version": "0.1.0",
+  "schema_version": "0.2.0",
   "project": "Genoma Espacial",
   "subtitle_pt": "Atlas visual do território do DNA humano",
   "locus_id": "oca2_herc2",
@@ -10,7 +10,7 @@
   },
   "assembly": "GRCh38",
   "coord_system": "1-based-inclusive",
-  "generated_at_utc": "2026-12-12T08:15:10.321776+00:00",
+  "generated_at_utc": "2026-12-12T20:26:35.950636+00:00",
   "genes": {
     "OCA2": {
       "ensembl": {
@@ -407,109 +407,113 @@
       "note": "Ensembl/GENCODE e NCBI RefSeq anotam fronteiras de gene de formas diferentes; exigimos mesmo cromossomo, mesma fita, identidade cruzada e sobreposição comum — e exibimos a diferença, nunca a escondemos."
     }
   ],
-  "variant": {
-    "variant_id": "rs12913832",
-    "chromosome": "15",
-    "position_1based": 28120472,
-    "allele_string_reference_strand": "A/C/G",
-    "ancestral_allele": "A",
-    "blue_associated_allele_reference_strand": "G",
-    "blue_associated_allele_opposite_strand": "C",
-    "most_severe_consequence": "intron_variant",
-    "frequencies_by_ancestry": [
-      {
-        "population_code": "gnomADg:fin",
-        "population_label_pt": "Finlandeses",
-        "allele_frequencies": {
-          "G": 0.8855,
-          "A": 0.1145
+  "variants": [
+    {
+      "variant_id": "rs12913832",
+      "chromosome": "15",
+      "position_1based": 28120472,
+      "allele_string_reference_strand": "A/C/G",
+      "ancestral_allele": "A",
+      "label_pt": "Interruptor da cor dos olhos",
+      "origin_label_pt": "associada a olhos azuis",
+      "associated_allele_reference_strand": "G",
+      "associated_allele_opposite_strand": "C",
+      "most_severe_consequence": "intron_variant",
+      "frequencies_by_ancestry": [
+        {
+          "population_code": "gnomADg:fin",
+          "population_label_pt": "Finlandeses",
+          "allele_frequencies": {
+            "G": 0.8855,
+            "A": 0.1145
+          },
+          "associated_allele_frequency": 0.8855
         },
-        "blue_associated_allele_frequency": 0.8855
-      },
-      {
-        "population_code": "gnomADg:nfe",
-        "population_label_pt": "Europeus não finlandeses",
-        "allele_frequencies": {
-          "G": 0.7636,
-          "A": 0.2364
+        {
+          "population_code": "gnomADg:nfe",
+          "population_label_pt": "Europeus não finlandeses",
+          "allele_frequencies": {
+            "A": 0.2364,
+            "G": 0.7636
+          },
+          "associated_allele_frequency": 0.7636
         },
-        "blue_associated_allele_frequency": 0.7636
-      },
-      {
-        "population_code": "gnomADg:ami",
-        "population_label_pt": "Amish",
-        "allele_frequencies": {
-          "A": 0.3772,
-          "G": 0.6228
+        {
+          "population_code": "gnomADg:ami",
+          "population_label_pt": "Amish",
+          "allele_frequencies": {
+            "A": 0.3772,
+            "G": 0.6228
+          },
+          "associated_allele_frequency": 0.6228
         },
-        "blue_associated_allele_frequency": 0.6228
-      },
-      {
-        "population_code": "gnomADg:asj",
-        "population_label_pt": "Judeus asquenazes",
-        "allele_frequencies": {
-          "G": 0.572,
-          "A": 0.428
+        {
+          "population_code": "gnomADg:asj",
+          "population_label_pt": "Judeus asquenazes",
+          "allele_frequencies": {
+            "G": 0.572,
+            "A": 0.428
+          },
+          "associated_allele_frequency": 0.572
         },
-        "blue_associated_allele_frequency": 0.572
-      },
-      {
-        "population_code": "gnomADg:remaining",
-        "population_label_pt": "Outros grupos",
-        "allele_frequencies": {
-          "A": 0.654,
-          "G": 0.346
+        {
+          "population_code": "gnomADg:remaining",
+          "population_label_pt": "Outros grupos",
+          "allele_frequencies": {
+            "G": 0.346,
+            "A": 0.654
+          },
+          "associated_allele_frequency": 0.346
         },
-        "blue_associated_allele_frequency": 0.346
-      },
-      {
-        "population_code": "gnomADg:amr",
-        "population_label_pt": "Latino-americanos (amostra admista)",
-        "allele_frequencies": {
-          "A": 0.7571,
-          "G": 0.2429
+        {
+          "population_code": "gnomADg:amr",
+          "population_label_pt": "Latino-americanos (amostra admista)",
+          "allele_frequencies": {
+            "A": 0.7571,
+            "G": 0.2429
+          },
+          "associated_allele_frequency": 0.2429
         },
-        "blue_associated_allele_frequency": 0.2429
-      },
-      {
-        "population_code": "gnomADg:mid",
-        "population_label_pt": "Oriente Médio",
-        "allele_frequencies": {
-          "A": 0.7891,
-          "G": 0.2109
+        {
+          "population_code": "gnomADg:mid",
+          "population_label_pt": "Oriente Médio",
+          "allele_frequencies": {
+            "A": 0.7891,
+            "G": 0.2109
+          },
+          "associated_allele_frequency": 0.2109
         },
-        "blue_associated_allele_frequency": 0.2109
-      },
-      {
-        "population_code": "gnomADg:afr",
-        "population_label_pt": "Africanos",
-        "allele_frequencies": {
-          "G": 0.1261,
-          "A": 0.8739
+        {
+          "population_code": "gnomADg:afr",
+          "population_label_pt": "Africanos",
+          "allele_frequencies": {
+            "A": 0.8739,
+            "G": 0.1261
+          },
+          "associated_allele_frequency": 0.1261
         },
-        "blue_associated_allele_frequency": 0.1261
-      },
-      {
-        "population_code": "gnomADg:sas",
-        "population_label_pt": "Sul-asiáticos",
-        "allele_frequencies": {
-          "G": 0.09097,
-          "A": 0.909
+        {
+          "population_code": "gnomADg:sas",
+          "population_label_pt": "Sul-asiáticos",
+          "allele_frequencies": {
+            "G": 0.09097,
+            "A": 0.909
+          },
+          "associated_allele_frequency": 0.09097
         },
-        "blue_associated_allele_frequency": 0.09097
-      },
-      {
-        "population_code": "gnomADg:eas",
-        "population_label_pt": "Leste-asiáticos",
-        "allele_frequencies": {
-          "G": 0.001737,
-          "A": 0.9983
-        },
-        "blue_associated_allele_frequency": 0.001737
-      }
-    ],
-    "frequency_source_note_pt": "Frequências gnomAD (genomas) servidas pelo Ensembl; rótulos de ancestralidade são os do gnomAD, traduzidos."
-  },
+        {
+          "population_code": "gnomADg:eas",
+          "population_label_pt": "Leste-asiáticos",
+          "allele_frequencies": {
+            "A": 0.9983,
+            "G": 0.001737
+          },
+          "associated_allele_frequency": 0.001737
+        }
+      ],
+      "frequency_source_note_pt": "Frequências gnomAD (genomas) servidas pelo Ensembl; rótulos de ancestralidade são os do gnomAD, traduzidos."
+    }
+  ],
   "gwas": {
     "trait_query": "eye colour measurement",
     "association_count": 236,
@@ -652,7 +656,7 @@
           "pubdate": "2008 Mar",
           "url": "https://pubmed.ncbi.nlm.nih.gov/18172690/",
           "verified_via": "NCBI PubMed E-utilities esummary (título conferido)",
-          "verified_at_utc": "2026-12-12T08:15:10.321694+00:00"
+          "verified_at_utc": "2026-12-12T20:26:58.068412+00:00"
         },
         {
           "id_type": "PMID",
@@ -662,7 +666,7 @@
           "pubdate": "2008 Feb",
           "url": "https://pubmed.ncbi.nlm.nih.gov/18252222/",
           "verified_via": "NCBI PubMed E-utilities esummary (título conferido)",
-          "verified_at_utc": "2026-12-12T08:15:10.321694+00:00"
+          "verified_at_utc": "2026-12-12T20:26:58.068412+00:00"
         }
       ]
     },
@@ -680,7 +684,7 @@
           "pubdate": "2009 Oct",
           "url": "https://pubmed.ncbi.nlm.nih.gov/19619260/",
           "verified_via": "NCBI PubMed E-utilities esummary (título conferido)",
-          "verified_at_utc": "2026-12-12T08:15:10.321694+00:00"
+          "verified_at_utc": "2026-12-12T20:26:58.068412+00:00"
         }
       ]
     },
@@ -698,7 +702,7 @@
           "pubdate": "2012 Mar",
           "url": "https://pubmed.ncbi.nlm.nih.gov/22234890/",
           "verified_via": "NCBI PubMed E-utilities esummary (título conferido)",
-          "verified_at_utc": "2026-12-12T08:15:10.321694+00:00"
+          "verified_at_utc": "2026-12-12T20:26:58.068412+00:00"
         }
       ]
     },
@@ -716,7 +720,7 @@
           "pubdate": "2011 Nov",
           "url": "https://pubmed.ncbi.nlm.nih.gov/20947461/",
           "verified_via": "NCBI PubMed E-utilities esummary (título conferido)",
-          "verified_at_utc": "2026-12-12T08:15:10.321694+00:00"
+          "verified_at_utc": "2026-12-12T20:26:58.068412+00:00"
         },
         {
           "id_type": "PMID",
@@ -726,7 +730,7 @@
           "pubdate": "2009 Mar 10",
           "url": "https://pubmed.ncbi.nlm.nih.gov/19278628/",
           "verified_via": "NCBI PubMed E-utilities esummary (título conferido)",
-          "verified_at_utc": "2026-12-12T08:15:10.321694+00:00"
+          "verified_at_utc": "2026-12-12T20:26:58.068412+00:00"
         }
       ]
     },
@@ -744,7 +748,7 @@
           "pubdate": "2008 Mar",
           "url": "https://pubmed.ncbi.nlm.nih.gov/18172690/",
           "verified_via": "NCBI PubMed E-utilities esummary (título conferido)",
-          "verified_at_utc": "2026-12-12T08:15:10.321694+00:00"
+          "verified_at_utc": "2026-12-12T20:26:58.068412+00:00"
         }
       ]
     },
@@ -762,151 +766,151 @@
           "pubdate": "2009 Mar 10",
           "url": "https://pubmed.ncbi.nlm.nih.gov/19278628/",
           "verified_via": "NCBI PubMed E-utilities esummary (título conferido)",
-          "verified_at_utc": "2026-12-12T08:15:10.321694+00:00"
+          "verified_at_utc": "2026-12-12T20:26:58.068412+00:00"
         }
       ]
     }
   ],
   "sources": [
     {
-      "provenance_id": "ensembl-info-data",
+      "provenance_id": "oca2_herc2-ensembl-info-data",
       "database": "Ensembl REST",
       "query_url": "https://rest.ensembl.org/info/data/?content-type=application/json",
-      "retrieved_at_utc": "2026-12-12T08:14:17.543614+00:00",
+      "retrieved_at_utc": "2026-12-12T20:26:11.419576+00:00",
       "response_sha256": "86e87c46ae1a424702676493d024d0508ce60f6c951b0b2803ce10269e09c20c",
-      "raw_file": "data/raw/ensembl-info-data.json",
+      "raw_file": "data/raw/oca2_herc2-ensembl-info-data.json",
       "database_version": "versão não retornada neste endpoint; vale a data da coleta",
       "assembly": "GRCh38",
       "method": "GET"
     },
     {
-      "provenance_id": "ensembl-info-assembly",
+      "provenance_id": "oca2_herc2-ensembl-info-assembly",
       "database": "Ensembl REST",
       "query_url": "https://rest.ensembl.org/info/assembly/homo_sapiens?content-type=application/json",
-      "retrieved_at_utc": "2026-12-12T08:14:19.239198+00:00",
-      "response_sha256": "6cb6ec1aca578e505b6574953771c61ae5ff68689abc2602120032ecf6fac8cb",
-      "raw_file": "data/raw/ensembl-info-assembly.json",
+      "retrieved_at_utc": "2026-12-12T20:26:12.678367+00:00",
+      "response_sha256": "f3b3b10bd44a17eba93d246336ccea38b3d86adbf945755f305034b74971ade6",
+      "raw_file": "data/raw/oca2_herc2-ensembl-info-assembly.json",
       "database_version": "Ensembl release 116",
       "assembly": "GRCh38",
       "method": "GET"
     },
     {
-      "provenance_id": "ensembl-lookup-symbol",
+      "provenance_id": "oca2_herc2-ensembl-lookup-symbol",
       "database": "Ensembl REST",
       "query_url": "https://rest.ensembl.org/lookup/symbol/homo_sapiens",
-      "retrieved_at_utc": "2026-12-12T08:14:24.752322+00:00",
-      "response_sha256": "fd52268fe5ce683ed653bd260e484354ca1176ba8f97ebc2862d45e34ec22071",
-      "raw_file": "data/raw/ensembl-lookup-symbol.json",
+      "retrieved_at_utc": "2026-12-12T20:26:29.449451+00:00",
+      "response_sha256": "293e884eb800dd38c8d42f29620a910705ff6974050e30f83e9022fa4bb6dcc8",
+      "raw_file": "data/raw/oca2_herc2-ensembl-lookup-symbol.json",
       "database_version": "Ensembl release 116",
       "assembly": "GRCh38",
       "method": "POST JSON"
     },
     {
-      "provenance_id": "ncbi-datasets-oca2",
+      "provenance_id": "oca2_herc2-ncbi-datasets-oca2",
       "database": "NCBI Datasets v2",
       "query_url": "https://api.ncbi.nlm.nih.gov/datasets/v2/gene/symbol/OCA2/taxon/human",
-      "retrieved_at_utc": "2026-12-12T08:14:25.769110+00:00",
+      "retrieved_at_utc": "2026-12-12T20:26:30.538419+00:00",
       "response_sha256": "8519a3bb934753db832008d98231f007b30e37130ec162d38dec7e0ea9195062",
-      "raw_file": "data/raw/ncbi-datasets-oca2.json",
+      "raw_file": "data/raw/oca2_herc2-ncbi-datasets-oca2.json",
       "database_version": "anotação GCF_000001405.40-RS_2026_11 (GRCh38.p14, 2026-11-07)",
       "assembly": "GRCh38",
       "method": "GET"
     },
     {
-      "provenance_id": "ncbi-datasets-herc2",
+      "provenance_id": "oca2_herc2-ncbi-datasets-herc2",
       "database": "NCBI Datasets v2",
       "query_url": "https://api.ncbi.nlm.nih.gov/datasets/v2/gene/symbol/HERC2/taxon/human",
-      "retrieved_at_utc": "2026-12-12T08:14:26.775106+00:00",
+      "retrieved_at_utc": "2026-12-12T20:26:31.549366+00:00",
       "response_sha256": "9dadc0038c32d71964eef51d711e47d99ec23eb2ebabe862827603cfdd9bc336",
-      "raw_file": "data/raw/ncbi-datasets-herc2.json",
+      "raw_file": "data/raw/oca2_herc2-ncbi-datasets-herc2.json",
       "database_version": "anotação GCF_000001405.40-RS_2026_11 (GRCh38.p14, 2026-11-07)",
       "assembly": "GRCh38",
       "method": "GET"
     },
     {
-      "provenance_id": "ensembl-xrefs-oca2",
+      "provenance_id": "oca2_herc2-ensembl-xrefs-oca2",
       "database": "Ensembl REST",
       "query_url": "https://rest.ensembl.org/xrefs/id/ENSG00000104044?content-type=application/json",
-      "retrieved_at_utc": "2026-12-12T08:14:34.287210+00:00",
-      "response_sha256": "89fedf2fccf3f9eb03a74a39907f6e06ed15bcb669f902f2c932922c17180215",
-      "raw_file": "data/raw/ensembl-xrefs-oca2.json",
+      "retrieved_at_utc": "2026-12-12T20:26:32.802402+00:00",
+      "response_sha256": "55de6e360edb3f1f7321e5f535c947bea5bb367dfd8624ab39957d201ba33d99",
+      "raw_file": "data/raw/oca2_herc2-ensembl-xrefs-oca2.json",
       "database_version": "versão não retornada neste endpoint; vale a data da coleta",
       "assembly": "GRCh38",
       "method": "GET"
     },
     {
-      "provenance_id": "ensembl-xrefs-herc2",
+      "provenance_id": "oca2_herc2-ensembl-xrefs-herc2",
       "database": "Ensembl REST",
       "query_url": "https://rest.ensembl.org/xrefs/id/ENSG00000128731?content-type=application/json",
-      "retrieved_at_utc": "2026-12-12T08:14:40.030603+00:00",
-      "response_sha256": "325bc5c1eb1af1afc56840bebae1daf235ea614bc0dce1a438fea3a2b0042d05",
-      "raw_file": "data/raw/ensembl-xrefs-herc2.json",
+      "retrieved_at_utc": "2026-12-12T20:26:34.090963+00:00",
+      "response_sha256": "5da9b44d3e1f45292443142ee4991f5785fbb45ecceab7b110c655ee6e360b66",
+      "raw_file": "data/raw/oca2_herc2-ensembl-xrefs-herc2.json",
       "database_version": "versão não retornada neste endpoint; vale a data da coleta",
       "assembly": "GRCh38",
       "method": "GET"
     },
     {
-      "provenance_id": "ucsc-ncbirefseq",
+      "provenance_id": "oca2_herc2-ucsc-ncbirefseq",
       "database": "UCSC Genome Browser REST",
       "query_url": "https://api.genome.ucsc.edu/getData/track?genome=hg38&track=ncbiRefSeq&chrom=chr15&start=27754858&end=28322179&maxItemsOutput=10000",
-      "retrieved_at_utc": "2026-12-12T08:14:42.219408+00:00",
-      "response_sha256": "a641cf19c951e8e1b1df1d247a5dbf72b4800abfd440b0cc1146e1011c5b960c",
-      "raw_file": "data/raw/ucsc-ncbirefseq.json",
+      "retrieved_at_utc": "2026-12-12T20:26:35.949662+00:00",
+      "response_sha256": "72046a6b8ff1ac0ad8eb4ed437bec2309391ada3b5e66b7bbc1ff8b6976b0f10",
+      "raw_file": "data/raw/oca2_herc2-ucsc-ncbirefseq.json",
       "database_version": "hg38, trilha ncbiRefSeq (RefSeq público); dataTime retornado: 2025-08-13T08:30:38",
       "assembly": "GRCh38",
       "method": "GET"
     },
     {
-      "provenance_id": "ensembl-variation-rs12913832",
+      "provenance_id": "oca2_herc2-ensembl-variation-rs12913832",
       "database": "Ensembl REST",
       "query_url": "https://rest.ensembl.org/variation/human/rs12913832?content-type=application/json;pops=1",
-      "retrieved_at_utc": "2026-12-12T08:14:48.642504+00:00",
-      "response_sha256": "f587a78f6b090284dce29cb46c086de556621d0b9ab3150430c2b89b4cbe8b8d",
-      "raw_file": "data/raw/ensembl-variation-rs12913832.json",
+      "retrieved_at_utc": "2026-12-12T20:26:37.209330+00:00",
+      "response_sha256": "fc4a1f30495926f69d94cdbea2d548efc3de3536936aab169e75ea063b615ae9",
+      "raw_file": "data/raw/oca2_herc2-ensembl-variation-rs12913832.json",
       "database_version": "versão não retornada neste endpoint; vale a data da coleta",
       "assembly": "GRCh38",
       "method": "GET"
     },
     {
-      "provenance_id": "gwas-associations-p0",
+      "provenance_id": "oca2_herc2-gwas-associations-p0",
       "database": "GWAS Catalog REST v2",
       "query_url": "https://www.ebi.ac.uk/gwas/rest/api/v2/associations?efo_trait=eye%20colour%20measurement&size=100&page=0",
-      "retrieved_at_utc": "2026-12-12T08:14:57.028920+00:00",
+      "retrieved_at_utc": "2026-12-12T20:26:45.255742+00:00",
       "response_sha256": "640451e1cda6aa15a5790cb3de4ffbaa045db46783d12557953171f3b845007e",
-      "raw_file": "data/raw/gwas-associations-p0.json",
+      "raw_file": "data/raw/oca2_herc2-gwas-associations-p0.json",
       "database_version": "GWAS Catalog, trait EFO eye colour measurement",
       "assembly": "GRCh38",
       "method": "GET"
     },
     {
-      "provenance_id": "gwas-associations-p1",
+      "provenance_id": "oca2_herc2-gwas-associations-p1",
       "database": "GWAS Catalog REST v2",
       "query_url": "https://www.ebi.ac.uk/gwas/rest/api/v2/associations?efo_trait=eye%20colour%20measurement&size=100&page=1",
-      "retrieved_at_utc": "2026-12-12T08:15:05.445964+00:00",
+      "retrieved_at_utc": "2026-12-12T20:26:53.335879+00:00",
       "response_sha256": "268caf69bc0669f87688b5e5516b29aacc449ff41bbe0e29fbe0c80c8d356a40",
-      "raw_file": "data/raw/gwas-associations-p1.json",
+      "raw_file": "data/raw/oca2_herc2-gwas-associations-p1.json",
       "database_version": "GWAS Catalog, trait EFO eye colour measurement",
       "assembly": "GRCh38",
       "method": "GET"
     },
     {
-      "provenance_id": "gwas-associations-p2",
+      "provenance_id": "oca2_herc2-gwas-associations-p2",
       "database": "GWAS Catalog REST v2",
       "query_url": "https://www.ebi.ac.uk/gwas/rest/api/v2/associations?efo_trait=eye%20colour%20measurement&size=100&page=2",
-      "retrieved_at_utc": "2026-12-12T08:15:09.226899+00:00",
+      "retrieved_at_utc": "2026-12-12T20:26:57.136588+00:00",
       "response_sha256": "67d44ec8d93425d4f8c59f5f5889e4b0d2df3b9737a95ca24b49ad5df8d6ab54",
-      "raw_file": "data/raw/gwas-associations-p2.json",
+      "raw_file": "data/raw/oca2_herc2-gwas-associations-p2.json",
       "database_version": "GWAS Catalog, trait EFO eye colour measurement",
       "assembly": "GRCh38",
       "method": "GET"
     },
     {
-      "provenance_id": "pubmed-claims",
+      "provenance_id": "oca2_herc2-pubmed-claims",
       "database": "NCBI PubMed E-utilities",
       "query_url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esummary.fcgi?db=pubmed&id=18172690%2C18252222%2C19278628%2C19619260%2C20947461%2C22234890&retmode=json&tool=genoma_espacial",
-      "retrieved_at_utc": "2026-12-12T08:15:10.321161+00:00",
+      "retrieved_at_utc": "2026-12-12T20:26:58.067959+00:00",
       "response_sha256": "4ae9bf954721f0761a1d4a60fa5a961531c7f915dd9f347d16a1701fa434e8c3",
-      "raw_file": "data/raw/pubmed-claims.json",
+      "raw_file": "data/raw/oca2_herc2-pubmed-claims.json",
       "database_version": "metadados bibliográficos; sem republicar resumos",
       "assembly": "GRCh38",
       "method": "GET"

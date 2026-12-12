@@ -1,0 +1,840 @@
+{
+  "schema_version": "0.2.0",
+  "project": "Genoma Espacial",
+  "subtitle_pt": "Atlas visual do território do DNA humano",
+  "locus_id": "lct_mcm6",
+  "trait": {
+    "id": "lactase-persistence",
+    "label_pt": "Persistência da lactase",
+    "status": "fase-2"
+  },
+  "assembly": "GRCh38",
+  "coord_system": "1-based-inclusive",
+  "generated_at_utc": "2026-12-12T20:27:08.798564+00:00",
+  "genes": {
+    "LCT": {
+      "ensembl": {
+        "ensembl_id": "ENSG00000115850",
+        "display_name": "LCT",
+        "biotype": "protein_coding",
+        "description": "lactase [Source:HGNC Symbol;Acc:HGNC:6530]",
+        "chromosome": "2",
+        "start_1based_inclusive": 135787850,
+        "end_1based_inclusive": 135837184,
+        "strand": -1,
+        "assembly": "GRCh38"
+      },
+      "ncbi": {
+        "ncbi_gene_id": "3938",
+        "name": "LCT",
+        "description": "lactase",
+        "chromosome": "2",
+        "chromosome_accession": "NC_000002.12",
+        "start_1based_inclusive": 135787850,
+        "end_1based_inclusive": 135837184,
+        "strand": -1,
+        "ensembl_gene_ids": [
+          "ENSG00000115850"
+        ],
+        "annotation_name": "GCF_000001405.40-RS_2026_11",
+        "annotation_release_date": "2026-11-07",
+        "assembly_name": "GRCh38.p14"
+      },
+      "ucsc_ncbi_refseq": {
+        "transcript_count": 2,
+        "transcripts": [
+          {
+            "transcript": "NM_002299.4",
+            "chrom": "chr2",
+            "start_1based_inclusive": 135787850,
+            "end_1based_inclusive": 135837184,
+            "strand": "-"
+          },
+          {
+            "transcript": "XM_017004088.3",
+            "chrom": "chr2",
+            "start_1based_inclusive": 135790658,
+            "end_1based_inclusive": 135837184,
+            "strand": "-"
+          }
+        ],
+        "gene_span_1based_inclusive": [
+          135787850,
+          135837184
+        ]
+      }
+    },
+    "MCM6": {
+      "ensembl": {
+        "ensembl_id": "ENSG00000076003",
+        "display_name": "MCM6",
+        "biotype": "protein_coding",
+        "description": "minichromosome maintenance complex component 6 [Source:HGNC Symbol;Acc:HGNC:6949]",
+        "chromosome": "2",
+        "start_1based_inclusive": 135839626,
+        "end_1based_inclusive": 135876484,
+        "strand": -1,
+        "assembly": "GRCh38"
+      },
+      "ncbi": {
+        "ncbi_gene_id": "4175",
+        "name": "MCM6",
+        "description": "minichromosome maintenance complex component 6",
+        "chromosome": "2",
+        "chromosome_accession": "NC_000002.12",
+        "start_1based_inclusive": 135839626,
+        "end_1based_inclusive": 135876443,
+        "strand": -1,
+        "ensembl_gene_ids": [
+          "ENSG00000076003"
+        ],
+        "annotation_name": "GCF_000001405.40-RS_2026_11",
+        "annotation_release_date": "2026-11-07",
+        "assembly_name": "GRCh38.p14"
+      },
+      "ucsc_ncbi_refseq": {
+        "transcript_count": 1,
+        "transcripts": [
+          {
+            "transcript": "NM_005915.6",
+            "chrom": "chr2",
+            "start_1based_inclusive": 135839626,
+            "end_1based_inclusive": 135876443,
+            "strand": "-"
+          }
+        ],
+        "gene_span_1based_inclusive": [
+          135839626,
+          135876443
+        ]
+      }
+    }
+  },
+  "cross_checks": [
+    {
+      "symbol": "LCT",
+      "same_chromosome": true,
+      "same_strand": true,
+      "intervals_overlap": true,
+      "boundary_difference_bp": {
+        "start_ensembl_minus_ncbi": 0,
+        "end_ensembl_minus_ncbi": 0
+      },
+      "note": "Ensembl/GENCODE e NCBI RefSeq anotam fronteiras de gene de formas diferentes; exigimos mesmo cromossomo, mesma fita, identidade cruzada e sobreposição comum — e exibimos a diferença, nunca a escondemos."
+    },
+    {
+      "symbol": "MCM6",
+      "same_chromosome": true,
+      "same_strand": true,
+      "intervals_overlap": true,
+      "boundary_difference_bp": {
+        "start_ensembl_minus_ncbi": 0,
+        "end_ensembl_minus_ncbi": 41
+      },
+      "note": "Ensembl/GENCODE e NCBI RefSeq anotam fronteiras de gene de formas diferentes; exigimos mesmo cromossomo, mesma fita, identidade cruzada e sobreposição comum — e exibimos a diferença, nunca a escondemos."
+    }
+  ],
+  "variants": [
+    {
+      "variant_id": "rs4988235",
+      "chromosome": "2",
+      "position_1based": 135851076,
+      "allele_string_reference_strand": "G/A/C/T",
+      "ancestral_allele": "G",
+      "label_pt": "Solução europeia (−13910)",
+      "origin_label_pt": "Europa e regiões vizinhas",
+      "associated_allele_reference_strand": "A",
+      "associated_allele_opposite_strand": "T",
+      "most_severe_consequence": "intron_variant",
+      "frequencies_by_ancestry": [
+        {
+          "population_code": "gnomADg:ami",
+          "population_label_pt": "Amish",
+          "allele_frequencies": {
+            "A": 0.7676,
+            "G": 0.2324
+          },
+          "associated_allele_frequency": 0.7676
+        },
+        {
+          "population_code": "gnomADg:nfe",
+          "population_label_pt": "Europeus não finlandeses",
+          "allele_frequencies": {
+            "A": 0.6353,
+            "G": 0.3647
+          },
+          "associated_allele_frequency": 0.6353
+        },
+        {
+          "population_code": "gnomADg:fin",
+          "population_label_pt": "Finlandeses",
+          "allele_frequencies": {
+            "G": 0.4225,
+            "A": 0.5775
+          },
+          "associated_allele_frequency": 0.5775
+        },
+        {
+          "population_code": "gnomADg:remaining",
+          "population_label_pt": "Outros grupos",
+          "allele_frequencies": {
+            "A": 0.291,
+            "G": 0.709
+          },
+          "associated_allele_frequency": 0.291
+        },
+        {
+          "population_code": "gnomADg:amr",
+          "population_label_pt": "Latino-americanos (amostra admista)",
+          "allele_frequencies": {
+            "G": 0.7725,
+            "A": 0.2275
+          },
+          "associated_allele_frequency": 0.2275
+        },
+        {
+          "population_code": "gnomADg:sas",
+          "population_label_pt": "Sul-asiáticos",
+          "allele_frequencies": {
+            "A": 0.1635,
+            "G": 0.8365
+          },
+          "associated_allele_frequency": 0.1635
+        },
+        {
+          "population_code": "gnomADg:asj",
+          "population_label_pt": "Judeus asquenazes",
+          "allele_frequencies": {
+            "G": 0.8697,
+            "A": 0.1303
+          },
+          "associated_allele_frequency": 0.1303
+        },
+        {
+          "population_code": "gnomADg:afr",
+          "population_label_pt": "Africanos",
+          "allele_frequencies": {
+            "A": 0.1211,
+            "G": 0.8789
+          },
+          "associated_allele_frequency": 0.1211
+        },
+        {
+          "population_code": "gnomADg:mid",
+          "population_label_pt": "Oriente Médio",
+          "allele_frequencies": {
+            "A": 0.06122,
+            "G": 0.9388
+          },
+          "associated_allele_frequency": 0.06122
+        },
+        {
+          "population_code": "gnomADg:eas",
+          "population_label_pt": "Leste-asiáticos",
+          "allele_frequencies": {
+            "G": 0.9979,
+            "A": 0.002121
+          },
+          "associated_allele_frequency": 0.002121
+        }
+      ],
+      "frequency_source_note_pt": "Frequências gnomAD (genomas) servidas pelo Ensembl; rótulos de ancestralidade são os do gnomAD, traduzidos."
+    },
+    {
+      "variant_id": "rs41380347",
+      "chromosome": "2",
+      "position_1based": 135851081,
+      "allele_string_reference_strand": "A/C/G",
+      "ancestral_allele": "A",
+      "label_pt": "Solução do Oriente Médio (−13915)",
+      "origin_label_pt": "populações árabes e do Oriente Médio",
+      "associated_allele_reference_strand": "C",
+      "associated_allele_opposite_strand": "G",
+      "most_severe_consequence": "intron_variant",
+      "frequencies_by_ancestry": [
+        {
+          "population_code": "gnomADg:mid",
+          "population_label_pt": "Oriente Médio",
+          "allele_frequencies": {
+            "A": 0.8912,
+            "C": 0.1088
+          },
+          "associated_allele_frequency": 0.1088
+        },
+        {
+          "population_code": "gnomADg:remaining",
+          "population_label_pt": "Outros grupos",
+          "allele_frequencies": {
+            "C": 0.004253,
+            "A": 0.9957
+          },
+          "associated_allele_frequency": 0.004253
+        },
+        {
+          "population_code": "gnomADg:amr",
+          "population_label_pt": "Latino-americanos (amostra admista)",
+          "allele_frequencies": {
+            "C": 0.002617,
+            "G": 0.0001309,
+            "A": 0.9973
+          },
+          "associated_allele_frequency": 0.002617
+        },
+        {
+          "population_code": "gnomADg:sas",
+          "population_label_pt": "Sul-asiáticos",
+          "allele_frequencies": {
+            "G": 0.0002071,
+            "C": 0.0002071,
+            "A": 0.9996
+          },
+          "associated_allele_frequency": 0.0002071
+        },
+        {
+          "population_code": "gnomADg:afr",
+          "population_label_pt": "Africanos",
+          "allele_frequencies": {
+            "G": 4.809e-05,
+            "C": 9.618e-05,
+            "A": 0.9999
+          },
+          "associated_allele_frequency": 9.618e-05
+        },
+        {
+          "population_code": "gnomADg:nfe",
+          "population_label_pt": "Europeus não finlandeses",
+          "allele_frequencies": {
+            "A": 0.9999,
+            "C": 7.35e-05
+          },
+          "associated_allele_frequency": 7.35e-05
+        },
+        {
+          "population_code": "gnomADg:fin",
+          "population_label_pt": "Finlandeses",
+          "allele_frequencies": {
+            "A": 1
+          },
+          "associated_allele_frequency": 0.0
+        },
+        {
+          "population_code": "gnomADg:ami",
+          "population_label_pt": "Amish",
+          "allele_frequencies": {
+            "A": 1
+          },
+          "associated_allele_frequency": 0.0
+        },
+        {
+          "population_code": "gnomADg:asj",
+          "population_label_pt": "Judeus asquenazes",
+          "allele_frequencies": {
+            "A": 1
+          },
+          "associated_allele_frequency": 0.0
+        },
+        {
+          "population_code": "gnomADg:eas",
+          "population_label_pt": "Leste-asiáticos",
+          "allele_frequencies": {
+            "A": 1
+          },
+          "associated_allele_frequency": 0.0
+        }
+      ],
+      "frequency_source_note_pt": "Frequências gnomAD (genomas) servidas pelo Ensembl; rótulos de ancestralidade são os do gnomAD, traduzidos."
+    },
+    {
+      "variant_id": "rs145946881",
+      "chromosome": "2",
+      "position_1based": 135851176,
+      "allele_string_reference_strand": "C/G/T",
+      "ancestral_allele": "C",
+      "label_pt": "Solução leste-africana (−14010)",
+      "origin_label_pt": "Quênia, Tanzânia e África do Sul",
+      "associated_allele_reference_strand": "G",
+      "associated_allele_opposite_strand": "C",
+      "most_severe_consequence": "intron_variant",
+      "frequencies_by_ancestry": [
+        {
+          "population_code": "gnomADg:afr",
+          "population_label_pt": "Africanos",
+          "allele_frequencies": {
+            "C": 0.9993,
+            "T": 0.0001444,
+            "G": 0.0005534
+          },
+          "associated_allele_frequency": 0.0005534
+        },
+        {
+          "population_code": "gnomADg:sas",
+          "population_label_pt": "Sul-asiáticos",
+          "allele_frequencies": {
+            "G": 0.000207,
+            "C": 0.9998
+          },
+          "associated_allele_frequency": 0.000207
+        },
+        {
+          "population_code": "gnomADg:fin",
+          "population_label_pt": "Finlandeses",
+          "allele_frequencies": {
+            "C": 1
+          },
+          "associated_allele_frequency": 0.0
+        },
+        {
+          "population_code": "gnomADg:nfe",
+          "population_label_pt": "Europeus não finlandeses",
+          "allele_frequencies": {
+            "C": 1
+          },
+          "associated_allele_frequency": 0.0
+        },
+        {
+          "population_code": "gnomADg:ami",
+          "population_label_pt": "Amish",
+          "allele_frequencies": {
+            "C": 1
+          },
+          "associated_allele_frequency": 0.0
+        },
+        {
+          "population_code": "gnomADg:asj",
+          "population_label_pt": "Judeus asquenazes",
+          "allele_frequencies": {
+            "C": 1
+          },
+          "associated_allele_frequency": 0.0
+        },
+        {
+          "population_code": "gnomADg:amr",
+          "population_label_pt": "Latino-americanos (amostra admista)",
+          "allele_frequencies": {
+            "C": 1
+          },
+          "associated_allele_frequency": 0.0
+        },
+        {
+          "population_code": "gnomADg:remaining",
+          "population_label_pt": "Outros grupos",
+          "allele_frequencies": {
+            "C": 0.9995,
+            "T": 0.0004739
+          },
+          "associated_allele_frequency": 0.0
+        },
+        {
+          "population_code": "gnomADg:mid",
+          "population_label_pt": "Oriente Médio",
+          "allele_frequencies": {
+            "T": 0.006803,
+            "C": 0.9932
+          },
+          "associated_allele_frequency": 0.0
+        },
+        {
+          "population_code": "gnomADg:eas",
+          "population_label_pt": "Leste-asiáticos",
+          "allele_frequencies": {
+            "C": 0.9983,
+            "T": 0.001735
+          },
+          "associated_allele_frequency": 0.0
+        }
+      ],
+      "frequency_source_note_pt": "Frequências gnomAD (genomas) servidas pelo Ensembl; rótulos de ancestralidade são os do gnomAD, traduzidos."
+    },
+    {
+      "variant_id": "rs41525747",
+      "chromosome": "2",
+      "position_1based": 135851073,
+      "allele_string_reference_strand": "G/C",
+      "ancestral_allele": "G",
+      "label_pt": "Solução etíope/sudanesa (−13907)",
+      "origin_label_pt": "Etiópia e Sudão",
+      "associated_allele_reference_strand": "C",
+      "associated_allele_opposite_strand": "G",
+      "most_severe_consequence": "intron_variant",
+      "frequencies_by_ancestry": [
+        {
+          "population_code": "gnomADg:afr",
+          "population_label_pt": "Africanos",
+          "allele_frequencies": {
+            "G": 0.9999,
+            "C": 0.0001206
+          },
+          "associated_allele_frequency": 0.0001206
+        },
+        {
+          "population_code": "gnomADg:fin",
+          "population_label_pt": "Finlandeses",
+          "allele_frequencies": {
+            "G": 1
+          },
+          "associated_allele_frequency": 0.0
+        },
+        {
+          "population_code": "gnomADg:nfe",
+          "population_label_pt": "Europeus não finlandeses",
+          "allele_frequencies": {
+            "G": 1
+          },
+          "associated_allele_frequency": 0.0
+        },
+        {
+          "population_code": "gnomADg:ami",
+          "population_label_pt": "Amish",
+          "allele_frequencies": {
+            "G": 1
+          },
+          "associated_allele_frequency": 0.0
+        },
+        {
+          "population_code": "gnomADg:asj",
+          "population_label_pt": "Judeus asquenazes",
+          "allele_frequencies": {
+            "G": 1
+          },
+          "associated_allele_frequency": 0.0
+        },
+        {
+          "population_code": "gnomADg:amr",
+          "population_label_pt": "Latino-americanos (amostra admista)",
+          "allele_frequencies": {
+            "G": 1
+          },
+          "associated_allele_frequency": 0.0
+        },
+        {
+          "population_code": "gnomADg:remaining",
+          "population_label_pt": "Outros grupos",
+          "allele_frequencies": {
+            "G": 1
+          },
+          "associated_allele_frequency": 0.0
+        },
+        {
+          "population_code": "gnomADg:mid",
+          "population_label_pt": "Oriente Médio",
+          "allele_frequencies": {
+            "G": 1
+          },
+          "associated_allele_frequency": 0.0
+        },
+        {
+          "population_code": "gnomADg:sas",
+          "population_label_pt": "Sul-asiáticos",
+          "allele_frequencies": {
+            "G": 1
+          },
+          "associated_allele_frequency": 0.0
+        },
+        {
+          "population_code": "gnomADg:eas",
+          "population_label_pt": "Leste-asiáticos",
+          "allele_frequencies": {
+            "G": 1
+          },
+          "associated_allele_frequency": 0.0
+        }
+      ],
+      "frequency_source_note_pt": "Frequências gnomAD (genomas) servidas pelo Ensembl; rótulos de ancestralidade são os do gnomAD, traduzidos."
+    }
+  ],
+  "gwas": {
+    "trait_query": "lactose tolerance test",
+    "association_count": 2,
+    "study_count": 1,
+    "distinct_mapped_genes": 2,
+    "chromosomes_with_associations": [
+      "13"
+    ],
+    "top_mapped_genes": [
+      {
+        "gene": "GYG1P2",
+        "associations": 1
+      },
+      {
+        "gene": "PTMAP5",
+        "associations": 1
+      }
+    ],
+    "reported_traits": [
+      {
+        "trait": [
+          "Lactose tolerance test"
+        ],
+        "associations": 2
+      }
+    ],
+    "note_pt": "Associações curadas pelo GWAS Catalog sob o termo de ontologia 'eye colour measurement', que reúne medidas diferentes de cor da íris (e até de retina). Contagem de associações não é contagem de causas: GWAS aponta o quarteirão, não o culpado."
+  },
+  "claims": [
+    {
+      "claim_id": "interruptores-no-vizinho-mcm6",
+      "section": "onde_atua",
+      "layer": 1,
+      "text_pt": "De novo o interruptor mora no vizinho: as variantes que mantêm a lactase ligada na vida adulta ficam dentro do gene MCM6, ao lado do LCT, que é quem produz a enzima.",
+      "evidence": [
+        {
+          "id_type": "PMID",
+          "identifier": "28426286",
+          "title": "On the Evolution of Lactase Persistence in Humans.",
+          "journal": "Annual review of genomics and human genetics",
+          "pubdate": "2017 Aug 31",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/28426286/",
+          "verified_via": "NCBI PubMed E-utilities esummary (título conferido)",
+          "verified_at_utc": "2026-12-12T20:27:16.507567+00:00"
+        }
+      ]
+    },
+    {
+      "claim_id": "desligar-e-o-padrao",
+      "section": "como_funciona",
+      "layer": 1,
+      "text_pt": "O padrão da nossa espécie é desligar a lactase depois do desmame. Continuar digerindo o açúcar do leite na vida adulta é a exceção — e foi essa exceção que a cultura do leite selecionou.",
+      "evidence": [
+        {
+          "id_type": "PMID",
+          "identifier": "28426286",
+          "title": "On the Evolution of Lactase Persistence in Humans.",
+          "journal": "Annual review of genomics and human genetics",
+          "pubdate": "2017 Aug 31",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/28426286/",
+          "verified_via": "NCBI PubMed E-utilities esummary (título conferido)",
+          "verified_at_utc": "2026-12-12T20:27:16.507567+00:00"
+        }
+      ]
+    },
+    {
+      "claim_id": "mesma-solucao-mutacoes-diferentes",
+      "section": "como_funciona",
+      "layer": 1,
+      "text_pt": "Povos diferentes chegaram à mesma solução por mutações diferentes, a poucos pares de bases de distância: europeus por um caminho, africanos e árabes por outros. É evolução convergente acontecendo no mesmo quarteirão do DNA.",
+      "evidence": [
+        {
+          "id_type": "PMID",
+          "identifier": "17159977",
+          "title": "Convergent adaptation of human lactase persistence in Africa and Europe.",
+          "journal": "Nature genetics",
+          "pubdate": "2007 Jan",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/17159977/",
+          "verified_via": "NCBI PubMed E-utilities esummary (título conferido)",
+          "verified_at_utc": "2026-12-12T20:27:16.507567+00:00"
+        }
+      ]
+    },
+    {
+      "claim_id": "teste-europeu-nao-preve-africano",
+      "section": "o_que_nao_vemos",
+      "layer": 1,
+      "text_pt": "Contra-exemplo para guardar: o teste genético feito com a variante europeia não prevê quem digere leite na África. Quem olha só pelo ângulo europeu conclui errado sobre o resto do mundo.",
+      "evidence": [
+        {
+          "id_type": "PMID",
+          "identifier": "15106124",
+          "title": "The T allele of a single-nucleotide polymorphism 13.9 kb upstream of the lactase gene (LCT) (C-13.9kbT) does not predict or cause the lactase-persistence phenotype in Africans.",
+          "journal": "American journal of human genetics",
+          "pubdate": "2004 Jun",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/15106124/",
+          "verified_via": "NCBI PubMed E-utilities esummary (título conferido)",
+          "verified_at_utc": "2026-12-12T20:27:16.507567+00:00"
+        }
+      ]
+    },
+    {
+      "claim_id": "base-quase-nao-ve-africa",
+      "section": "o_que_nao_vemos",
+      "layer": 2,
+      "text_pt": "As frequências abaixo quase não enxergam as soluções africanas — não porque elas sejam raras onde surgiram, mas porque as grandes bases amostram mal os povos pastoris da África Oriental. Ausência na base não é ausência no mundo.",
+      "evidence": [
+        {
+          "id_type": "PMID",
+          "identifier": "24630847",
+          "title": "Genetic origins of lactase persistence and the spread of pastoralism in Africa.",
+          "journal": "American journal of human genetics",
+          "pubdate": "2014 Apr 3",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/24630847/",
+          "verified_via": "NCBI PubMed E-utilities esummary (título conferido)",
+          "verified_at_utc": "2026-12-12T20:27:16.507567+00:00"
+        }
+      ]
+    },
+    {
+      "claim_id": "gene-e-cultura-juntos",
+      "section": "o_que_nao_vemos",
+      "layer": 2,
+      "text_pt": "Aqui gene e cultura evoluíram juntos: domesticar gado criou a pressão que selecionou o interruptor. E ainda há perguntas abertas, como pastores da Ásia Central com pouca persistência apesar do leite.",
+      "evidence": [
+        {
+          "id_type": "PMID",
+          "identifier": "28426286",
+          "title": "On the Evolution of Lactase Persistence in Humans.",
+          "journal": "Annual review of genomics and human genetics",
+          "pubdate": "2017 Aug 31",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/28426286/",
+          "verified_via": "NCBI PubMed E-utilities esummary (título conferido)",
+          "verified_at_utc": "2026-12-12T20:27:16.507567+00:00"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "provenance_id": "lct_mcm6-ensembl-info-data",
+      "database": "Ensembl REST",
+      "query_url": "https://rest.ensembl.org/info/data/?content-type=application/json",
+      "retrieved_at_utc": "2026-12-12T20:26:59.398419+00:00",
+      "response_sha256": "86e87c46ae1a424702676493d024d0508ce60f6c951b0b2803ce10269e09c20c",
+      "raw_file": "data/raw/lct_mcm6-ensembl-info-data.json",
+      "database_version": "versão não retornada neste endpoint; vale a data da coleta",
+      "assembly": "GRCh38",
+      "method": "GET"
+    },
+    {
+      "provenance_id": "lct_mcm6-ensembl-info-assembly",
+      "database": "Ensembl REST",
+      "query_url": "https://rest.ensembl.org/info/assembly/homo_sapiens?content-type=application/json",
+      "retrieved_at_utc": "2026-12-12T20:27:00.716202+00:00",
+      "response_sha256": "f3b3b10bd44a17eba93d246336ccea38b3d86adbf945755f305034b74971ade6",
+      "raw_file": "data/raw/lct_mcm6-ensembl-info-assembly.json",
+      "database_version": "Ensembl release 116",
+      "assembly": "GRCh38",
+      "method": "GET"
+    },
+    {
+      "provenance_id": "lct_mcm6-ensembl-lookup-symbol",
+      "database": "Ensembl REST",
+      "query_url": "https://rest.ensembl.org/lookup/symbol/homo_sapiens",
+      "retrieved_at_utc": "2026-12-12T20:27:02.161132+00:00",
+      "response_sha256": "735416dbe96ee81d52f319623532dbdbfc4f79253c8c4e7ff4d82a2f45168286",
+      "raw_file": "data/raw/lct_mcm6-ensembl-lookup-symbol.json",
+      "database_version": "Ensembl release 116",
+      "assembly": "GRCh38",
+      "method": "POST JSON"
+    },
+    {
+      "provenance_id": "lct_mcm6-ncbi-datasets-lct",
+      "database": "NCBI Datasets v2",
+      "query_url": "https://api.ncbi.nlm.nih.gov/datasets/v2/gene/symbol/LCT/taxon/human",
+      "retrieved_at_utc": "2026-12-12T20:27:03.121426+00:00",
+      "response_sha256": "0a604a951bf436d00dd35c98b3e94b7bab8a3b9ec4ea3b37c3686a7113261f7a",
+      "raw_file": "data/raw/lct_mcm6-ncbi-datasets-lct.json",
+      "database_version": "anotação GCF_000001405.40-RS_2026_11 (GRCh38.p14, 2026-11-07)",
+      "assembly": "GRCh38",
+      "method": "GET"
+    },
+    {
+      "provenance_id": "lct_mcm6-ncbi-datasets-mcm6",
+      "database": "NCBI Datasets v2",
+      "query_url": "https://api.ncbi.nlm.nih.gov/datasets/v2/gene/symbol/MCM6/taxon/human",
+      "retrieved_at_utc": "2026-12-12T20:27:04.075075+00:00",
+      "response_sha256": "3e1846e057a1a09878957bd2159315247faf2c58d66cff16acbd403fb92fada8",
+      "raw_file": "data/raw/lct_mcm6-ncbi-datasets-mcm6.json",
+      "database_version": "anotação GCF_000001405.40-RS_2026_11 (GRCh38.p14, 2026-11-07)",
+      "assembly": "GRCh38",
+      "method": "GET"
+    },
+    {
+      "provenance_id": "lct_mcm6-ensembl-xrefs-lct",
+      "database": "Ensembl REST",
+      "query_url": "https://rest.ensembl.org/xrefs/id/ENSG00000115850?content-type=application/json",
+      "retrieved_at_utc": "2026-12-12T20:27:05.300469+00:00",
+      "response_sha256": "740f80c2681cda195e0d8e36a6e41233cfac8131d6e27dfa9fde0d480aacae43",
+      "raw_file": "data/raw/lct_mcm6-ensembl-xrefs-lct.json",
+      "database_version": "versão não retornada neste endpoint; vale a data da coleta",
+      "assembly": "GRCh38",
+      "method": "GET"
+    },
+    {
+      "provenance_id": "lct_mcm6-ensembl-xrefs-mcm6",
+      "database": "Ensembl REST",
+      "query_url": "https://rest.ensembl.org/xrefs/id/ENSG00000076003?content-type=application/json",
+      "retrieved_at_utc": "2026-12-12T20:27:06.666554+00:00",
+      "response_sha256": "310957e7310aea971a7c4ac03a017a612a80dcaf7e8a9fc07623c840bb8bb8f9",
+      "raw_file": "data/raw/lct_mcm6-ensembl-xrefs-mcm6.json",
+      "database_version": "versão não retornada neste endpoint; vale a data da coleta",
+      "assembly": "GRCh38",
+      "method": "GET"
+    },
+    {
+      "provenance_id": "lct_mcm6-ucsc-ncbirefseq",
+      "database": "UCSC Genome Browser REST",
+      "query_url": "https://api.genome.ucsc.edu/getData/track?genome=hg38&track=ncbiRefSeq&chrom=chr2&start=135787849&end=135876484&maxItemsOutput=10000",
+      "retrieved_at_utc": "2026-12-12T20:27:08.798281+00:00",
+      "response_sha256": "50b1384a6f1d1f25d78886387f4b8d946559de9e0ef1f9562de655b388a07253",
+      "raw_file": "data/raw/lct_mcm6-ucsc-ncbirefseq.json",
+      "database_version": "hg38, trilha ncbiRefSeq (RefSeq público); dataTime retornado: 2025-08-13T08:30:38",
+      "assembly": "GRCh38",
+      "method": "GET"
+    },
+    {
+      "provenance_id": "lct_mcm6-ensembl-variation-rs4988235",
+      "database": "Ensembl REST",
+      "query_url": "https://rest.ensembl.org/variation/human/rs4988235?content-type=application/json;pops=1",
+      "retrieved_at_utc": "2026-12-12T20:27:10.081435+00:00",
+      "response_sha256": "e088234016be17a56a402e11b2399628cb9cc95f39573f36500a9875bee627c9",
+      "raw_file": "data/raw/lct_mcm6-ensembl-variation-rs4988235.json",
+      "database_version": "versão não retornada neste endpoint; vale a data da coleta",
+      "assembly": "GRCh38",
+      "method": "GET"
+    },
+    {
+      "provenance_id": "lct_mcm6-ensembl-variation-rs41380347",
+      "database": "Ensembl REST",
+      "query_url": "https://rest.ensembl.org/variation/human/rs41380347?content-type=application/json;pops=1",
+      "retrieved_at_utc": "2026-12-12T20:27:11.354625+00:00",
+      "response_sha256": "b41b7cfe3a5d90e2c8f79e00fb14dc86e8f559c2f28027f8d57aca615a1decb7",
+      "raw_file": "data/raw/lct_mcm6-ensembl-variation-rs41380347.json",
+      "database_version": "versão não retornada neste endpoint; vale a data da coleta",
+      "assembly": "GRCh38",
+      "method": "GET"
+    },
+    {
+      "provenance_id": "lct_mcm6-ensembl-variation-rs145946881",
+      "database": "Ensembl REST",
+      "query_url": "https://rest.ensembl.org/variation/human/rs145946881?content-type=application/json;pops=1",
+      "retrieved_at_utc": "2026-12-12T20:27:12.847102+00:00",
+      "response_sha256": "8ed3ee81ff2a8ec4d9c6bcd0fe8b8c4542b9dee2256f05cc5fe95e1afab77469",
+      "raw_file": "data/raw/lct_mcm6-ensembl-variation-rs145946881.json",
+      "database_version": "versão não retornada neste endpoint; vale a data da coleta",
+      "assembly": "GRCh38",
+      "method": "GET"
+    },
+    {
+      "provenance_id": "lct_mcm6-ensembl-variation-rs41525747",
+      "database": "Ensembl REST",
+      "query_url": "https://rest.ensembl.org/variation/human/rs41525747?content-type=application/json;pops=1",
+      "retrieved_at_utc": "2026-12-12T20:27:14.096421+00:00",
+      "response_sha256": "a91caef4891af00bafaacca1d8db5c628da0b0dc988b0b494a5ddbfe192ab619",
+      "raw_file": "data/raw/lct_mcm6-ensembl-variation-rs41525747.json",
+      "database_version": "versão não retornada neste endpoint; vale a data da coleta",
+      "assembly": "GRCh38",
+      "method": "GET"
+    },
+    {
+      "provenance_id": "lct_mcm6-gwas-associations-p0",
+      "database": "GWAS Catalog REST v2",
+      "query_url": "https://www.ebi.ac.uk/gwas/rest/api/v2/associations?efo_trait=lactose%20tolerance%20test&size=100&page=0",
+      "retrieved_at_utc": "2026-12-12T20:27:15.413334+00:00",
+      "response_sha256": "9cd5ab9be3080741e8f851c91ad0186420faa969e4342be463d811148ced6a09",
+      "raw_file": "data/raw/lct_mcm6-gwas-associations-p0.json",
+      "database_version": "GWAS Catalog, trait EFO eye colour measurement",
+      "assembly": "GRCh38",
+      "method": "GET"
+    },
+    {
+      "provenance_id": "lct_mcm6-pubmed-claims",
+      "database": "NCBI PubMed E-utilities",
+      "query_url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esummary.fcgi?db=pubmed&id=15106124%2C17159977%2C24630847%2C28426286&retmode=json&tool=genoma_espacial",
+      "retrieved_at_utc": "2026-12-12T20:27:16.506998+00:00",
+      "response_sha256": "d0d981ec6a94bb881323617abd790e67469c97692a0eea1c00c169a445bb969e",
+      "raw_file": "data/raw/lct_mcm6-pubmed-claims.json",
+      "database_version": "metadados bibliográficos; sem republicar resumos",
+      "assembly": "GRCh38",
+      "method": "GET"
+    }
+  ],
+  "disclaimer_pt": "Atlas educacional — não é ferramenta diagnóstica nem orientação médica."
+}
