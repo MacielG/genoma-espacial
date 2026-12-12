@@ -34,3 +34,13 @@ fonte ou trilha, revisar a licença específica e registrar aqui.
 
 MIT (ver `LICENSE`). Os dados derivados mantêm a atribuição das fontes acima;
 a licença do código não substitui os termos de cada banco.
+
+## GWAS Catalog (NHGRI-EBI) e PubMed
+
+- GWAS Catalog: dados abertos sob os Termos de Uso do EMBL-EBI, com citação ao
+  catálogo e aos estudos originais (PMIDs preservados nas associações).
+  Fase 1 usa a API REST v2, termo de ontologia "eye colour measurement".
+- PubMed: apenas metadados bibliográficos (título, periódico, data, PMID)
+  para verificar afirmações; nenhum resumo é republicado.
+- Frequências por ancestralidade: gnomAD (genomas) servidas pelo Ensembl,
+  com os rótulos de população do gnomAD traduzidos e a fonte declarada.
