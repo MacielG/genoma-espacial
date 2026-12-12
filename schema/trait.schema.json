@@ -1,0 +1,144 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "properties": {
+    "assembly": {
+      "const": "GRCh38"
+    },
+    "claims": {
+      "type": "array",
+      "description": "Toda afirmação exige evidência PMID/DOI verificada; o validador reprova sem isso.",
+      "items": {
+        "type": "object",
+        "required": [
+          "text_pt",
+          "evidence"
+        ],
+        "properties": {
+          "text_pt": {
+            "type": "string"
+          },
+          "evidence": {
+            "type": "array",
+            "minItems": 1,
+            "items": {
+              "type": "object",
+              "required": [
+                "id_type",
+                "identifier",
+                "verified_via",
+                "verified_at_utc"
+              ],
+              "properties": {
+                "id_type": {
+                  "enum": [
+                    "PMID",
+                    "DOI"
+                  ]
+                },
+                "identifier": {
+                  "type": "string"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "cross_checks": {
+      "minItems": 1,
+      "type": "array"
+    },
+    "disclaimer_pt": {
+      "type": "string"
+    },
+    "generated_at_utc": {
+      "format": "date-time",
+      "type": "string"
+    },
+    "genes": {
+      "additionalProperties": {
+        "required": [
+          "ensembl",
+          "ncbi",
+          "ucsc_ncbi_refseq"
+        ],
+        "type": "object"
+      },
+      "type": "object"
+    },
+    "project": {
+      "const": "Genoma Espacial"
+    },
+    "schema_version": {
+      "type": "string"
+    },
+    "sources": {
+      "items": {
+        "properties": {
+          "query_url": {
+            "format": "uri",
+            "pattern": "^https://",
+            "type": "string"
+          },
+          "response_sha256": {
+            "pattern": "^[0-9a-f]{64}$",
+            "type": "string"
+          }
+        },
+        "required": [
+          "database",
+          "query_url",
+          "retrieved_at_utc",
+          "response_sha256",
+          "database_version"
+        ],
+        "type": "object"
+      },
+      "minItems": 3,
+      "type": "array"
+    },
+    "trait": {
+      "properties": {
+        "id": {
+          "pattern": "^[a-z0-9-]+$",
+          "type": "string"
+        },
+        "label_pt": {
+          "type": "string"
+        },
+        "status": {
+          "enum": [
+            "fase-0-teste",
+            "rascunho",
+            "publicado"
+          ]
+        }
+      },
+      "required": [
+        "id",
+        "label_pt",
+        "status"
+      ],
+      "type": "object"
+    },
+    "coord_system": {
+      "const": "1-based-inclusive"
+    }
+  },
+  "required": [
+    "schema_version",
+    "project",
+    "trait",
+    "assembly",
+    "generated_at_utc",
+    "genes",
+    "cross_checks",
+    "claims",
+    "sources",
+    "disclaimer_pt",
+    "locus_id",
+    "coord_system"
+  ],
+  "title": "Genoma Espacial — ficha de característica (Fase 0)",
+  "type": "object"
+}
