@@ -18,6 +18,14 @@
   .seal{display:inline-block;border:1px solid var(--accent2);color:var(--accent2);border-radius:999px;padding:2px 10px;font-size:.8rem}
   svg{width:100%;height:auto;display:block}
   code{word-break:break-all}
+  .claim{margin:14px 0} .claim p{margin:.3em 0}
+  .refs{font-size:.82rem;color:var(--muted)} .refs a{white-space:nowrap}
+  .bar-row{display:grid;grid-template-columns:1fr auto;gap:4px 10px;margin:10px 0;font-size:.92rem}
+  .bar{grid-column:1/-1;height:12px;background:#1b2450;border-radius:999px;overflow:hidden}
+  .bar i{display:block;height:100%;background:linear-gradient(90deg,var(--accent),var(--accent2));border-radius:999px}
+  .chips{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0}
+  .chip{border:1px solid #26306b;border-radius:999px;padding:4px 12px;font-size:.88rem;background:#0b1230}
+  .chip strong{color:var(--accent)}
 </style>
 </head>
 <body>
@@ -31,6 +39,22 @@
     <p><strong>Onde atua?</strong> Abaixo, o bairro genômico da característica, desenhado só com dados coletados das bases públicas — nenhum número digitado à mão.</p>
     <div id="map" aria-label="Mapa da região genômica"></div>
     <div id="genes"></div>
+    <div id="claims-onde_atua"></div>
+  </section>
+
+  <section class="card">
+    <h2>Como funciona?</h2>
+    <div id="claims-como_funciona"></div>
+    <h3>O interruptor em números auditados</h3>
+    <p class="small muted" id="variant-note">Carregando a variante…</p>
+    <div id="frequencies"></div>
+  </section>
+
+  <section class="card">
+    <h2>O que ainda não vemos?</h2>
+    <div id="claims-o_que_nao_vemos"></div>
+    <h3>A rede por trás da característica</h3>
+    <div id="gwas"></div>
   </section>
 
   <section class="card">
@@ -52,7 +76,7 @@
 
   <footer class="muted small">
     <p id="disclaimer"></p>
-    <p>Fase 0 — página de teste da fundação verificável. Esta página não consulta nenhuma API no seu navegador; lê só o JSON auditado gerado em lote.</p>
+    <p>Fase 1 — MVP da cor dos olhos sobre a fundação verificável da Fase 0. Esta página não consulta nenhuma API no seu navegador; lê só o JSON auditado gerado em lote.</p>
     <p>Projeto educacional aberto e gratuito. Não oferece diagnóstico, aconselhamento médico ou interpretação de exames e não coleta nem aceita envio de DNA de usuários. Dados de referência em GRCh38/hg38 derivados de NCBI/NLM (domínio público nos EUA; sem endosso governamental), Ensembl/EMBL-EBI (dados abertos sob os termos do EMBL-EBI, sem garantia) e UCSC Genome Browser (genome.ucsc.edu). Versões, datas de coleta e hashes estão na camada de auditoria acima.</p>
     <p>Sobre o nome: aqui, “espacial” é o território e as coordenadas do DNA humano — não é astronomia nem a técnica laboratorial de transcriptômica espacial.</p>
   </footer>
@@ -82,6 +106,11 @@ loadData().then(doc => {
     svg += `<rect x="${x}" y="${y}" width="${w}" height="18" rx="4" fill="${i ? "#fbbf24" : "#7dd3fc"}"></rect>`;
     svg += `<text x="${x}" y="${y - 4}" fill="#eef1ff" font-size="14" font-weight="600">${s}</text>`;
   });
+  if (doc.variant){
+    const vx = 10 + (doc.variant.position_1based - min) / span * (W - 20);
+    svg += `<line x1="${vx}" y1="8" x2="${vx}" y2="${H - 22}" stroke="#f472b6" stroke-width="2" stroke-dasharray="4 3"></line>`;
+    svg += `<text x="${Math.min(vx + 4, W - 150)}" y="14" fill="#f472b6" font-size="12" font-weight="600">interruptor ${doc.variant.variant_id}</text>`;
+  }
   svg += `<text x="10" y="${H - 4}" fill="#aab3d6" font-size="12">escala: ${fmt(Math.round(span / 1000))} kb · ${doc.assembly} · cromossomo ${doc.genes[symbols[0]].ensembl.chromosome}</text></svg>`;
   document.getElementById("map").innerHTML = svg;
   document.getElementById("genes").innerHTML = symbols.map(s => {
@@ -90,6 +119,35 @@ loadData().then(doc => {
       <span class="small">Ensembl ${g.ensembl.ensembl_id}: chr${g.ensembl.chromosome}:${fmt(g.ensembl.start_1based_inclusive)}–${fmt(g.ensembl.end_1based_inclusive)} (${doc.assembly})<br>
       NCBI Gene ${g.ncbi.ncbi_gene_id}: ${fmt(g.ncbi.start_1based_inclusive)}–${fmt(g.ncbi.end_1based_inclusive)} · UCSC: ${g.ucsc_ncbi_refseq.transcript_count} transcritos RefSeq na região</span></div>`;
   }).join("");
+  const renderClaims = section => (doc.claims || []).filter(c => c.section === section).map(c =>
+    `<div class="claim"><p>${c.text_pt}</p><p class="refs">${c.evidence.map(ev =>
+      `<a href="${ev.url}">PMID ${ev.identifier}</a> · ${ev.journal || ""} ${ev.pubdate || ""}`).join(" &nbsp;|&nbsp; ")}</p></div>`).join("");
+  for (const section of ["onde_atua", "como_funciona", "o_que_nao_vemos"]){
+    document.getElementById("claims-" + section).innerHTML = renderClaims(section);
+  }
+  if (doc.variant){
+    const v = doc.variant;
+    document.getElementById("variant-note").textContent =
+      `${v.variant_id} · cromossomo ${v.chromosome}, posição ${fmt(v.position_1based)} (${doc.assembly}) · ` +
+      `alelos ${v.allele_string_reference_strand} na fita de referência; a versão associada a olhos azuis é o ` +
+      `${v.blue_associated_allele_reference_strand} (letra ${v.blue_associated_allele_opposite_strand} na fita oposta, como parte da literatura cita). ` +
+      `Frequência dessa versão por ancestralidade — ${v.frequency_source_note_pt}`;
+    document.getElementById("frequencies").innerHTML = v.frequencies_by_ancestry.map(f => {
+      const pct = f.blue_associated_allele_frequency * 100;
+      return `<div class="bar-row"><span>${f.population_label_pt}</span><strong>${pct.toLocaleString("pt-BR",{maximumFractionDigits:1})}%</strong>` +
+        `<span class="bar"><i style="width:${Math.max(pct, .6)}%"></i></span></div>`;
+    }).join("");
+  }
+  if (doc.gwas){
+    const g = doc.gwas;
+    document.getElementById("gwas").innerHTML =
+      `<div class="chips"><span class="chip"><strong>${fmt(g.association_count)}</strong> associações no catálogo</span>` +
+      `<span class="chip"><strong>${fmt(g.distinct_mapped_genes)}</strong> genes mapeados</span>` +
+      `<span class="chip"><strong>${g.chromosomes_with_associations.length}</strong> cromossomos</span>` +
+      `<span class="chip"><strong>${g.study_count}</strong> estudos</span></div>` +
+      `<p>Genes que mais aparecem: ${g.top_mapped_genes.map(x => `${x.gene} (${x.associations})`).join(" · ")}.</p>` +
+      `<p class="small muted">${g.note_pt}</p>`;
+  }
   document.getElementById("audit").textContent =
     `JSON gerado em ${doc.generated_at_utc} · schema ${doc.schema_version} · assembly ${doc.assembly}. ` +
     `Cruzamento Ensembl × NCBI: mesmo cromossomo, mesma fita e intervalos sobrepostos para ${doc.cross_checks.map(c => c.symbol).join(" e ")}.`;
