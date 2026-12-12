@@ -80,7 +80,7 @@
 
   <footer class="muted small">
     <p id="disclaimer"></p>
-    <p>Fase 4 — cor dos olhos, lactase, coentro, cerume e altura sobre a fundação verificável. Esta página não consulta nenhuma API no seu navegador; lê só o JSON auditado gerado em lote.</p>
+    <p>Fase 5A — barra brasileira (ABraOM/SABE) em cada ficha, sobre a fundação verificável. Esta página não consulta nenhuma API no seu navegador; lê só o JSON auditado gerado em lote.</p>
     <p>Projeto educacional aberto e gratuito. Não oferece diagnóstico, aconselhamento médico ou interpretação de exames e não coleta nem aceita envio de DNA de usuários. Dados de referência em GRCh38/hg38 derivados de NCBI/NLM (domínio público nos EUA; sem endosso governamental), Ensembl/EMBL-EBI (dados abertos sob os termos do EMBL-EBI, sem garantia) e UCSC Genome Browser (genome.ucsc.edu). Versões, datas de coleta e hashes estão na camada de auditoria acima.</p>
     <p>Sobre o nome: aqui, “espacial” é o território e as coordenadas do DNA humano — não é astronomia nem a técnica laboratorial de transcriptômica espacial.</p>
   </footer>
@@ -143,7 +143,7 @@ function render(doc){
   (doc.variants || []).forEach((v, i) => {
     const vx = 10 + (v.position_1based - min) / span * (W - 20);
     svg += `<line x1="${vx}" y1="8" x2="${vx}" y2="${H - 22}" stroke="#f472b6" stroke-width="2" stroke-dasharray="4 3"></line>`;
-    if (i === 0) svg += `<text x="${Math.min(vx + 4, W - 190)}" y="14" fill="#f472b6" font-size="12" font-weight="600">interruptor${doc.variants.length > 1 ? "es" : ""} ${v.variant_id}${doc.variants.length > 1 ? " +" + (doc.variants.length - 1) : ""}</text>`;
+    if (i === 0) svg += `<text x="${Math.min(vx + 4, W - 190)}" y="${H - 26}" fill="#f472b6" font-size="12" font-weight="600">interruptor${doc.variants.length > 1 ? "es" : ""} ${v.variant_id}${doc.variants.length > 1 ? " +" + (doc.variants.length - 1) : ""}</text>`;
   });
   svg += `<text x="10" y="${H - 4}" fill="#aab3d6" font-size="12">escala: ${fmt(Math.round(span / 1000))} kb · ${doc.assembly} · cromossomo ${doc.genes[symbols[0]].ensembl.chromosome}</text></svg>`;
   document.getElementById("map").innerHTML = svg;
@@ -168,9 +168,14 @@ function render(doc){
       return `<div class="bar-row"><span>${f.population_label_pt}</span><strong>${pct.toLocaleString("pt-BR",{maximumFractionDigits:2})}%</strong>` +
         `<span class="bar"><i style="width:${Math.max(pct, .6)}%"></i></span></div>`;
     }).join("");
+    const br = v.brazilian_frequency;
+    const brBar = br ? (br.observed && br.associated_allele_frequency != null
+      ? `<div class="bar-row"><span><strong>${br.cohort_label_pt}</strong></span><strong>${(br.associated_allele_frequency*100).toLocaleString("pt-BR",{maximumFractionDigits:2})}%</strong><span class="bar"><i style="width:${Math.max(br.associated_allele_frequency*100,.6)}%;background:#4ade80"></i></span></div>`
+      : `<p class="small muted"><strong>${br.cohort_label_pt}:</strong> versão não observada nesta amostra.</p>`)
+      + `<p class="small muted">${br.note_pt}</p>` : "";
     return `<h4>${v.label_pt || v.variant_id}</h4>
       <p class="small muted">${v.variant_id} · ${v.origin_label_pt || ""} · cromossomo ${v.chromosome}, posição ${fmt(v.position_1based)} (${doc.assembly}) ·
-      versão associada: ${v.associated_allele_reference_strand} na fita de referência (${v.associated_allele_opposite_strand} na fita oposta, como a literatura cita)</p>${bars}`;
+      versão associada: ${v.associated_allele_reference_strand} na fita de referência (${v.associated_allele_opposite_strand} na fita oposta, como a literatura cita)</p>${brBar}${bars}`;
   }).join("");
   if (doc.gwas){
     const g = doc.gwas;
