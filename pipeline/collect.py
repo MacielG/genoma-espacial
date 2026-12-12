@@ -271,21 +271,48 @@ def collect_gwas():
     trait = CURRENT["gwas_trait"]
     base = ("https://www.ebi.ac.uk/gwas/rest/api/v2/associations?efo_trait="
             + urllib.parse.quote(trait))
-    rows, page = [], 0
+    # Amostragem espalhada: quando há teto de páginas, salta pelo catálogo
+    # inteiro em vez de pegar só os primeiros estudos.
+    max_pages = CURRENT.get("gwas_max_pages")
+    rows, page, total, total_pages = [], 0, None, None
     while True:
         body = fetch_json(f"{CURRENT['locus_id']}-gwas-associations-p{page}", "GWAS Catalog REST v2",
                           f"{base}&size=100&page={page}",
                           version=f"GWAS Catalog, termo de ontologia {trait}")
-        batch = body.get("_embedded", {}).get("associations", [])
-        rows.extend(batch)
-        if page + 1 >= body["page"]["totalPages"]:
-            total = body["page"]["totalElements"]
-            break
-        page += 1
+        rows.extend(body.get("_embedded", {}).get("associations", []))
+        total = body["page"]["totalElements"]
+        total_pages = body["page"]["totalPages"]
+        if max_pages and total_pages > max_pages:
+            stride = max(1, total_pages // max_pages)
+            page += stride
+            if page >= total_pages or len(rows) >= max_pages * 100:
+                break
+        else:
+            page += 1
+            if page >= total_pages:
+                break
     from collections import Counter
     genes = Counter(g for r in rows for g in r.get("mapped_genes", []))
     chroms = Counter(r["locations"][0].split(":")[0] for r in rows if r.get("locations"))
     reported = Counter(tuple(r.get("reported_trait", [])) for r in rows)
+    import math
+    points = []
+    for r in rows:
+        loc = (r.get("locations") or [""])[0]
+        pval = r.get("p_value")
+        if ":" not in loc or not pval:
+            continue
+        chrom, pos = loc.split(":", 1)
+        if not chrom.isdigit() or not pos.isdigit():
+            continue
+        points.append({"chromosome": chrom, "position": int(pos),
+                       "neglog10_p": round(min(-math.log10(pval), 60), 2)})
+    assembly_body = json.loads((RAW_DIR / f"{CURRENT['locus_id']}-ensembl-info-assembly.json").read_text())
+    chrom_lengths = {}
+    for region in assembly_body.get("top_level_region", []):
+        name = region.get("name", "")
+        if name.isdigit() and region.get("coord_system") == "chromosome":
+            chrom_lengths[name] = region["length"]
     return {
         "trait_query": trait,
         "association_count": total,
@@ -297,6 +324,9 @@ def collect_gwas():
                              for g, n in genes.most_common(8)],
         "reported_traits": [{"trait": list(k), "associations": n}
                             for k, n in reported.most_common()],
+        "sampled_associations": len(rows),
+        "manhattan_points": points,
+        "chromosome_lengths": chrom_lengths,
         "note_pt": f"Associações curadas pelo GWAS Catalog sob o termo de ontologia "
                    f"'{trait}'. Contagem de associações não é contagem de causas: "
                    "GWAS aponta o quarteirão, não o culpado.",
