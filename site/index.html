@@ -80,7 +80,7 @@
 
   <footer class="muted small">
     <p id="disclaimer"></p>
-    <p>Fase 5A — barra brasileira (ABraOM/SABE) em cada ficha, sobre a fundação verificável. Esta página não consulta nenhuma API no seu navegador; lê só o JSON auditado gerado em lote.</p>
+    <p>Fase 5 — barra brasileira (ABraOM/SABE) e ficha Ancestralidade brasileira. Esta página não consulta nenhuma API no seu navegador; lê só o JSON auditado gerado em lote.</p>
     <p>Projeto educacional aberto e gratuito. Não oferece diagnóstico, aconselhamento médico ou interpretação de exames e não coleta nem aceita envio de DNA de usuários. Dados de referência em GRCh38/hg38 derivados de NCBI/NLM (domínio público nos EUA; sem endosso governamental), Ensembl/EMBL-EBI (dados abertos sob os termos do EMBL-EBI, sem garantia) e UCSC Genome Browser (genome.ucsc.edu). Versões, datas de coleta e hashes estão na camada de auditoria acima.</p>
     <p>Sobre o nome: aqui, “espacial” é o território e as coordenadas do DNA humano — não é astronomia nem a técnica laboratorial de transcriptômica espacial.</p>
   </footer>
@@ -123,7 +123,33 @@ function manhattan(g){
     `<p class="small muted">Cada ponto é uma associação; a altura do ponto é força de evidência, não tamanho de efeito. A linha tracejada é o limiar usual de significância genômica.${sampled}</p>`;
 }
 
+function renderAncestry(doc){
+  document.getElementById("trait").textContent = doc.trait.label_pt + " — o mosaico";
+  document.getElementById("disclaimer").textContent = doc.disclaimer_pt;
+  const colors = {"Europeia":"#7dd3fc","Africana":"#fbbf24","Indígena":"#4ade80","Leste-asiática":"#f472b6"};
+  document.getElementById("map").innerHTML = (doc.ancestry_estimates || []).map(est => {
+    const segs = est.components.map(c =>
+      `<span style="display:inline-block;height:26px;width:${c.percent}%;background:${colors[c.label_pt]||"#aab3d6"}" title="${c.label_pt} ${c.percent}%"></span>`).join("");
+    const legend = est.components.map(c =>
+      `<span style="color:${colors[c.label_pt]||"#aab3d6"}">■</span> ${c.label_pt} ${String(c.percent).replace(".",",")}%`).join(" · ");
+    return `<h4>${est.label_pt}</h4><div style="border-radius:8px;overflow:hidden;line-height:0">${segs}</div><p class="small">${legend}</p><p class="small muted">${est.note_pt}</p>`;
+  }).join("");
+  document.getElementById("genes").innerHTML =
+    `<p class="small muted">Médias de amostra, não destino de ninguém: dentro de cada barra há milhões de mosaicos individuais diferentes.</p>`;
+  document.getElementById("frequencies").innerHTML = "";
+  for (const section of ["onde_atua", "como_funciona", "o_que_nao_vemos"]){
+    document.getElementById("claims-" + section).innerHTML =
+      (doc.claims || []).filter(c => c.section === section).map(c =>
+        `<div class="claim"><p>${c.text_pt}</p><p class="refs">${c.evidence.map(ev =>
+          `<a href="${ev.url}">${ev.id_type} ${ev.identifier}</a> · ${ev.journal || ""} ${ev.pubdate || ""}`).join(" &nbsp;|&nbsp; ")}</p></div>`).join("");
+  }
+  document.getElementById("variant-note").textContent = "";
+  document.getElementById("sources").innerHTML = (doc.sources || []).map(s =>
+    `<li>${s.database} — <a href="${s.query_url}">${s.provenance_id}</a> · coletado em ${s.retrieved_at_utc.slice(0,10)} · sha256 ${s.response_sha256.slice(0,12)}…</li>`).join("");
+}
+
 function render(doc){
+  if (doc.kind === "ancestry") return renderAncestry(doc);
   document.getElementById("trait").textContent = doc.trait.label_pt + " — o bairro genômico";
   document.getElementById("disclaimer").textContent = doc.disclaimer_pt;
   const symbols = Object.keys(doc.genes);
