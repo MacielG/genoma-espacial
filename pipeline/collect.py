@@ -306,6 +306,29 @@ def collect_gwas():
 def verify_claims():
     """Toda afirmação precisa de PMID cujo título confere no PubMed."""
     claims = json.loads(json.dumps(CURRENT.get("claims", [])))
+    # DOI: verifica título no Crossref, um a um.
+    for claim in claims:
+        for ev in claim["evidence"]:
+            if ev["id_type"] != "DOI":
+                continue
+            url = "https://api.crossref.org/works/" + urllib.parse.quote(ev["identifier"], safe="")
+            body = fetch_json(f"{CURRENT['locus_id']}-crossref-{ev['identifier'].split('/')[-1]}",
+                              "Crossref REST", url,
+                              version="metadados bibliográficos; sem republicar resumos")
+            record = body.get("message", {})
+            title = (record.get("title") or [""])[0]
+            expected = ev.pop("expected_title_contains", "")
+            if expected.lower() not in title.lower():
+                raise SystemExit(f"DOI {ev['identifier']}: título não confere ({title!r})")
+            published = (record.get("published", {}).get("date-parts") or [[None]])[0][0]
+            ev.update({
+                "title": title,
+                "journal": (record.get("container-title") or [None])[0],
+                "pubdate": str(published) if published else None,
+                "url": f"https://doi.org/{ev['identifier']}",
+                "verified_via": "Crossref REST (título conferido)",
+                "verified_at_utc": datetime.now(timezone.utc).isoformat(),
+            })
     pmids = sorted({ev["identifier"] for c in claims for ev in c["evidence"]
                     if ev["id_type"] == "PMID"})
     if not pmids:
