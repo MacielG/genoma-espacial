@@ -1,0 +1,502 @@
+{
+  "schema_version": "0.1.0",
+  "project": "Genoma Espacial",
+  "subtitle_pt": "Atlas visual do território do DNA humano",
+  "locus_id": "oca2_herc2",
+  "trait": {
+    "id": "eye-color",
+    "label_pt": "Cor dos olhos",
+    "status": "fase-0-teste"
+  },
+  "assembly": "GRCh38",
+  "coord_system": "1-based-inclusive",
+  "generated_at_utc": "2026-12-12T07:57:09.496003+00:00",
+  "genes": {
+    "OCA2": {
+      "ensembl": {
+        "ensembl_id": "ENSG00000104044",
+        "display_name": "OCA2",
+        "biotype": "protein_coding",
+        "description": "OCA2 melanosomal transmembrane protein [Source:HGNC Symbol;Acc:HGNC:8101]",
+        "chromosome": "15",
+        "start_1based_inclusive": 27754859,
+        "end_1based_inclusive": 28099664,
+        "strand": -1,
+        "assembly": "GRCh38"
+      },
+      "ncbi": {
+        "ncbi_gene_id": "4948",
+        "name": "OCA2",
+        "description": "OCA2 melanosomal transmembrane protein",
+        "chromosome": "15",
+        "chromosome_accession": "NC_000015.10",
+        "start_1based_inclusive": 27719008,
+        "end_1based_inclusive": 28099315,
+        "strand": -1,
+        "ensembl_gene_ids": [
+          "ENSG00000104044"
+        ],
+        "annotation_name": "GCF_000001405.40-RS_2026_11",
+        "annotation_release_date": "2026-11-07",
+        "assembly_name": "GRCh38.p14"
+      },
+      "ucsc_ncbi_refseq": {
+        "transcript_count": 30,
+        "transcripts": [
+          {
+            "transcript": "XM_047432607.1",
+            "chrom": "chr15",
+            "start_1based_inclusive": 27719008,
+            "end_1based_inclusive": 28085225,
+            "strand": "-"
+          },
+          {
+            "transcript": "XM_017022258.2",
+            "chrom": "chr15",
+            "start_1based_inclusive": 27719008,
+            "end_1based_inclusive": 28085226,
+            "strand": "-"
+          },
+          {
+            "transcript": "XM_017022264.2",
+            "chrom": "chr15",
+            "start_1based_inclusive": 27719008,
+            "end_1based_inclusive": 28085228,
+            "strand": "-"
+          },
+          {
+            "transcript": "XM_047432606.1",
+            "chrom": "chr15",
+            "start_1based_inclusive": 27719008,
+            "end_1based_inclusive": 28099315,
+            "strand": "-"
+          },
+          {
+            "transcript": "XM_047432614.1",
+            "chrom": "chr15",
+            "start_1based_inclusive": 27719008,
+            "end_1based_inclusive": 28099315,
+            "strand": "-"
+          },
+          {
+            "transcript": "XM_047432609.1",
+            "chrom": "chr15",
+            "start_1based_inclusive": 27719008,
+            "end_1based_inclusive": 28099315,
+            "strand": "-"
+          },
+          {
+            "transcript": "XM_047432618.1",
+            "chrom": "chr15",
+            "start_1based_inclusive": 27719008,
+            "end_1based_inclusive": 28099315,
+            "strand": "-"
+          },
+          {
+            "transcript": "XM_047432619.1",
+            "chrom": "chr15",
+            "start_1based_inclusive": 27719008,
+            "end_1based_inclusive": 28099315,
+            "strand": "-"
+          },
+          {
+            "transcript": "XM_017022261.2",
+            "chrom": "chr15",
+            "start_1based_inclusive": 27754875,
+            "end_1based_inclusive": 28080902,
+            "strand": "-"
+          },
+          {
+            "transcript": "XM_017022259.2",
+            "chrom": "chr15",
+            "start_1based_inclusive": 27754875,
+            "end_1based_inclusive": 28085222,
+            "strand": "-"
+          },
+          {
+            "transcript": "XM_047432610.1",
+            "chrom": "chr15",
+            "start_1based_inclusive": 27754875,
+            "end_1based_inclusive": 28085222,
+            "strand": "-"
+          },
+          {
+            "transcript": "XM_017022256.2",
+            "chrom": "chr15",
+            "start_1based_inclusive": 27754875,
+            "end_1based_inclusive": 28085223,
+            "strand": "-"
+          },
+          {
+            "transcript": "XM_047432616.1",
+            "chrom": "chr15",
+            "start_1based_inclusive": 27754875,
+            "end_1based_inclusive": 28085223,
+            "strand": "-"
+          },
+          {
+            "transcript": "XM_017022263.2",
+            "chrom": "chr15",
+            "start_1based_inclusive": 27754875,
+            "end_1based_inclusive": 28085224,
+            "strand": "-"
+          },
+          {
+            "transcript": "XM_017022257.2",
+            "chrom": "chr15",
+            "start_1based_inclusive": 27754875,
+            "end_1based_inclusive": 28085224,
+            "strand": "-"
+          },
+          {
+            "transcript": "XM_047432615.1",
+            "chrom": "chr15",
+            "start_1based_inclusive": 27754875,
+            "end_1based_inclusive": 28085225,
+            "strand": "-"
+          },
+          {
+            "transcript": "XM_017022260.2",
+            "chrom": "chr15",
+            "start_1based_inclusive": 27754875,
+            "end_1based_inclusive": 28085225,
+            "strand": "-"
+          },
+          {
+            "transcript": "XM_017022255.2",
+            "chrom": "chr15",
+            "start_1based_inclusive": 27754875,
+            "end_1based_inclusive": 28085225,
+            "strand": "-"
+          },
+          {
+            "transcript": "XM_017022262.2",
+            "chrom": "chr15",
+            "start_1based_inclusive": 27754875,
+            "end_1based_inclusive": 28085227,
+            "strand": "-"
+          },
+          {
+            "transcript": "XM_011521640.3",
+            "chrom": "chr15",
+            "start_1based_inclusive": 27754875,
+            "end_1based_inclusive": 28099315,
+            "strand": "-"
+          },
+          {
+            "transcript": "NM_000275.3",
+            "chrom": "chr15",
+            "start_1based_inclusive": 27754875,
+            "end_1based_inclusive": 28099315,
+            "strand": "-"
+          },
+          {
+            "transcript": "XM_047432612.1",
+            "chrom": "chr15",
+            "start_1based_inclusive": 27754875,
+            "end_1based_inclusive": 28099315,
+            "strand": "-"
+          },
+          {
+            "transcript": "XM_047432613.1",
+            "chrom": "chr15",
+            "start_1based_inclusive": 27754875,
+            "end_1based_inclusive": 28099315,
+            "strand": "-"
+          },
+          {
+            "transcript": "XM_047432605.1",
+            "chrom": "chr15",
+            "start_1based_inclusive": 27754875,
+            "end_1based_inclusive": 28099315,
+            "strand": "-"
+          },
+          {
+            "transcript": "NM_001300984.2",
+            "chrom": "chr15",
+            "start_1based_inclusive": 27754875,
+            "end_1based_inclusive": 28099315,
+            "strand": "-"
+          },
+          {
+            "transcript": "XM_047432617.1",
+            "chrom": "chr15",
+            "start_1based_inclusive": 27754875,
+            "end_1based_inclusive": 28099315,
+            "strand": "-"
+          },
+          {
+            "transcript": "XM_047432608.1",
+            "chrom": "chr15",
+            "start_1based_inclusive": 27754875,
+            "end_1based_inclusive": 28099315,
+            "strand": "-"
+          },
+          {
+            "transcript": "XM_047432611.1",
+            "chrom": "chr15",
+            "start_1based_inclusive": 27754875,
+            "end_1based_inclusive": 28099315,
+            "strand": "-"
+          },
+          {
+            "transcript": "XM_017022265.2",
+            "chrom": "chr15",
+            "start_1based_inclusive": 27949736,
+            "end_1based_inclusive": 28085229,
+            "strand": "-"
+          },
+          {
+            "transcript": "XR_001751294.2",
+            "chrom": "chr15",
+            "start_1based_inclusive": 27957649,
+            "end_1based_inclusive": 28085230,
+            "strand": "-"
+          }
+        ],
+        "gene_span_1based_inclusive": [
+          27719008,
+          28099315
+        ]
+      }
+    },
+    "HERC2": {
+      "ensembl": {
+        "ensembl_id": "ENSG00000128731",
+        "display_name": "HERC2",
+        "biotype": "protein_coding",
+        "description": "HECT and RLD domain containing E3 ubiquitin protein ligase 2 [Source:HGNC Symbol;Acc:HGNC:4868]",
+        "chromosome": "15",
+        "start_1based_inclusive": 28111040,
+        "end_1based_inclusive": 28322179,
+        "strand": -1,
+        "assembly": "GRCh38"
+      },
+      "ncbi": {
+        "ncbi_gene_id": "8924",
+        "name": "HERC2",
+        "description": "HECT and RLD domain containing E3 ubiquitin protein ligase 2",
+        "chromosome": "15",
+        "chromosome_accession": "NC_000015.10",
+        "start_1based_inclusive": 28111040,
+        "end_1based_inclusive": 28322179,
+        "strand": -1,
+        "ensembl_gene_ids": [
+          "ENSG00000128731"
+        ],
+        "annotation_name": "GCF_000001405.40-RS_2026_11",
+        "annotation_release_date": "2026-11-07",
+        "assembly_name": "GRCh38.p14"
+      },
+      "ucsc_ncbi_refseq": {
+        "transcript_count": 12,
+        "transcripts": [
+          {
+            "transcript": "XM_017022698.2",
+            "chrom": "chr15",
+            "start_1based_inclusive": 28111040,
+            "end_1based_inclusive": 28212937,
+            "strand": "-"
+          },
+          {
+            "transcript": "XM_017022697.2",
+            "chrom": "chr15",
+            "start_1based_inclusive": 28111040,
+            "end_1based_inclusive": 28213729,
+            "strand": "-"
+          },
+          {
+            "transcript": "XM_047433207.1",
+            "chrom": "chr15",
+            "start_1based_inclusive": 28111040,
+            "end_1based_inclusive": 28280223,
+            "strand": "-"
+          },
+          {
+            "transcript": "XM_017022696.2",
+            "chrom": "chr15",
+            "start_1based_inclusive": 28111040,
+            "end_1based_inclusive": 28299762,
+            "strand": "-"
+          },
+          {
+            "transcript": "XM_047433206.1",
+            "chrom": "chr15",
+            "start_1based_inclusive": 28111040,
+            "end_1based_inclusive": 28299804,
+            "strand": "-"
+          },
+          {
+            "transcript": "XM_017022695.1",
+            "chrom": "chr15",
+            "start_1based_inclusive": 28111040,
+            "end_1based_inclusive": 28312874,
+            "strand": "-"
+          },
+          {
+            "transcript": "XM_005268276.6",
+            "chrom": "chr15",
+            "start_1based_inclusive": 28111040,
+            "end_1based_inclusive": 28317849,
+            "strand": "-"
+          },
+          {
+            "transcript": "NM_004667.6",
+            "chrom": "chr15",
+            "start_1based_inclusive": 28111040,
+            "end_1based_inclusive": 28322179,
+            "strand": "-"
+          },
+          {
+            "transcript": "XM_006720726.4",
+            "chrom": "chr15",
+            "start_1based_inclusive": 28111040,
+            "end_1based_inclusive": 28322179,
+            "strand": "-"
+          },
+          {
+            "transcript": "XM_006720727.4",
+            "chrom": "chr15",
+            "start_1based_inclusive": 28111040,
+            "end_1based_inclusive": 28322179,
+            "strand": "-"
+          },
+          {
+            "transcript": "XM_047433208.1",
+            "chrom": "chr15",
+            "start_1based_inclusive": 28177018,
+            "end_1based_inclusive": 28322179,
+            "strand": "-"
+          },
+          {
+            "transcript": "XM_047433209.1",
+            "chrom": "chr15",
+            "start_1based_inclusive": 28196215,
+            "end_1based_inclusive": 28322179,
+            "strand": "-"
+          }
+        ],
+        "gene_span_1based_inclusive": [
+          28111040,
+          28322179
+        ]
+      }
+    }
+  },
+  "cross_checks": [
+    {
+      "symbol": "OCA2",
+      "same_chromosome": true,
+      "same_strand": true,
+      "intervals_overlap": true,
+      "boundary_difference_bp": {
+        "start_ensembl_minus_ncbi": 35851,
+        "end_ensembl_minus_ncbi": 349
+      },
+      "note": "Ensembl/GENCODE e NCBI RefSeq anotam fronteiras de gene de formas diferentes; exigimos mesmo cromossomo, mesma fita, identidade cruzada e sobreposição comum — e exibimos a diferença, nunca a escondemos."
+    },
+    {
+      "symbol": "HERC2",
+      "same_chromosome": true,
+      "same_strand": true,
+      "intervals_overlap": true,
+      "boundary_difference_bp": {
+        "start_ensembl_minus_ncbi": 0,
+        "end_ensembl_minus_ncbi": 0
+      },
+      "note": "Ensembl/GENCODE e NCBI RefSeq anotam fronteiras de gene de formas diferentes; exigimos mesmo cromossomo, mesma fita, identidade cruzada e sobreposição comum — e exibimos a diferença, nunca a escondemos."
+    }
+  ],
+  "claims": [],
+  "sources": [
+    {
+      "provenance_id": "ensembl-info-data",
+      "database": "Ensembl REST",
+      "query_url": "https://rest.ensembl.org/info/data/?content-type=application/json",
+      "retrieved_at_utc": "2026-12-12T07:56:47.827533+00:00",
+      "response_sha256": "86e87c46ae1a424702676493d024d0508ce60f6c951b0b2803ce10269e09c20c",
+      "raw_file": "data/raw/ensembl-info-data.json",
+      "database_version": "versão não retornada neste endpoint; vale a data da coleta",
+      "assembly": "GRCh38",
+      "method": "GET"
+    },
+    {
+      "provenance_id": "ensembl-info-assembly",
+      "database": "Ensembl REST",
+      "query_url": "https://rest.ensembl.org/info/assembly/homo_sapiens?content-type=application/json",
+      "retrieved_at_utc": "2026-12-12T07:56:49.738231+00:00",
+      "response_sha256": "6ebb026e68f41997cfac7f4b8d4f483cf63dd088c5d5d3c5c2f8130f4cadcf88",
+      "raw_file": "data/raw/ensembl-info-assembly.json",
+      "database_version": "Ensembl release 116",
+      "assembly": "GRCh38",
+      "method": "GET"
+    },
+    {
+      "provenance_id": "ensembl-lookup-symbol",
+      "database": "Ensembl REST",
+      "query_url": "https://rest.ensembl.org/lookup/symbol/homo_sapiens",
+      "retrieved_at_utc": "2026-12-12T07:56:51.404906+00:00",
+      "response_sha256": "217de065fcaa414c5e464f2da4831976246af9b2a23e5035edf1df6ab4ed9e0b",
+      "raw_file": "data/raw/ensembl-lookup-symbol.json",
+      "database_version": "Ensembl release 116",
+      "assembly": "GRCh38",
+      "method": "POST JSON"
+    },
+    {
+      "provenance_id": "ncbi-datasets-oca2",
+      "database": "NCBI Datasets v2",
+      "query_url": "https://api.ncbi.nlm.nih.gov/datasets/v2/gene/symbol/OCA2/taxon/human",
+      "retrieved_at_utc": "2026-12-12T07:56:52.642388+00:00",
+      "response_sha256": "8519a3bb934753db832008d98231f007b30e37130ec162d38dec7e0ea9195062",
+      "raw_file": "data/raw/ncbi-datasets-oca2.json",
+      "database_version": "anotação GCF_000001405.40-RS_2026_11 (GRCh38.p14, 2026-11-07)",
+      "assembly": "GRCh38",
+      "method": "GET"
+    },
+    {
+      "provenance_id": "ncbi-datasets-herc2",
+      "database": "NCBI Datasets v2",
+      "query_url": "https://api.ncbi.nlm.nih.gov/datasets/v2/gene/symbol/HERC2/taxon/human",
+      "retrieved_at_utc": "2026-12-12T07:56:53.755301+00:00",
+      "response_sha256": "9dadc0038c32d71964eef51d711e47d99ec23eb2ebabe862827603cfdd9bc336",
+      "raw_file": "data/raw/ncbi-datasets-herc2.json",
+      "database_version": "anotação GCF_000001405.40-RS_2026_11 (GRCh38.p14, 2026-11-07)",
+      "assembly": "GRCh38",
+      "method": "GET"
+    },
+    {
+      "provenance_id": "ensembl-xrefs-oca2",
+      "database": "Ensembl REST",
+      "query_url": "https://rest.ensembl.org/xrefs/id/ENSG00000104044?content-type=application/json",
+      "retrieved_at_utc": "2026-12-12T07:57:01.690337+00:00",
+      "response_sha256": "91621138827ebfdbee98e8932e2ff17606a8af4079668f04deb8b0b3fd4a0365",
+      "raw_file": "data/raw/ensembl-xrefs-oca2.json",
+      "database_version": "versão não retornada neste endpoint; vale a data da coleta",
+      "assembly": "GRCh38",
+      "method": "GET"
+    },
+    {
+      "provenance_id": "ensembl-xrefs-herc2",
+      "database": "Ensembl REST",
+      "query_url": "https://rest.ensembl.org/xrefs/id/ENSG00000128731?content-type=application/json",
+      "retrieved_at_utc": "2026-12-12T07:57:06.937460+00:00",
+      "response_sha256": "b2fac4beeee4a0f887d1bd352f812804dccc1025c015d00cd40a2096d692c0e7",
+      "raw_file": "data/raw/ensembl-xrefs-herc2.json",
+      "database_version": "versão não retornada neste endpoint; vale a data da coleta",
+      "assembly": "GRCh38",
+      "method": "GET"
+    },
+    {
+      "provenance_id": "ucsc-ncbirefseq",
+      "database": "UCSC Genome Browser REST",
+      "query_url": "https://api.genome.ucsc.edu/getData/track?genome=hg38&track=ncbiRefSeq&chrom=chr15&start=27754858&end=28322179&maxItemsOutput=10000",
+      "retrieved_at_utc": "2026-12-12T07:57:09.495242+00:00",
+      "response_sha256": "3b82e390f4f63342a5c9581d0c875101c2f5235b3896b0ad5073aa70cff815f6",
+      "raw_file": "data/raw/ucsc-ncbirefseq.json",
+      "database_version": "hg38, trilha ncbiRefSeq (RefSeq público); dataTime retornado: 2025-08-13T08:30:38",
+      "assembly": "GRCh38",
+      "method": "GET"
+    }
+  ],
+  "disclaimer_pt": "Atlas educacional — não é ferramenta diagnóstica nem orientação médica."
+}
