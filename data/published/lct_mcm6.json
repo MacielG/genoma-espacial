@@ -10,7 +10,7 @@
   },
   "assembly": "GRCh38",
   "coord_system": "1-based-inclusive",
-  "generated_at_utc": "2026-12-12T20:27:08.798564+00:00",
+  "generated_at_utc": "2026-12-12T22:46:45.873567+00:00",
   "genes": {
     "LCT": {
       "ensembl": {
@@ -146,13 +146,20 @@
       "associated_allele_reference_strand": "A",
       "associated_allele_opposite_strand": "T",
       "most_severe_consequence": "intron_variant",
+      "brazilian_frequency": {
+        "cohort_label_pt": "Brasil — idosos de São Paulo (ABraOM/SABE)",
+        "associated_allele": "A",
+        "observed": true,
+        "associated_allele_frequency": 0.253629,
+        "note_pt": "Amostra de idosos paulistanos da coorte SABE; não representa o Brasil inteiro."
+      },
       "frequencies_by_ancestry": [
         {
           "population_code": "gnomADg:ami",
           "population_label_pt": "Amish",
           "allele_frequencies": {
-            "A": 0.7676,
-            "G": 0.2324
+            "G": 0.2324,
+            "A": 0.7676
           },
           "associated_allele_frequency": 0.7676
         },
@@ -160,8 +167,8 @@
           "population_code": "gnomADg:nfe",
           "population_label_pt": "Europeus não finlandeses",
           "allele_frequencies": {
-            "A": 0.6353,
-            "G": 0.3647
+            "G": 0.3647,
+            "A": 0.6353
           },
           "associated_allele_frequency": 0.6353
         },
@@ -169,8 +176,8 @@
           "population_code": "gnomADg:fin",
           "population_label_pt": "Finlandeses",
           "allele_frequencies": {
-            "G": 0.4225,
-            "A": 0.5775
+            "A": 0.5775,
+            "G": 0.4225
           },
           "associated_allele_frequency": 0.5775
         },
@@ -187,8 +194,8 @@
           "population_code": "gnomADg:amr",
           "population_label_pt": "Latino-americanos (amostra admista)",
           "allele_frequencies": {
-            "G": 0.7725,
-            "A": 0.2275
+            "A": 0.2275,
+            "G": 0.7725
           },
           "associated_allele_frequency": 0.2275
         },
@@ -214,8 +221,8 @@
           "population_code": "gnomADg:afr",
           "population_label_pt": "Africanos",
           "allele_frequencies": {
-            "A": 0.1211,
-            "G": 0.8789
+            "G": 0.8789,
+            "A": 0.1211
           },
           "associated_allele_frequency": 0.1211
         },
@@ -232,8 +239,8 @@
           "population_code": "gnomADg:eas",
           "population_label_pt": "Leste-asiáticos",
           "allele_frequencies": {
-            "G": 0.9979,
-            "A": 0.002121
+            "A": 0.002121,
+            "G": 0.9979
           },
           "associated_allele_frequency": 0.002121
         }
@@ -251,6 +258,13 @@
       "associated_allele_reference_strand": "C",
       "associated_allele_opposite_strand": "G",
       "most_severe_consequence": "intron_variant",
+      "brazilian_frequency": {
+        "cohort_label_pt": "Brasil — idosos de São Paulo (ABraOM/SABE)",
+        "associated_allele": "C",
+        "observed": false,
+        "associated_allele_frequency": null,
+        "note_pt": "Amostra de idosos paulistanos da coorte SABE; não representa o Brasil inteiro."
+      },
       "frequencies_by_ancestry": [
         {
           "population_code": "gnomADg:mid",
@@ -265,8 +279,8 @@
           "population_code": "gnomADg:remaining",
           "population_label_pt": "Outros grupos",
           "allele_frequencies": {
-            "C": 0.004253,
-            "A": 0.9957
+            "A": 0.9957,
+            "C": 0.004253
           },
           "associated_allele_frequency": 0.004253
         },
@@ -275,8 +289,8 @@
           "population_label_pt": "Latino-americanos (amostra admista)",
           "allele_frequencies": {
             "C": 0.002617,
-            "G": 0.0001309,
-            "A": 0.9973
+            "A": 0.9973,
+            "G": 0.0001309
           },
           "associated_allele_frequency": 0.002617
         },
@@ -285,8 +299,8 @@
           "population_label_pt": "Sul-asiáticos",
           "allele_frequencies": {
             "G": 0.0002071,
-            "C": 0.0002071,
-            "A": 0.9996
+            "A": 0.9996,
+            "C": 0.0002071
           },
           "associated_allele_frequency": 0.0002071
         },
@@ -294,8 +308,8 @@
           "population_code": "gnomADg:afr",
           "population_label_pt": "Africanos",
           "allele_frequencies": {
-            "G": 4.809e-05,
             "C": 9.618e-05,
+            "G": 4.809e-05,
             "A": 0.9999
           },
           "associated_allele_frequency": 9.618e-05
@@ -355,6 +369,13 @@
       "associated_allele_reference_strand": "G",
       "associated_allele_opposite_strand": "C",
       "most_severe_consequence": "intron_variant",
+      "brazilian_frequency": {
+        "cohort_label_pt": "Brasil — idosos de São Paulo (ABraOM/SABE)",
+        "associated_allele": "G",
+        "observed": false,
+        "associated_allele_frequency": null,
+        "note_pt": "Amostra de idosos paulistanos da coorte SABE; não representa o Brasil inteiro."
+      },
       "frequencies_by_ancestry": [
         {
           "population_code": "gnomADg:afr",
@@ -419,8 +440,8 @@
           "population_code": "gnomADg:remaining",
           "population_label_pt": "Outros grupos",
           "allele_frequencies": {
-            "C": 0.9995,
-            "T": 0.0004739
+            "T": 0.0004739,
+            "C": 0.9995
           },
           "associated_allele_frequency": 0.0
         },
@@ -437,8 +458,8 @@
           "population_code": "gnomADg:eas",
           "population_label_pt": "Leste-asiáticos",
           "allele_frequencies": {
-            "C": 0.9983,
-            "T": 0.001735
+            "T": 0.001735,
+            "C": 0.9983
           },
           "associated_allele_frequency": 0.0
         }
@@ -456,13 +477,20 @@
       "associated_allele_reference_strand": "C",
       "associated_allele_opposite_strand": "G",
       "most_severe_consequence": "intron_variant",
+      "brazilian_frequency": {
+        "cohort_label_pt": "Brasil — idosos de São Paulo (ABraOM/SABE)",
+        "associated_allele": "C",
+        "observed": false,
+        "associated_allele_frequency": null,
+        "note_pt": "Amostra de idosos paulistanos da coorte SABE; não representa o Brasil inteiro."
+      },
       "frequencies_by_ancestry": [
         {
           "population_code": "gnomADg:afr",
           "population_label_pt": "Africanos",
           "allele_frequencies": {
-            "G": 0.9999,
-            "C": 0.0001206
+            "C": 0.0001206,
+            "G": 0.9999
           },
           "associated_allele_frequency": 0.0001206
         },
@@ -568,7 +596,39 @@
         "associations": 2
       }
     ],
-    "note_pt": "Associações curadas pelo GWAS Catalog sob o termo de ontologia 'eye colour measurement', que reúne medidas diferentes de cor da íris (e até de retina). Contagem de associações não é contagem de causas: GWAS aponta o quarteirão, não o culpado."
+    "sampled_associations": 2,
+    "manhattan_points": [
+      {
+        "chromosome": "13",
+        "position": 82218857,
+        "neglog10_p": 6.0
+      }
+    ],
+    "chromosome_lengths": {
+      "20": 64444167,
+      "13": 114364328,
+      "22": 50818468,
+      "10": 133797422,
+      "6": 170805979,
+      "19": 58617616,
+      "14": 107043718,
+      "18": 80373285,
+      "2": 242193529,
+      "4": 190214555,
+      "21": 46709983,
+      "9": 138394717,
+      "11": 135086622,
+      "17": 83257441,
+      "8": 145138636,
+      "7": 159345973,
+      "15": 101991189,
+      "12": 133275309,
+      "1": 248956422,
+      "16": 90338345,
+      "5": 181538259,
+      "3": 198295559
+    },
+    "note_pt": "Associações curadas pelo GWAS Catalog sob o termo de ontologia 'lactose tolerance test'. Contagem de associações não é contagem de causas: GWAS aponta o quarteirão, não o culpado."
   },
   "claims": [
     {
@@ -585,7 +645,7 @@
           "pubdate": "2017 Aug 31",
           "url": "https://pubmed.ncbi.nlm.nih.gov/28426286/",
           "verified_via": "NCBI PubMed E-utilities esummary (título conferido)",
-          "verified_at_utc": "2026-12-12T20:27:16.507567+00:00"
+          "verified_at_utc": "2026-12-12T22:47:16.007810+00:00"
         }
       ]
     },
@@ -603,7 +663,7 @@
           "pubdate": "2017 Aug 31",
           "url": "https://pubmed.ncbi.nlm.nih.gov/28426286/",
           "verified_via": "NCBI PubMed E-utilities esummary (título conferido)",
-          "verified_at_utc": "2026-12-12T20:27:16.507567+00:00"
+          "verified_at_utc": "2026-12-12T22:47:16.007810+00:00"
         }
       ]
     },
@@ -621,7 +681,7 @@
           "pubdate": "2007 Jan",
           "url": "https://pubmed.ncbi.nlm.nih.gov/17159977/",
           "verified_via": "NCBI PubMed E-utilities esummary (título conferido)",
-          "verified_at_utc": "2026-12-12T20:27:16.507567+00:00"
+          "verified_at_utc": "2026-12-12T22:47:16.007810+00:00"
         }
       ]
     },
@@ -639,7 +699,7 @@
           "pubdate": "2004 Jun",
           "url": "https://pubmed.ncbi.nlm.nih.gov/15106124/",
           "verified_via": "NCBI PubMed E-utilities esummary (título conferido)",
-          "verified_at_utc": "2026-12-12T20:27:16.507567+00:00"
+          "verified_at_utc": "2026-12-12T22:47:16.007810+00:00"
         }
       ]
     },
@@ -657,7 +717,7 @@
           "pubdate": "2014 Apr 3",
           "url": "https://pubmed.ncbi.nlm.nih.gov/24630847/",
           "verified_via": "NCBI PubMed E-utilities esummary (título conferido)",
-          "verified_at_utc": "2026-12-12T20:27:16.507567+00:00"
+          "verified_at_utc": "2026-12-12T22:47:16.007810+00:00"
         }
       ]
     },
@@ -675,7 +735,7 @@
           "pubdate": "2017 Aug 31",
           "url": "https://pubmed.ncbi.nlm.nih.gov/28426286/",
           "verified_via": "NCBI PubMed E-utilities esummary (título conferido)",
-          "verified_at_utc": "2026-12-12T20:27:16.507567+00:00"
+          "verified_at_utc": "2026-12-12T22:47:16.007810+00:00"
         }
       ]
     }
@@ -685,7 +745,7 @@
       "provenance_id": "lct_mcm6-ensembl-info-data",
       "database": "Ensembl REST",
       "query_url": "https://rest.ensembl.org/info/data/?content-type=application/json",
-      "retrieved_at_utc": "2026-12-12T20:26:59.398419+00:00",
+      "retrieved_at_utc": "2026-12-12T22:46:15.665300+00:00",
       "response_sha256": "86e87c46ae1a424702676493d024d0508ce60f6c951b0b2803ce10269e09c20c",
       "raw_file": "data/raw/lct_mcm6-ensembl-info-data.json",
       "database_version": "versão não retornada neste endpoint; vale a data da coleta",
@@ -696,8 +756,8 @@
       "provenance_id": "lct_mcm6-ensembl-info-assembly",
       "database": "Ensembl REST",
       "query_url": "https://rest.ensembl.org/info/assembly/homo_sapiens?content-type=application/json",
-      "retrieved_at_utc": "2026-12-12T20:27:00.716202+00:00",
-      "response_sha256": "f3b3b10bd44a17eba93d246336ccea38b3d86adbf945755f305034b74971ade6",
+      "retrieved_at_utc": "2026-12-12T22:46:16.969462+00:00",
+      "response_sha256": "8a3550ee13afbe6fce64d03b267b1281916dfadd8794d6d46267c94b085f4c3e",
       "raw_file": "data/raw/lct_mcm6-ensembl-info-assembly.json",
       "database_version": "Ensembl release 116",
       "assembly": "GRCh38",
@@ -707,8 +767,8 @@
       "provenance_id": "lct_mcm6-ensembl-lookup-symbol",
       "database": "Ensembl REST",
       "query_url": "https://rest.ensembl.org/lookup/symbol/homo_sapiens",
-      "retrieved_at_utc": "2026-12-12T20:27:02.161132+00:00",
-      "response_sha256": "735416dbe96ee81d52f319623532dbdbfc4f79253c8c4e7ff4d82a2f45168286",
+      "retrieved_at_utc": "2026-12-12T22:46:24.294729+00:00",
+      "response_sha256": "a805dd18e96a39fc94bde921dabe7866c35f6ba747ffc9fe3388bae5bd9c8775",
       "raw_file": "data/raw/lct_mcm6-ensembl-lookup-symbol.json",
       "database_version": "Ensembl release 116",
       "assembly": "GRCh38",
@@ -718,7 +778,7 @@
       "provenance_id": "lct_mcm6-ncbi-datasets-lct",
       "database": "NCBI Datasets v2",
       "query_url": "https://api.ncbi.nlm.nih.gov/datasets/v2/gene/symbol/LCT/taxon/human",
-      "retrieved_at_utc": "2026-12-12T20:27:03.121426+00:00",
+      "retrieved_at_utc": "2026-12-12T22:46:25.826886+00:00",
       "response_sha256": "0a604a951bf436d00dd35c98b3e94b7bab8a3b9ec4ea3b37c3686a7113261f7a",
       "raw_file": "data/raw/lct_mcm6-ncbi-datasets-lct.json",
       "database_version": "anotação GCF_000001405.40-RS_2026_11 (GRCh38.p14, 2026-11-07)",
@@ -729,7 +789,7 @@
       "provenance_id": "lct_mcm6-ncbi-datasets-mcm6",
       "database": "NCBI Datasets v2",
       "query_url": "https://api.ncbi.nlm.nih.gov/datasets/v2/gene/symbol/MCM6/taxon/human",
-      "retrieved_at_utc": "2026-12-12T20:27:04.075075+00:00",
+      "retrieved_at_utc": "2026-12-12T22:46:27.004726+00:00",
       "response_sha256": "3e1846e057a1a09878957bd2159315247faf2c58d66cff16acbd403fb92fada8",
       "raw_file": "data/raw/lct_mcm6-ncbi-datasets-mcm6.json",
       "database_version": "anotação GCF_000001405.40-RS_2026_11 (GRCh38.p14, 2026-11-07)",
@@ -740,8 +800,8 @@
       "provenance_id": "lct_mcm6-ensembl-xrefs-lct",
       "database": "Ensembl REST",
       "query_url": "https://rest.ensembl.org/xrefs/id/ENSG00000115850?content-type=application/json",
-      "retrieved_at_utc": "2026-12-12T20:27:05.300469+00:00",
-      "response_sha256": "740f80c2681cda195e0d8e36a6e41233cfac8131d6e27dfa9fde0d480aacae43",
+      "retrieved_at_utc": "2026-12-12T22:46:28.397803+00:00",
+      "response_sha256": "ad590c3a9af4b4db7b9e5850fc8b1b742b1b4607a6c0e4656d978e662900b32f",
       "raw_file": "data/raw/lct_mcm6-ensembl-xrefs-lct.json",
       "database_version": "versão não retornada neste endpoint; vale a data da coleta",
       "assembly": "GRCh38",
@@ -751,8 +811,8 @@
       "provenance_id": "lct_mcm6-ensembl-xrefs-mcm6",
       "database": "Ensembl REST",
       "query_url": "https://rest.ensembl.org/xrefs/id/ENSG00000076003?content-type=application/json",
-      "retrieved_at_utc": "2026-12-12T20:27:06.666554+00:00",
-      "response_sha256": "310957e7310aea971a7c4ac03a017a612a80dcaf7e8a9fc07623c840bb8bb8f9",
+      "retrieved_at_utc": "2026-12-12T22:46:43.776344+00:00",
+      "response_sha256": "43ce3fef4fdd87650f5f54133bdee4418f9988d17ac58b4b5b23dc88bf9dd6ef",
       "raw_file": "data/raw/lct_mcm6-ensembl-xrefs-mcm6.json",
       "database_version": "versão não retornada neste endpoint; vale a data da coleta",
       "assembly": "GRCh38",
@@ -762,8 +822,8 @@
       "provenance_id": "lct_mcm6-ucsc-ncbirefseq",
       "database": "UCSC Genome Browser REST",
       "query_url": "https://api.genome.ucsc.edu/getData/track?genome=hg38&track=ncbiRefSeq&chrom=chr2&start=135787849&end=135876484&maxItemsOutput=10000",
-      "retrieved_at_utc": "2026-12-12T20:27:08.798281+00:00",
-      "response_sha256": "50b1384a6f1d1f25d78886387f4b8d946559de9e0ef1f9562de655b388a07253",
+      "retrieved_at_utc": "2026-12-12T22:46:45.870761+00:00",
+      "response_sha256": "c97b2da52c6cc3c79819081105942d2ece4e8183efaaecc7a7dbb5babfca9c49",
       "raw_file": "data/raw/lct_mcm6-ucsc-ncbirefseq.json",
       "database_version": "hg38, trilha ncbiRefSeq (RefSeq público); dataTime retornado: 2025-08-13T08:30:38",
       "assembly": "GRCh38",
@@ -773,54 +833,98 @@
       "provenance_id": "lct_mcm6-ensembl-variation-rs4988235",
       "database": "Ensembl REST",
       "query_url": "https://rest.ensembl.org/variation/human/rs4988235?content-type=application/json;pops=1",
-      "retrieved_at_utc": "2026-12-12T20:27:10.081435+00:00",
-      "response_sha256": "e088234016be17a56a402e11b2399628cb9cc95f39573f36500a9875bee627c9",
+      "retrieved_at_utc": "2026-12-12T22:46:48.751985+00:00",
+      "response_sha256": "17a3578705256279e69edc540d726bee8ee7ae31cb099af773fb8ab0ff83d296",
       "raw_file": "data/raw/lct_mcm6-ensembl-variation-rs4988235.json",
       "database_version": "versão não retornada neste endpoint; vale a data da coleta",
       "assembly": "GRCh38",
       "method": "GET"
     },
     {
+      "provenance_id": "lct_mcm6-abraom-rs4988235",
+      "database": "ABraOM via UCSC Genome Browser (trilha varFreqs)",
+      "query_url": "https://hgdownload.soe.ucsc.edu/gbdb/hg38/varFreqs/abraom/abraom.vcf.gz",
+      "retrieved_at_utc": "2026-12-12T22:46:49.872177+00:00",
+      "database_version": "SABE-WGS-1171; uso acadêmico, citar Naslavsky et al. Nat Commun 2022",
+      "method": "consulta tabix por intervalo (range request), extrato auditado",
+      "raw_file": "data/raw/lct_mcm6-abraom-rs4988235.json",
+      "response_sha256": "f80ec0fd0200c3719591c263185ca8c86b6e39f7adeb729bd1ad5b1118718ef7",
+      "assembly": "GRCh38"
+    },
+    {
       "provenance_id": "lct_mcm6-ensembl-variation-rs41380347",
       "database": "Ensembl REST",
       "query_url": "https://rest.ensembl.org/variation/human/rs41380347?content-type=application/json;pops=1",
-      "retrieved_at_utc": "2026-12-12T20:27:11.354625+00:00",
-      "response_sha256": "b41b7cfe3a5d90e2c8f79e00fb14dc86e8f559c2f28027f8d57aca615a1decb7",
+      "retrieved_at_utc": "2026-12-12T22:46:58.295905+00:00",
+      "response_sha256": "0b51d6663006901cb137d958d135d34b2758d03c3293dcd0efe2d04f7d8ffb42",
       "raw_file": "data/raw/lct_mcm6-ensembl-variation-rs41380347.json",
       "database_version": "versão não retornada neste endpoint; vale a data da coleta",
       "assembly": "GRCh38",
       "method": "GET"
     },
     {
+      "provenance_id": "lct_mcm6-abraom-rs41380347",
+      "database": "ABraOM via UCSC Genome Browser (trilha varFreqs)",
+      "query_url": "https://hgdownload.soe.ucsc.edu/gbdb/hg38/varFreqs/abraom/abraom.vcf.gz",
+      "retrieved_at_utc": "2026-12-12T22:46:59.332574+00:00",
+      "database_version": "SABE-WGS-1171; uso acadêmico, citar Naslavsky et al. Nat Commun 2022",
+      "method": "consulta tabix por intervalo (range request), extrato auditado",
+      "raw_file": "data/raw/lct_mcm6-abraom-rs41380347.json",
+      "response_sha256": "73e5797ec0206f612924a6cc8ad2841594472c565a7bf8fc8ba89135c30a377b",
+      "assembly": "GRCh38"
+    },
+    {
       "provenance_id": "lct_mcm6-ensembl-variation-rs145946881",
       "database": "Ensembl REST",
       "query_url": "https://rest.ensembl.org/variation/human/rs145946881?content-type=application/json;pops=1",
-      "retrieved_at_utc": "2026-12-12T20:27:12.847102+00:00",
-      "response_sha256": "8ed3ee81ff2a8ec4d9c6bcd0fe8b8c4542b9dee2256f05cc5fe95e1afab77469",
+      "retrieved_at_utc": "2026-12-12T22:47:03.141991+00:00",
+      "response_sha256": "2149f6d27162ffe98634457097f39d6dcc62e879b2ca4bc188760e22c1a6d544",
       "raw_file": "data/raw/lct_mcm6-ensembl-variation-rs145946881.json",
       "database_version": "versão não retornada neste endpoint; vale a data da coleta",
       "assembly": "GRCh38",
       "method": "GET"
     },
     {
+      "provenance_id": "lct_mcm6-abraom-rs145946881",
+      "database": "ABraOM via UCSC Genome Browser (trilha varFreqs)",
+      "query_url": "https://hgdownload.soe.ucsc.edu/gbdb/hg38/varFreqs/abraom/abraom.vcf.gz",
+      "retrieved_at_utc": "2026-12-12T22:47:04.126204+00:00",
+      "database_version": "SABE-WGS-1171; uso acadêmico, citar Naslavsky et al. Nat Commun 2022",
+      "method": "consulta tabix por intervalo (range request), extrato auditado",
+      "raw_file": "data/raw/lct_mcm6-abraom-rs145946881.json",
+      "response_sha256": "9428f891fae592b543f75db6720ae058c10b24adc58de2977f03f1cf4c254607",
+      "assembly": "GRCh38"
+    },
+    {
       "provenance_id": "lct_mcm6-ensembl-variation-rs41525747",
       "database": "Ensembl REST",
       "query_url": "https://rest.ensembl.org/variation/human/rs41525747?content-type=application/json;pops=1",
-      "retrieved_at_utc": "2026-12-12T20:27:14.096421+00:00",
-      "response_sha256": "a91caef4891af00bafaacca1d8db5c628da0b0dc988b0b494a5ddbfe192ab619",
+      "retrieved_at_utc": "2026-12-12T22:47:12.409626+00:00",
+      "response_sha256": "9e3b1688d57f7e741b26eaf2f2b4d3bb34e104e108b6afb8e5ae7b8220621f34",
       "raw_file": "data/raw/lct_mcm6-ensembl-variation-rs41525747.json",
       "database_version": "versão não retornada neste endpoint; vale a data da coleta",
       "assembly": "GRCh38",
       "method": "GET"
     },
     {
+      "provenance_id": "lct_mcm6-abraom-rs41525747",
+      "database": "ABraOM via UCSC Genome Browser (trilha varFreqs)",
+      "query_url": "https://hgdownload.soe.ucsc.edu/gbdb/hg38/varFreqs/abraom/abraom.vcf.gz",
+      "retrieved_at_utc": "2026-12-12T22:47:12.929370+00:00",
+      "database_version": "SABE-WGS-1171; uso acadêmico, citar Naslavsky et al. Nat Commun 2022",
+      "method": "consulta tabix por intervalo (range request), extrato auditado",
+      "raw_file": "data/raw/lct_mcm6-abraom-rs41525747.json",
+      "response_sha256": "6a7d0d15f55db047f779e23be0445156368b9168861819f5834afd94a5a02d2b",
+      "assembly": "GRCh38"
+    },
+    {
       "provenance_id": "lct_mcm6-gwas-associations-p0",
       "database": "GWAS Catalog REST v2",
       "query_url": "https://www.ebi.ac.uk/gwas/rest/api/v2/associations?efo_trait=lactose%20tolerance%20test&size=100&page=0",
-      "retrieved_at_utc": "2026-12-12T20:27:15.413334+00:00",
+      "retrieved_at_utc": "2026-12-12T22:47:14.817840+00:00",
       "response_sha256": "9cd5ab9be3080741e8f851c91ad0186420faa969e4342be463d811148ced6a09",
       "raw_file": "data/raw/lct_mcm6-gwas-associations-p0.json",
-      "database_version": "GWAS Catalog, trait EFO eye colour measurement",
+      "database_version": "GWAS Catalog, termo de ontologia lactose tolerance test",
       "assembly": "GRCh38",
       "method": "GET"
     },
@@ -828,7 +932,7 @@
       "provenance_id": "lct_mcm6-pubmed-claims",
       "database": "NCBI PubMed E-utilities",
       "query_url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esummary.fcgi?db=pubmed&id=15106124%2C17159977%2C24630847%2C28426286&retmode=json&tool=genoma_espacial",
-      "retrieved_at_utc": "2026-12-12T20:27:16.506998+00:00",
+      "retrieved_at_utc": "2026-12-12T22:47:16.007410+00:00",
       "response_sha256": "d0d981ec6a94bb881323617abd790e67469c97692a0eea1c00c169a445bb969e",
       "raw_file": "data/raw/lct_mcm6-pubmed-claims.json",
       "database_version": "metadados bibliográficos; sem republicar resumos",

@@ -10,7 +10,7 @@
   },
   "assembly": "GRCh38",
   "coord_system": "1-based-inclusive",
-  "generated_at_utc": "2026-12-12T20:45:09.190323+00:00",
+  "generated_at_utc": "2026-12-12T22:47:52.039691+00:00",
   "genes": {
     "OR6A2": {
       "ensembl": {
@@ -139,13 +139,20 @@
       "associated_allele_reference_strand": "C",
       "associated_allele_opposite_strand": "G",
       "most_severe_consequence": "intron_variant",
+      "brazilian_frequency": {
+        "cohort_label_pt": "Brasil — idosos de São Paulo (ABraOM/SABE)",
+        "associated_allele": "C",
+        "observed": true,
+        "associated_allele_frequency": 0.670367,
+        "note_pt": "Amostra de idosos paulistanos da coorte SABE; não representa o Brasil inteiro."
+      },
       "frequencies_by_ancestry": [
         {
           "population_code": "gnomADg:afr",
           "population_label_pt": "Africanos",
           "allele_frequencies": {
-            "C": 0.7955,
-            "A": 0.2045
+            "A": 0.2045,
+            "C": 0.7955
           },
           "associated_allele_frequency": 0.7955
         },
@@ -153,8 +160,8 @@
           "population_code": "gnomADg:eas",
           "population_label_pt": "Leste-asiáticos",
           "allele_frequencies": {
-            "A": 0.2881,
-            "C": 0.7119
+            "C": 0.7119,
+            "A": 0.2881
           },
           "associated_allele_frequency": 0.7119
         },
@@ -162,8 +169,8 @@
           "population_code": "gnomADg:mid",
           "population_label_pt": "Oriente Médio",
           "allele_frequencies": {
-            "C": 0.7021,
-            "A": 0.2979
+            "A": 0.2979,
+            "C": 0.7021
           },
           "associated_allele_frequency": 0.7021
         },
@@ -171,8 +178,8 @@
           "population_code": "gnomADg:amr",
           "population_label_pt": "Latino-americanos (amostra admista)",
           "allele_frequencies": {
-            "C": 0.6654,
-            "A": 0.3346
+            "A": 0.3346,
+            "C": 0.6654
           },
           "associated_allele_frequency": 0.6654
         },
@@ -180,8 +187,8 @@
           "population_code": "gnomADg:remaining",
           "population_label_pt": "Outros grupos",
           "allele_frequencies": {
-            "A": 0.3501,
-            "C": 0.6499
+            "C": 0.6499,
+            "A": 0.3501
           },
           "associated_allele_frequency": 0.6499
         },
@@ -189,8 +196,8 @@
           "population_code": "gnomADg:asj",
           "population_label_pt": "Judeus asquenazes",
           "allele_frequencies": {
-            "C": 0.6352,
-            "A": 0.3648
+            "A": 0.3648,
+            "C": 0.6352
           },
           "associated_allele_frequency": 0.6352
         },
@@ -198,8 +205,8 @@
           "population_code": "gnomADg:fin",
           "population_label_pt": "Finlandeses",
           "allele_frequencies": {
-            "C": 0.6207,
-            "A": 0.3793
+            "A": 0.3793,
+            "C": 0.6207
           },
           "associated_allele_frequency": 0.6207
         },
@@ -207,8 +214,8 @@
           "population_code": "gnomADg:nfe",
           "population_label_pt": "Europeus não finlandeses",
           "allele_frequencies": {
-            "C": 0.6197,
-            "A": 0.3803
+            "A": 0.3803,
+            "C": 0.6197
           },
           "associated_allele_frequency": 0.6197
         },
@@ -216,8 +223,8 @@
           "population_code": "gnomADg:sas",
           "population_label_pt": "Sul-asiáticos",
           "allele_frequencies": {
-            "C": 0.5889,
-            "A": 0.4111
+            "A": 0.4111,
+            "C": 0.5889
           },
           "associated_allele_frequency": 0.5889
         },
@@ -225,8 +232,8 @@
           "population_code": "gnomADg:ami",
           "population_label_pt": "Amish",
           "allele_frequencies": {
-            "C": 0.5636,
-            "A": 0.4364
+            "A": 0.4364,
+            "C": 0.5636
           },
           "associated_allele_frequency": 0.5636
         }
@@ -250,7 +257,7 @@
           "pubdate": "2012",
           "url": "https://doi.org/10.1186/2044-7248-1-22",
           "verified_via": "Crossref REST (título conferido)",
-          "verified_at_utc": "2026-12-12T20:45:11.700980+00:00"
+          "verified_at_utc": "2026-12-12T22:48:09.358790+00:00"
         }
       ]
     },
@@ -268,7 +275,7 @@
           "pubdate": "2012",
           "url": "https://doi.org/10.1186/2044-7248-1-22",
           "verified_via": "Crossref REST (título conferido)",
-          "verified_at_utc": "2026-12-12T20:45:12.819183+00:00"
+          "verified_at_utc": "2026-12-12T22:48:10.362656+00:00"
         }
       ]
     },
@@ -286,7 +293,7 @@
           "pubdate": "2012",
           "url": "https://doi.org/10.1186/2044-7248-1-22",
           "verified_via": "Crossref REST (título conferido)",
-          "verified_at_utc": "2026-12-12T20:45:13.746274+00:00"
+          "verified_at_utc": "2026-12-12T22:48:11.446707+00:00"
         }
       ]
     },
@@ -304,7 +311,7 @@
           "pubdate": "2012",
           "url": "https://doi.org/10.1186/2044-7248-1-22",
           "verified_via": "Crossref REST (título conferido)",
-          "verified_at_utc": "2026-12-12T20:45:14.689741+00:00"
+          "verified_at_utc": "2026-12-12T22:48:12.416577+00:00"
         }
       ]
     }
@@ -314,7 +321,7 @@
       "provenance_id": "or6a2_coentro-ensembl-info-data",
       "database": "Ensembl REST",
       "query_url": "https://rest.ensembl.org/info/data/?content-type=application/json",
-      "retrieved_at_utc": "2026-12-12T20:44:53.411167+00:00",
+      "retrieved_at_utc": "2026-12-12T22:47:17.231480+00:00",
       "response_sha256": "86e87c46ae1a424702676493d024d0508ce60f6c951b0b2803ce10269e09c20c",
       "raw_file": "data/raw/or6a2_coentro-ensembl-info-data.json",
       "database_version": "versão não retornada neste endpoint; vale a data da coleta",
@@ -325,8 +332,8 @@
       "provenance_id": "or6a2_coentro-ensembl-info-assembly",
       "database": "Ensembl REST",
       "query_url": "https://rest.ensembl.org/info/assembly/homo_sapiens?content-type=application/json",
-      "retrieved_at_utc": "2026-12-12T20:44:54.853550+00:00",
-      "response_sha256": "b00034c6cd88e9a9ce6de1245e1e8643767712e1130f04afb34ee91a3a5637e1",
+      "retrieved_at_utc": "2026-12-12T22:47:18.555171+00:00",
+      "response_sha256": "8a3550ee13afbe6fce64d03b267b1281916dfadd8794d6d46267c94b085f4c3e",
       "raw_file": "data/raw/or6a2_coentro-ensembl-info-assembly.json",
       "database_version": "Ensembl release 116",
       "assembly": "GRCh38",
@@ -336,8 +343,8 @@
       "provenance_id": "or6a2_coentro-ensembl-lookup-symbol",
       "database": "Ensembl REST",
       "query_url": "https://rest.ensembl.org/lookup/symbol/homo_sapiens",
-      "retrieved_at_utc": "2026-12-12T20:45:01.268157+00:00",
-      "response_sha256": "021d7336d5a005757e711c0b2020edf30b7c1af605848e9fd9bef74e3cd31226",
+      "retrieved_at_utc": "2026-12-12T22:47:22.413919+00:00",
+      "response_sha256": "9fc31f1cc826c8d6baa51f9966378d930ba09fe0ca6ea2dbd830a9bd9afab229",
       "raw_file": "data/raw/or6a2_coentro-ensembl-lookup-symbol.json",
       "database_version": "Ensembl release 116",
       "assembly": "GRCh38",
@@ -347,7 +354,7 @@
       "provenance_id": "or6a2_coentro-ncbi-datasets-or6a2",
       "database": "NCBI Datasets v2",
       "query_url": "https://api.ncbi.nlm.nih.gov/datasets/v2/gene/symbol/OR6A2/taxon/human",
-      "retrieved_at_utc": "2026-12-12T20:45:02.618846+00:00",
+      "retrieved_at_utc": "2026-12-12T22:47:23.554445+00:00",
       "response_sha256": "1f1a1b451dd7c3aea27463bc19c8269db91bc3c8937c6b76af6e318122345611",
       "raw_file": "data/raw/or6a2_coentro-ncbi-datasets-or6a2.json",
       "database_version": "anotação GCF_000001405.40-RS_2026_11 (GRCh38.p14, 2026-11-07)",
@@ -358,7 +365,7 @@
       "provenance_id": "or6a2_coentro-ncbi-datasets-or10a2",
       "database": "NCBI Datasets v2",
       "query_url": "https://api.ncbi.nlm.nih.gov/datasets/v2/gene/symbol/OR10A2/taxon/human",
-      "retrieved_at_utc": "2026-12-12T20:45:04.090343+00:00",
+      "retrieved_at_utc": "2026-12-12T22:47:24.734251+00:00",
       "response_sha256": "bcf34dfc7b8c5253228b3d569927caf8ab32ea3219adcf2ea64c667e6e31a2aa",
       "raw_file": "data/raw/or6a2_coentro-ncbi-datasets-or10a2.json",
       "database_version": "anotação GCF_000001405.40-RS_2026_11 (GRCh38.p14, 2026-11-07)",
@@ -369,8 +376,8 @@
       "provenance_id": "or6a2_coentro-ensembl-xrefs-or6a2",
       "database": "Ensembl REST",
       "query_url": "https://rest.ensembl.org/xrefs/id/ENSG00000184933?content-type=application/json",
-      "retrieved_at_utc": "2026-12-12T20:45:05.622563+00:00",
-      "response_sha256": "dcb7db69739a54b55594843ef50baeab2ec976e1c2408514376bbaaf24fd604c",
+      "retrieved_at_utc": "2026-12-12T22:47:36.810924+00:00",
+      "response_sha256": "ef22a87ef81ee8838db10f5f78013beae168273f2585bbaf8c7eb244ebfb5381",
       "raw_file": "data/raw/or6a2_coentro-ensembl-xrefs-or6a2.json",
       "database_version": "versão não retornada neste endpoint; vale a data da coleta",
       "assembly": "GRCh38",
@@ -380,8 +387,8 @@
       "provenance_id": "or6a2_coentro-ensembl-xrefs-or10a2",
       "database": "Ensembl REST",
       "query_url": "https://rest.ensembl.org/xrefs/id/ENSG00000170790?content-type=application/json",
-      "retrieved_at_utc": "2026-12-12T20:45:07.178195+00:00",
-      "response_sha256": "44036f25b624c7ed3927e597b68d626f13234ec3e496da0e6e6bfca44d534988",
+      "retrieved_at_utc": "2026-12-12T22:47:50.079774+00:00",
+      "response_sha256": "b4ab8811fa761d01f1f2d44d50dd7bae95789b592d203a5b8a84179a13f705e4",
       "raw_file": "data/raw/or6a2_coentro-ensembl-xrefs-or10a2.json",
       "database_version": "versão não retornada neste endpoint; vale a data da coleta",
       "assembly": "GRCh38",
@@ -391,8 +398,8 @@
       "provenance_id": "or6a2_coentro-ucsc-ncbirefseq",
       "database": "UCSC Genome Browser REST",
       "query_url": "https://api.genome.ucsc.edu/getData/track?genome=hg38&track=ncbiRefSeq&chrom=chr11&start=6791735&end=6874717&maxItemsOutput=10000",
-      "retrieved_at_utc": "2026-12-12T20:45:09.190075+00:00",
-      "response_sha256": "49505848fab07b0b10443e05fdd074b5f7af5ea873a089cfa696192c5bbd3d00",
+      "retrieved_at_utc": "2026-12-12T22:47:52.039358+00:00",
+      "response_sha256": "2356c4a0b4370c49f23866fb83261489261f3b6ba6dac501f266e7633e9eef66",
       "raw_file": "data/raw/or6a2_coentro-ucsc-ncbirefseq.json",
       "database_version": "hg38, trilha ncbiRefSeq (RefSeq público); dataTime retornado: 2025-08-13T08:30:38",
       "assembly": "GRCh38",
@@ -402,18 +409,29 @@
       "provenance_id": "or6a2_coentro-ensembl-variation-rs72921001",
       "database": "Ensembl REST",
       "query_url": "https://rest.ensembl.org/variation/human/rs72921001?content-type=application/json;pops=1",
-      "retrieved_at_utc": "2026-12-12T20:45:10.433295+00:00",
-      "response_sha256": "d78db84fd529f4298a33b757da185674d7c62cdd4cc18c7a27c5bfb9fe9f8762",
+      "retrieved_at_utc": "2026-12-12T22:48:07.090036+00:00",
+      "response_sha256": "bb54036c0d91a5c78a2aa1ccafa11338bb4ee8e249167d4affee242ebe583e6c",
       "raw_file": "data/raw/or6a2_coentro-ensembl-variation-rs72921001.json",
       "database_version": "versão não retornada neste endpoint; vale a data da coleta",
       "assembly": "GRCh38",
       "method": "GET"
     },
     {
+      "provenance_id": "or6a2_coentro-abraom-rs72921001",
+      "database": "ABraOM via UCSC Genome Browser (trilha varFreqs)",
+      "query_url": "https://hgdownload.soe.ucsc.edu/gbdb/hg38/varFreqs/abraom/abraom.vcf.gz",
+      "retrieved_at_utc": "2026-12-12T22:48:08.111327+00:00",
+      "database_version": "SABE-WGS-1171; uso acadêmico, citar Naslavsky et al. Nat Commun 2022",
+      "method": "consulta tabix por intervalo (range request), extrato auditado",
+      "raw_file": "data/raw/or6a2_coentro-abraom-rs72921001.json",
+      "response_sha256": "15fa08f950f59dc1ad76b7b82725be1437409897ebfd01ed4461437ce7f661d5",
+      "assembly": "GRCh38"
+    },
+    {
       "provenance_id": "or6a2_coentro-crossref-2044-7248-1-22",
       "database": "Crossref REST",
       "query_url": "https://api.crossref.org/works/10.1186%2F2044-7248-1-22",
-      "retrieved_at_utc": "2026-12-12T20:45:11.700426+00:00",
+      "retrieved_at_utc": "2026-12-12T22:48:09.358202+00:00",
       "response_sha256": "e351f04ef01219f2c18aa43510b060a38ed60403d58cd220507f34d3b3095c15",
       "raw_file": "data/raw/or6a2_coentro-crossref-2044-7248-1-22.json",
       "database_version": "metadados bibliográficos; sem republicar resumos",
@@ -424,7 +442,7 @@
       "provenance_id": "or6a2_coentro-crossref-2044-7248-1-22",
       "database": "Crossref REST",
       "query_url": "https://api.crossref.org/works/10.1186%2F2044-7248-1-22",
-      "retrieved_at_utc": "2026-12-12T20:45:12.818744+00:00",
+      "retrieved_at_utc": "2026-12-12T22:48:10.362223+00:00",
       "response_sha256": "e351f04ef01219f2c18aa43510b060a38ed60403d58cd220507f34d3b3095c15",
       "raw_file": "data/raw/or6a2_coentro-crossref-2044-7248-1-22.json",
       "database_version": "metadados bibliográficos; sem republicar resumos",
@@ -435,7 +453,7 @@
       "provenance_id": "or6a2_coentro-crossref-2044-7248-1-22",
       "database": "Crossref REST",
       "query_url": "https://api.crossref.org/works/10.1186%2F2044-7248-1-22",
-      "retrieved_at_utc": "2026-12-12T20:45:13.745821+00:00",
+      "retrieved_at_utc": "2026-12-12T22:48:11.446240+00:00",
       "response_sha256": "e351f04ef01219f2c18aa43510b060a38ed60403d58cd220507f34d3b3095c15",
       "raw_file": "data/raw/or6a2_coentro-crossref-2044-7248-1-22.json",
       "database_version": "metadados bibliográficos; sem republicar resumos",
@@ -446,7 +464,7 @@
       "provenance_id": "or6a2_coentro-crossref-2044-7248-1-22",
       "database": "Crossref REST",
       "query_url": "https://api.crossref.org/works/10.1186%2F2044-7248-1-22",
-      "retrieved_at_utc": "2026-12-12T20:45:14.689267+00:00",
+      "retrieved_at_utc": "2026-12-12T22:48:12.416120+00:00",
       "response_sha256": "e351f04ef01219f2c18aa43510b060a38ed60403d58cd220507f34d3b3095c15",
       "raw_file": "data/raw/or6a2_coentro-crossref-2044-7248-1-22.json",
       "database_version": "metadados bibliográficos; sem republicar resumos",

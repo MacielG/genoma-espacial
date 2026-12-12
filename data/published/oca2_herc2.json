@@ -10,7 +10,7 @@
   },
   "assembly": "GRCh38",
   "coord_system": "1-based-inclusive",
-  "generated_at_utc": "2026-12-12T20:26:35.950636+00:00",
+  "generated_at_utc": "2026-12-12T22:45:46.081469+00:00",
   "genes": {
     "OCA2": {
       "ensembl": {
@@ -419,13 +419,20 @@
       "associated_allele_reference_strand": "G",
       "associated_allele_opposite_strand": "C",
       "most_severe_consequence": "intron_variant",
+      "brazilian_frequency": {
+        "cohort_label_pt": "Brasil — idosos de São Paulo (ABraOM/SABE)",
+        "associated_allele": "G",
+        "observed": true,
+        "associated_allele_frequency": 0.269001,
+        "note_pt": "Amostra de idosos paulistanos da coorte SABE; não representa o Brasil inteiro."
+      },
       "frequencies_by_ancestry": [
         {
           "population_code": "gnomADg:fin",
           "population_label_pt": "Finlandeses",
           "allele_frequencies": {
-            "G": 0.8855,
-            "A": 0.1145
+            "A": 0.1145,
+            "G": 0.8855
           },
           "associated_allele_frequency": 0.8855
         },
@@ -433,8 +440,8 @@
           "population_code": "gnomADg:nfe",
           "population_label_pt": "Europeus não finlandeses",
           "allele_frequencies": {
-            "A": 0.2364,
-            "G": 0.7636
+            "G": 0.7636,
+            "A": 0.2364
           },
           "associated_allele_frequency": 0.7636
         },
@@ -460,8 +467,8 @@
           "population_code": "gnomADg:remaining",
           "population_label_pt": "Outros grupos",
           "allele_frequencies": {
-            "G": 0.346,
-            "A": 0.654
+            "A": 0.654,
+            "G": 0.346
           },
           "associated_allele_frequency": 0.346
         },
@@ -478,8 +485,8 @@
           "population_code": "gnomADg:mid",
           "population_label_pt": "Oriente Médio",
           "allele_frequencies": {
-            "A": 0.7891,
-            "G": 0.2109
+            "G": 0.2109,
+            "A": 0.7891
           },
           "associated_allele_frequency": 0.2109
         },
@@ -487,8 +494,8 @@
           "population_code": "gnomADg:afr",
           "population_label_pt": "Africanos",
           "allele_frequencies": {
-            "A": 0.8739,
-            "G": 0.1261
+            "G": 0.1261,
+            "A": 0.8739
           },
           "associated_allele_frequency": 0.1261
         },
@@ -639,7 +646,1159 @@
         "associations": 3
       }
     ],
-    "note_pt": "Associações curadas pelo GWAS Catalog sob o termo de ontologia 'eye colour measurement', que reúne medidas diferentes de cor da íris (e até de retina). Contagem de associações não é contagem de causas: GWAS aponta o quarteirão, não o culpado."
+    "sampled_associations": 236,
+    "manhattan_points": [
+      {
+        "chromosome": "22",
+        "position": 45968281,
+        "neglog10_p": 14.0
+      },
+      {
+        "chromosome": "20",
+        "position": 33945212,
+        "neglog10_p": 11.4
+      },
+      {
+        "chromosome": "20",
+        "position": 8746857,
+        "neglog10_p": 13.0
+      },
+      {
+        "chromosome": "19",
+        "position": 45744383,
+        "neglog10_p": 11.0
+      },
+      {
+        "chromosome": "17",
+        "position": 81610101,
+        "neglog10_p": 17.15
+      },
+      {
+        "chromosome": "17",
+        "position": 19537225,
+        "neglog10_p": 20.3
+      },
+      {
+        "chromosome": "16",
+        "position": 58038249,
+        "neglog10_p": 12.3
+      },
+      {
+        "chromosome": "15",
+        "position": 96159914,
+        "neglog10_p": 12.0
+      },
+      {
+        "chromosome": "14",
+        "position": 92307319,
+        "neglog10_p": 23.0
+      },
+      {
+        "chromosome": "14",
+        "position": 26984722,
+        "neglog10_p": 9.1
+      },
+      {
+        "chromosome": "14",
+        "position": 25886633,
+        "neglog10_p": 10.05
+      },
+      {
+        "chromosome": "13",
+        "position": 72519775,
+        "neglog10_p": 18.52
+      },
+      {
+        "chromosome": "13",
+        "position": 28591212,
+        "neglog10_p": 24.4
+      },
+      {
+        "chromosome": "12",
+        "position": 80020318,
+        "neglog10_p": 11.4
+      },
+      {
+        "chromosome": "11",
+        "position": 112923924,
+        "neglog10_p": 8.7
+      },
+      {
+        "chromosome": "11",
+        "position": 111019414,
+        "neglog10_p": 21.05
+      },
+      {
+        "chromosome": "11",
+        "position": 69063896,
+        "neglog10_p": 17.22
+      },
+      {
+        "chromosome": "11",
+        "position": 31188186,
+        "neglog10_p": 8.4
+      },
+      {
+        "chromosome": "9",
+        "position": 107106577,
+        "neglog10_p": 13.05
+      },
+      {
+        "chromosome": "8",
+        "position": 105726570,
+        "neglog10_p": 11.4
+      },
+      {
+        "chromosome": "6",
+        "position": 64439292,
+        "neglog10_p": 13.3
+      },
+      {
+        "chromosome": "6",
+        "position": 41568689,
+        "neglog10_p": 18.52
+      },
+      {
+        "chromosome": "6",
+        "position": 22125735,
+        "neglog10_p": 9.7
+      },
+      {
+        "chromosome": "5",
+        "position": 33951588,
+        "neglog10_p": 37.1
+      },
+      {
+        "chromosome": "4",
+        "position": 92368820,
+        "neglog10_p": 8.4
+      },
+      {
+        "chromosome": "4",
+        "position": 47366610,
+        "neglog10_p": 26.15
+      },
+      {
+        "chromosome": "3",
+        "position": 136789166,
+        "neglog10_p": 9.52
+      },
+      {
+        "chromosome": "3",
+        "position": 41213155,
+        "neglog10_p": 20.4
+      },
+      {
+        "chromosome": "3",
+        "position": 4522013,
+        "neglog10_p": 17.1
+      },
+      {
+        "chromosome": "2",
+        "position": 183494565,
+        "neglog10_p": 10.7
+      },
+      {
+        "chromosome": "2",
+        "position": 242793,
+        "neglog10_p": 8.1
+      },
+      {
+        "chromosome": "1",
+        "position": 226824710,
+        "neglog10_p": 12.15
+      },
+      {
+        "chromosome": "1",
+        "position": 205258499,
+        "neglog10_p": 10.52
+      },
+      {
+        "chromosome": "21",
+        "position": 16221066,
+        "neglog10_p": 5.52
+      },
+      {
+        "chromosome": "18",
+        "position": 48797495,
+        "neglog10_p": 5.05
+      },
+      {
+        "chromosome": "18",
+        "position": 47241746,
+        "neglog10_p": 5.05
+      },
+      {
+        "chromosome": "18",
+        "position": 7763365,
+        "neglog10_p": 5.22
+      },
+      {
+        "chromosome": "17",
+        "position": 12321905,
+        "neglog10_p": 5.3
+      },
+      {
+        "chromosome": "17",
+        "position": 2018703,
+        "neglog10_p": 5.05
+      },
+      {
+        "chromosome": "16",
+        "position": 13261212,
+        "neglog10_p": 5.1
+      },
+      {
+        "chromosome": "13",
+        "position": 77243655,
+        "neglog10_p": 5.05
+      },
+      {
+        "chromosome": "13",
+        "position": 72438916,
+        "neglog10_p": 5.52
+      },
+      {
+        "chromosome": "10",
+        "position": 122558603,
+        "neglog10_p": 5.7
+      },
+      {
+        "chromosome": "10",
+        "position": 61867180,
+        "neglog10_p": 5.1
+      },
+      {
+        "chromosome": "9",
+        "position": 115315096,
+        "neglog10_p": 5.52
+      },
+      {
+        "chromosome": "9",
+        "position": 98827361,
+        "neglog10_p": 5.3
+      },
+      {
+        "chromosome": "9",
+        "position": 92578859,
+        "neglog10_p": 5.3
+      },
+      {
+        "chromosome": "9",
+        "position": 25502384,
+        "neglog10_p": 5.05
+      },
+      {
+        "chromosome": "7",
+        "position": 114774843,
+        "neglog10_p": 5.4
+      },
+      {
+        "chromosome": "7",
+        "position": 93968999,
+        "neglog10_p": 5.22
+      },
+      {
+        "chromosome": "7",
+        "position": 67634233,
+        "neglog10_p": 5.4
+      },
+      {
+        "chromosome": "6",
+        "position": 23918570,
+        "neglog10_p": 5.4
+      },
+      {
+        "chromosome": "6",
+        "position": 4371835,
+        "neglog10_p": 5.52
+      },
+      {
+        "chromosome": "6",
+        "position": 2187322,
+        "neglog10_p": 5.4
+      },
+      {
+        "chromosome": "5",
+        "position": 157085760,
+        "neglog10_p": 5.52
+      },
+      {
+        "chromosome": "5",
+        "position": 22567147,
+        "neglog10_p": 5.05
+      },
+      {
+        "chromosome": "4",
+        "position": 13947352,
+        "neglog10_p": 5.7
+      },
+      {
+        "chromosome": "3",
+        "position": 159520652,
+        "neglog10_p": 5.22
+      },
+      {
+        "chromosome": "3",
+        "position": 111151943,
+        "neglog10_p": 5.22
+      },
+      {
+        "chromosome": "2",
+        "position": 195124829,
+        "neglog10_p": 5.1
+      },
+      {
+        "chromosome": "2",
+        "position": 149274161,
+        "neglog10_p": 5.4
+      },
+      {
+        "chromosome": "1",
+        "position": 207739063,
+        "neglog10_p": 5.05
+      },
+      {
+        "chromosome": "1",
+        "position": 203732372,
+        "neglog10_p": 5.3
+      },
+      {
+        "chromosome": "1",
+        "position": 157828210,
+        "neglog10_p": 5.4
+      },
+      {
+        "chromosome": "1",
+        "position": 109511287,
+        "neglog10_p": 5.52
+      },
+      {
+        "chromosome": "7",
+        "position": 114900774,
+        "neglog10_p": 6.05
+      },
+      {
+        "chromosome": "3",
+        "position": 189361929,
+        "neglog10_p": 6.4
+      },
+      {
+        "chromosome": "2",
+        "position": 169432257,
+        "neglog10_p": 6.15
+      },
+      {
+        "chromosome": "15",
+        "position": 28147115,
+        "neglog10_p": 10.4
+      },
+      {
+        "chromosome": "22",
+        "position": 46425412,
+        "neglog10_p": 5.4
+      },
+      {
+        "chromosome": "22",
+        "position": 44342526,
+        "neglog10_p": 5.22
+      },
+      {
+        "chromosome": "21",
+        "position": 28334243,
+        "neglog10_p": 5.1
+      },
+      {
+        "chromosome": "20",
+        "position": 23090394,
+        "neglog10_p": 5.1
+      },
+      {
+        "chromosome": "19",
+        "position": 57357511,
+        "neglog10_p": 6.05
+      },
+      {
+        "chromosome": "19",
+        "position": 14609046,
+        "neglog10_p": 5.3
+      },
+      {
+        "chromosome": "18",
+        "position": 41848645,
+        "neglog10_p": 5.52
+      },
+      {
+        "chromosome": "16",
+        "position": 32044223,
+        "neglog10_p": 5.15
+      },
+      {
+        "chromosome": "16",
+        "position": 18767203,
+        "neglog10_p": 5.15
+      },
+      {
+        "chromosome": "15",
+        "position": 80552517,
+        "neglog10_p": 5.1
+      },
+      {
+        "chromosome": "15",
+        "position": 28250810,
+        "neglog10_p": 8.4
+      },
+      {
+        "chromosome": "15",
+        "position": 28147115,
+        "neglog10_p": 13.52
+      },
+      {
+        "chromosome": "14",
+        "position": 47517162,
+        "neglog10_p": 5.52
+      },
+      {
+        "chromosome": "13",
+        "position": 91332148,
+        "neglog10_p": 5.52
+      },
+      {
+        "chromosome": "12",
+        "position": 113376164,
+        "neglog10_p": 5.3
+      },
+      {
+        "chromosome": "12",
+        "position": 15177959,
+        "neglog10_p": 5.3
+      },
+      {
+        "chromosome": "12",
+        "position": 4935882,
+        "neglog10_p": 5.3
+      },
+      {
+        "chromosome": "11",
+        "position": 40678692,
+        "neglog10_p": 5.4
+      },
+      {
+        "chromosome": "9",
+        "position": 96130316,
+        "neglog10_p": 5.15
+      },
+      {
+        "chromosome": "9",
+        "position": 91577228,
+        "neglog10_p": 5.15
+      },
+      {
+        "chromosome": "9",
+        "position": 84136877,
+        "neglog10_p": 5.3
+      },
+      {
+        "chromosome": "9",
+        "position": 18868649,
+        "neglog10_p": 5.3
+      },
+      {
+        "chromosome": "8",
+        "position": 107510196,
+        "neglog10_p": 5.22
+      },
+      {
+        "chromosome": "8",
+        "position": 40805553,
+        "neglog10_p": 5.15
+      },
+      {
+        "chromosome": "7",
+        "position": 15027099,
+        "neglog10_p": 5.4
+      },
+      {
+        "chromosome": "6",
+        "position": 100456684,
+        "neglog10_p": 5.4
+      },
+      {
+        "chromosome": "6",
+        "position": 27038151,
+        "neglog10_p": 5.1
+      },
+      {
+        "chromosome": "4",
+        "position": 173360857,
+        "neglog10_p": 5.4
+      },
+      {
+        "chromosome": "4",
+        "position": 37292968,
+        "neglog10_p": 5.3
+      },
+      {
+        "chromosome": "3",
+        "position": 167381185,
+        "neglog10_p": 6.0
+      },
+      {
+        "chromosome": "3",
+        "position": 105208874,
+        "neglog10_p": 5.15
+      },
+      {
+        "chromosome": "3",
+        "position": 60374918,
+        "neglog10_p": 5.3
+      },
+      {
+        "chromosome": "3",
+        "position": 19958037,
+        "neglog10_p": 5.3
+      },
+      {
+        "chromosome": "3",
+        "position": 1120489,
+        "neglog10_p": 6.4
+      },
+      {
+        "chromosome": "2",
+        "position": 226266139,
+        "neglog10_p": 5.52
+      },
+      {
+        "chromosome": "2",
+        "position": 91579868,
+        "neglog10_p": 5.7
+      },
+      {
+        "chromosome": "1",
+        "position": 234665431,
+        "neglog10_p": 5.22
+      },
+      {
+        "chromosome": "1",
+        "position": 216460132,
+        "neglog10_p": 5.22
+      },
+      {
+        "chromosome": "1",
+        "position": 162294228,
+        "neglog10_p": 5.7
+      },
+      {
+        "chromosome": "22",
+        "position": 27003613,
+        "neglog10_p": 5.22
+      },
+      {
+        "chromosome": "20",
+        "position": 23090394,
+        "neglog10_p": 5.22
+      },
+      {
+        "chromosome": "18",
+        "position": 46012347,
+        "neglog10_p": 5.7
+      },
+      {
+        "chromosome": "18",
+        "position": 42651868,
+        "neglog10_p": 5.15
+      },
+      {
+        "chromosome": "17",
+        "position": 65957237,
+        "neglog10_p": 5.3
+      },
+      {
+        "chromosome": "17",
+        "position": 13192259,
+        "neglog10_p": 5.4
+      },
+      {
+        "chromosome": "16",
+        "position": 19053308,
+        "neglog10_p": 6.0
+      },
+      {
+        "chromosome": "15",
+        "position": 91134327,
+        "neglog10_p": 6.3
+      },
+      {
+        "chromosome": "15",
+        "position": 88977935,
+        "neglog10_p": 5.1
+      },
+      {
+        "chromosome": "15",
+        "position": 48832207,
+        "neglog10_p": 5.05
+      },
+      {
+        "chromosome": "15",
+        "position": 48134287,
+        "neglog10_p": 8.1
+      },
+      {
+        "chromosome": "15",
+        "position": 28165345,
+        "neglog10_p": 6.7
+      },
+      {
+        "chromosome": "14",
+        "position": 22809964,
+        "neglog10_p": 5.3
+      },
+      {
+        "chromosome": "13",
+        "position": 91332148,
+        "neglog10_p": 5.15
+      },
+      {
+        "chromosome": "12",
+        "position": 113979299,
+        "neglog10_p": 5.22
+      },
+      {
+        "chromosome": "10",
+        "position": 129677743,
+        "neglog10_p": 6.1
+      },
+      {
+        "chromosome": "10",
+        "position": 29342623,
+        "neglog10_p": 5.15
+      },
+      {
+        "chromosome": "10",
+        "position": 2488391,
+        "neglog10_p": 5.4
+      },
+      {
+        "chromosome": "9",
+        "position": 125411976,
+        "neglog10_p": 5.7
+      },
+      {
+        "chromosome": "9",
+        "position": 109408422,
+        "neglog10_p": 6.05
+      },
+      {
+        "chromosome": "7",
+        "position": 144780854,
+        "neglog10_p": 5.52
+      },
+      {
+        "chromosome": "7",
+        "position": 94117145,
+        "neglog10_p": 5.22
+      },
+      {
+        "chromosome": "7",
+        "position": 68005118,
+        "neglog10_p": 5.22
+      },
+      {
+        "chromosome": "7",
+        "position": 67432818,
+        "neglog10_p": 5.3
+      },
+      {
+        "chromosome": "7",
+        "position": 55603936,
+        "neglog10_p": 5.15
+      },
+      {
+        "chromosome": "7",
+        "position": 44510263,
+        "neglog10_p": 5.3
+      },
+      {
+        "chromosome": "7",
+        "position": 44381155,
+        "neglog10_p": 5.15
+      },
+      {
+        "chromosome": "7",
+        "position": 18991407,
+        "neglog10_p": 5.1
+      },
+      {
+        "chromosome": "6",
+        "position": 156874846,
+        "neglog10_p": 5.15
+      },
+      {
+        "chromosome": "6",
+        "position": 66387014,
+        "neglog10_p": 5.3
+      },
+      {
+        "chromosome": "5",
+        "position": 61597684,
+        "neglog10_p": 5.05
+      },
+      {
+        "chromosome": "5",
+        "position": 16422835,
+        "neglog10_p": 5.22
+      },
+      {
+        "chromosome": "4",
+        "position": 183859179,
+        "neglog10_p": 5.15
+      },
+      {
+        "chromosome": "4",
+        "position": 121396276,
+        "neglog10_p": 5.15
+      },
+      {
+        "chromosome": "4",
+        "position": 101246775,
+        "neglog10_p": 5.4
+      },
+      {
+        "chromosome": "3",
+        "position": 140360027,
+        "neglog10_p": 5.52
+      },
+      {
+        "chromosome": "2",
+        "position": 240081084,
+        "neglog10_p": 5.05
+      },
+      {
+        "chromosome": "2",
+        "position": 184515045,
+        "neglog10_p": 6.3
+      },
+      {
+        "chromosome": "2",
+        "position": 113827055,
+        "neglog10_p": 5.1
+      },
+      {
+        "chromosome": "2",
+        "position": 5576303,
+        "neglog10_p": 5.3
+      },
+      {
+        "chromosome": "1",
+        "position": 232724717,
+        "neglog10_p": 5.1
+      },
+      {
+        "chromosome": "1",
+        "position": 1625671,
+        "neglog10_p": 5.15
+      },
+      {
+        "chromosome": "17",
+        "position": 12747980,
+        "neglog10_p": 5.05
+      },
+      {
+        "chromosome": "16",
+        "position": 88227277,
+        "neglog10_p": 5.3
+      },
+      {
+        "chromosome": "16",
+        "position": 84057293,
+        "neglog10_p": 5.22
+      },
+      {
+        "chromosome": "16",
+        "position": 55869460,
+        "neglog10_p": 5.22
+      },
+      {
+        "chromosome": "15",
+        "position": 91134327,
+        "neglog10_p": 6.15
+      },
+      {
+        "chromosome": "15",
+        "position": 48134287,
+        "neglog10_p": 5.7
+      },
+      {
+        "chromosome": "11",
+        "position": 113529872,
+        "neglog10_p": 5.52
+      },
+      {
+        "chromosome": "10",
+        "position": 129677743,
+        "neglog10_p": 5.15
+      },
+      {
+        "chromosome": "10",
+        "position": 124880660,
+        "neglog10_p": 7.52
+      },
+      {
+        "chromosome": "10",
+        "position": 29340037,
+        "neglog10_p": 5.1
+      },
+      {
+        "chromosome": "9",
+        "position": 109408422,
+        "neglog10_p": 5.05
+      },
+      {
+        "chromosome": "9",
+        "position": 39083501,
+        "neglog10_p": 6.0
+      },
+      {
+        "chromosome": "8",
+        "position": 84617435,
+        "neglog10_p": 5.05
+      },
+      {
+        "chromosome": "7",
+        "position": 151421400,
+        "neglog10_p": 5.7
+      },
+      {
+        "chromosome": "7",
+        "position": 67432818,
+        "neglog10_p": 5.52
+      },
+      {
+        "chromosome": "7",
+        "position": 57254662,
+        "neglog10_p": 5.52
+      },
+      {
+        "chromosome": "7",
+        "position": 47522928,
+        "neglog10_p": 5.15
+      },
+      {
+        "chromosome": "7",
+        "position": 41183370,
+        "neglog10_p": 5.4
+      },
+      {
+        "chromosome": "6",
+        "position": 106478001,
+        "neglog10_p": 5.7
+      },
+      {
+        "chromosome": "4",
+        "position": 186011847,
+        "neglog10_p": 5.15
+      },
+      {
+        "chromosome": "3",
+        "position": 36294583,
+        "neglog10_p": 5.4
+      },
+      {
+        "chromosome": "2",
+        "position": 185323105,
+        "neglog10_p": 6.15
+      },
+      {
+        "chromosome": "2",
+        "position": 185205313,
+        "neglog10_p": 5.52
+      },
+      {
+        "chromosome": "2",
+        "position": 184583504,
+        "neglog10_p": 7.22
+      },
+      {
+        "chromosome": "2",
+        "position": 173685544,
+        "neglog10_p": 5.3
+      },
+      {
+        "chromosome": "2",
+        "position": 41451646,
+        "neglog10_p": 5.05
+      },
+      {
+        "chromosome": "1",
+        "position": 221444418,
+        "neglog10_p": 5.22
+      },
+      {
+        "chromosome": "1",
+        "position": 189811365,
+        "neglog10_p": 5.1
+      },
+      {
+        "chromosome": "1",
+        "position": 121629918,
+        "neglog10_p": 6.0
+      },
+      {
+        "chromosome": "1",
+        "position": 30831778,
+        "neglog10_p": 5.05
+      },
+      {
+        "chromosome": "1",
+        "position": 1625671,
+        "neglog10_p": 5.4
+      },
+      {
+        "chromosome": "15",
+        "position": 48134287,
+        "neglog10_p": 60
+      },
+      {
+        "chromosome": "15",
+        "position": 28135372,
+        "neglog10_p": 20.22
+      },
+      {
+        "chromosome": "15",
+        "position": 28120472,
+        "neglog10_p": 60
+      },
+      {
+        "chromosome": "15",
+        "position": 27990627,
+        "neglog10_p": 17.4
+      },
+      {
+        "chromosome": "15",
+        "position": 27985172,
+        "neglog10_p": 12.0
+      },
+      {
+        "chromosome": "11",
+        "position": 89284793,
+        "neglog10_p": 12.15
+      },
+      {
+        "chromosome": "11",
+        "position": 88778356,
+        "neglog10_p": 9.1
+      },
+      {
+        "chromosome": "10",
+        "position": 117804632,
+        "neglog10_p": 7.7
+      },
+      {
+        "chromosome": "6",
+        "position": 396321,
+        "neglog10_p": 42.4
+      },
+      {
+        "chromosome": "5",
+        "position": 33958854,
+        "neglog10_p": 60
+      },
+      {
+        "chromosome": "3",
+        "position": 167762873,
+        "neglog10_p": 7.7
+      },
+      {
+        "chromosome": "20",
+        "position": 45110478,
+        "neglog10_p": 7.7
+      },
+      {
+        "chromosome": "15",
+        "position": 28120472,
+        "neglog10_p": 60
+      },
+      {
+        "chromosome": "15",
+        "position": 27985172,
+        "neglog10_p": 5.3
+      },
+      {
+        "chromosome": "15",
+        "position": 27985172,
+        "neglog10_p": 19.0
+      },
+      {
+        "chromosome": "15",
+        "position": 27968704,
+        "neglog10_p": 10.4
+      },
+      {
+        "chromosome": "1",
+        "position": 205143783,
+        "neglog10_p": 7.7
+      },
+      {
+        "chromosome": "15",
+        "position": 48134287,
+        "neglog10_p": 49.1
+      },
+      {
+        "chromosome": "15",
+        "position": 28135372,
+        "neglog10_p": 19.52
+      },
+      {
+        "chromosome": "15",
+        "position": 28120472,
+        "neglog10_p": 60
+      },
+      {
+        "chromosome": "15",
+        "position": 27990627,
+        "neglog10_p": 18.3
+      },
+      {
+        "chromosome": "11",
+        "position": 89284793,
+        "neglog10_p": 5.3
+      },
+      {
+        "chromosome": "9",
+        "position": 12682663,
+        "neglog10_p": 15.3
+      },
+      {
+        "chromosome": "6",
+        "position": 396321,
+        "neglog10_p": 13.52
+      },
+      {
+        "chromosome": "5",
+        "position": 33951588,
+        "neglog10_p": 16.4
+      },
+      {
+        "chromosome": "15",
+        "position": 27985172,
+        "neglog10_p": 16.22
+      },
+      {
+        "chromosome": "15",
+        "position": 27968704,
+        "neglog10_p": 6.4
+      },
+      {
+        "chromosome": "15",
+        "position": 48134287,
+        "neglog10_p": 26.0
+      },
+      {
+        "chromosome": "15",
+        "position": 28135372,
+        "neglog10_p": 10.0
+      },
+      {
+        "chromosome": "15",
+        "position": 28120472,
+        "neglog10_p": 60
+      },
+      {
+        "chromosome": "15",
+        "position": 27990627,
+        "neglog10_p": 11.0
+      },
+      {
+        "chromosome": "9",
+        "position": 12682663,
+        "neglog10_p": 10.0
+      },
+      {
+        "chromosome": "6",
+        "position": 396321,
+        "neglog10_p": 12.0
+      },
+      {
+        "chromosome": "5",
+        "position": 33951588,
+        "neglog10_p": 15.0
+      },
+      {
+        "chromosome": "3",
+        "position": 167762873,
+        "neglog10_p": 5.05
+      },
+      {
+        "chromosome": "22",
+        "position": 37028950,
+        "neglog10_p": 7.3
+      },
+      {
+        "chromosome": "15",
+        "position": 48134287,
+        "neglog10_p": 44.22
+      },
+      {
+        "chromosome": "15",
+        "position": 28135372,
+        "neglog10_p": 14.4
+      },
+      {
+        "chromosome": "15",
+        "position": 28120472,
+        "neglog10_p": 6.22
+      },
+      {
+        "chromosome": "15",
+        "position": 27990627,
+        "neglog10_p": 6.0
+      },
+      {
+        "chromosome": "15",
+        "position": 27985172,
+        "neglog10_p": 7.0
+      },
+      {
+        "chromosome": "9",
+        "position": 12682663,
+        "neglog10_p": 7.7
+      },
+      {
+        "chromosome": "5",
+        "position": 33951588,
+        "neglog10_p": 6.3
+      },
+      {
+        "chromosome": "1",
+        "position": 205143783,
+        "neglog10_p": 8.4
+      }
+    ],
+    "chromosome_lengths": {
+      "20": 64444167,
+      "13": 114364328,
+      "22": 50818468,
+      "10": 133797422,
+      "6": 170805979,
+      "19": 58617616,
+      "14": 107043718,
+      "18": 80373285,
+      "2": 242193529,
+      "4": 190214555,
+      "21": 46709983,
+      "9": 138394717,
+      "11": 135086622,
+      "17": 83257441,
+      "8": 145138636,
+      "7": 159345973,
+      "15": 101991189,
+      "12": 133275309,
+      "1": 248956422,
+      "16": 90338345,
+      "5": 181538259,
+      "3": 198295559
+    },
+    "note_pt": "Associações curadas pelo GWAS Catalog sob o termo de ontologia 'eye colour measurement'. Contagem de associações não é contagem de causas: GWAS aponta o quarteirão, não o culpado."
   },
   "claims": [
     {
@@ -656,7 +1815,7 @@
           "pubdate": "2008 Mar",
           "url": "https://pubmed.ncbi.nlm.nih.gov/18172690/",
           "verified_via": "NCBI PubMed E-utilities esummary (título conferido)",
-          "verified_at_utc": "2026-12-12T20:26:58.068412+00:00"
+          "verified_at_utc": "2026-12-12T22:46:14.398190+00:00"
         },
         {
           "id_type": "PMID",
@@ -666,7 +1825,7 @@
           "pubdate": "2008 Feb",
           "url": "https://pubmed.ncbi.nlm.nih.gov/18252222/",
           "verified_via": "NCBI PubMed E-utilities esummary (título conferido)",
-          "verified_at_utc": "2026-12-12T20:26:58.068412+00:00"
+          "verified_at_utc": "2026-12-12T22:46:14.398190+00:00"
         }
       ]
     },
@@ -684,7 +1843,7 @@
           "pubdate": "2009 Oct",
           "url": "https://pubmed.ncbi.nlm.nih.gov/19619260/",
           "verified_via": "NCBI PubMed E-utilities esummary (título conferido)",
-          "verified_at_utc": "2026-12-12T20:26:58.068412+00:00"
+          "verified_at_utc": "2026-12-12T22:46:14.398190+00:00"
         }
       ]
     },
@@ -702,7 +1861,7 @@
           "pubdate": "2012 Mar",
           "url": "https://pubmed.ncbi.nlm.nih.gov/22234890/",
           "verified_via": "NCBI PubMed E-utilities esummary (título conferido)",
-          "verified_at_utc": "2026-12-12T20:26:58.068412+00:00"
+          "verified_at_utc": "2026-12-12T22:46:14.398190+00:00"
         }
       ]
     },
@@ -720,7 +1879,7 @@
           "pubdate": "2011 Nov",
           "url": "https://pubmed.ncbi.nlm.nih.gov/20947461/",
           "verified_via": "NCBI PubMed E-utilities esummary (título conferido)",
-          "verified_at_utc": "2026-12-12T20:26:58.068412+00:00"
+          "verified_at_utc": "2026-12-12T22:46:14.398190+00:00"
         },
         {
           "id_type": "PMID",
@@ -730,7 +1889,7 @@
           "pubdate": "2009 Mar 10",
           "url": "https://pubmed.ncbi.nlm.nih.gov/19278628/",
           "verified_via": "NCBI PubMed E-utilities esummary (título conferido)",
-          "verified_at_utc": "2026-12-12T20:26:58.068412+00:00"
+          "verified_at_utc": "2026-12-12T22:46:14.398190+00:00"
         }
       ]
     },
@@ -748,7 +1907,7 @@
           "pubdate": "2008 Mar",
           "url": "https://pubmed.ncbi.nlm.nih.gov/18172690/",
           "verified_via": "NCBI PubMed E-utilities esummary (título conferido)",
-          "verified_at_utc": "2026-12-12T20:26:58.068412+00:00"
+          "verified_at_utc": "2026-12-12T22:46:14.398190+00:00"
         }
       ]
     },
@@ -766,7 +1925,7 @@
           "pubdate": "2009 Mar 10",
           "url": "https://pubmed.ncbi.nlm.nih.gov/19278628/",
           "verified_via": "NCBI PubMed E-utilities esummary (título conferido)",
-          "verified_at_utc": "2026-12-12T20:26:58.068412+00:00"
+          "verified_at_utc": "2026-12-12T22:46:14.398190+00:00"
         }
       ]
     }
@@ -776,7 +1935,7 @@
       "provenance_id": "oca2_herc2-ensembl-info-data",
       "database": "Ensembl REST",
       "query_url": "https://rest.ensembl.org/info/data/?content-type=application/json",
-      "retrieved_at_utc": "2026-12-12T20:26:11.419576+00:00",
+      "retrieved_at_utc": "2026-12-12T22:45:14.248231+00:00",
       "response_sha256": "86e87c46ae1a424702676493d024d0508ce60f6c951b0b2803ce10269e09c20c",
       "raw_file": "data/raw/oca2_herc2-ensembl-info-data.json",
       "database_version": "versão não retornada neste endpoint; vale a data da coleta",
@@ -787,8 +1946,8 @@
       "provenance_id": "oca2_herc2-ensembl-info-assembly",
       "database": "Ensembl REST",
       "query_url": "https://rest.ensembl.org/info/assembly/homo_sapiens?content-type=application/json",
-      "retrieved_at_utc": "2026-12-12T20:26:12.678367+00:00",
-      "response_sha256": "f3b3b10bd44a17eba93d246336ccea38b3d86adbf945755f305034b74971ade6",
+      "retrieved_at_utc": "2026-12-12T22:45:15.921615+00:00",
+      "response_sha256": "8a3550ee13afbe6fce64d03b267b1281916dfadd8794d6d46267c94b085f4c3e",
       "raw_file": "data/raw/oca2_herc2-ensembl-info-assembly.json",
       "database_version": "Ensembl release 116",
       "assembly": "GRCh38",
@@ -798,8 +1957,8 @@
       "provenance_id": "oca2_herc2-ensembl-lookup-symbol",
       "database": "Ensembl REST",
       "query_url": "https://rest.ensembl.org/lookup/symbol/homo_sapiens",
-      "retrieved_at_utc": "2026-12-12T20:26:29.449451+00:00",
-      "response_sha256": "293e884eb800dd38c8d42f29620a910705ff6974050e30f83e9022fa4bb6dcc8",
+      "retrieved_at_utc": "2026-12-12T22:45:23.539311+00:00",
+      "response_sha256": "54d81fad4f73f6163bc43acbafcd48dcc23677e22c7e150235d928118472e609",
       "raw_file": "data/raw/oca2_herc2-ensembl-lookup-symbol.json",
       "database_version": "Ensembl release 116",
       "assembly": "GRCh38",
@@ -809,7 +1968,7 @@
       "provenance_id": "oca2_herc2-ncbi-datasets-oca2",
       "database": "NCBI Datasets v2",
       "query_url": "https://api.ncbi.nlm.nih.gov/datasets/v2/gene/symbol/OCA2/taxon/human",
-      "retrieved_at_utc": "2026-12-12T20:26:30.538419+00:00",
+      "retrieved_at_utc": "2026-12-12T22:45:24.800299+00:00",
       "response_sha256": "8519a3bb934753db832008d98231f007b30e37130ec162d38dec7e0ea9195062",
       "raw_file": "data/raw/oca2_herc2-ncbi-datasets-oca2.json",
       "database_version": "anotação GCF_000001405.40-RS_2026_11 (GRCh38.p14, 2026-11-07)",
@@ -820,7 +1979,7 @@
       "provenance_id": "oca2_herc2-ncbi-datasets-herc2",
       "database": "NCBI Datasets v2",
       "query_url": "https://api.ncbi.nlm.nih.gov/datasets/v2/gene/symbol/HERC2/taxon/human",
-      "retrieved_at_utc": "2026-12-12T20:26:31.549366+00:00",
+      "retrieved_at_utc": "2026-12-12T22:45:25.867800+00:00",
       "response_sha256": "9dadc0038c32d71964eef51d711e47d99ec23eb2ebabe862827603cfdd9bc336",
       "raw_file": "data/raw/oca2_herc2-ncbi-datasets-herc2.json",
       "database_version": "anotação GCF_000001405.40-RS_2026_11 (GRCh38.p14, 2026-11-07)",
@@ -831,8 +1990,8 @@
       "provenance_id": "oca2_herc2-ensembl-xrefs-oca2",
       "database": "Ensembl REST",
       "query_url": "https://rest.ensembl.org/xrefs/id/ENSG00000104044?content-type=application/json",
-      "retrieved_at_utc": "2026-12-12T20:26:32.802402+00:00",
-      "response_sha256": "55de6e360edb3f1f7321e5f535c947bea5bb367dfd8624ab39957d201ba33d99",
+      "retrieved_at_utc": "2026-12-12T22:45:36.514458+00:00",
+      "response_sha256": "1f72035becef17f252d30cbb559d4e8f2601fc1f238cb7b8a2d5c96a4fe59d53",
       "raw_file": "data/raw/oca2_herc2-ensembl-xrefs-oca2.json",
       "database_version": "versão não retornada neste endpoint; vale a data da coleta",
       "assembly": "GRCh38",
@@ -842,8 +2001,8 @@
       "provenance_id": "oca2_herc2-ensembl-xrefs-herc2",
       "database": "Ensembl REST",
       "query_url": "https://rest.ensembl.org/xrefs/id/ENSG00000128731?content-type=application/json",
-      "retrieved_at_utc": "2026-12-12T20:26:34.090963+00:00",
-      "response_sha256": "5da9b44d3e1f45292443142ee4991f5785fbb45ecceab7b110c655ee6e360b66",
+      "retrieved_at_utc": "2026-12-12T22:45:43.647929+00:00",
+      "response_sha256": "fb4dded10c7b3332e4d09c1752bd4086f9897cac742b3881b82774283e6f66e3",
       "raw_file": "data/raw/oca2_herc2-ensembl-xrefs-herc2.json",
       "database_version": "versão não retornada neste endpoint; vale a data da coleta",
       "assembly": "GRCh38",
@@ -853,8 +2012,8 @@
       "provenance_id": "oca2_herc2-ucsc-ncbirefseq",
       "database": "UCSC Genome Browser REST",
       "query_url": "https://api.genome.ucsc.edu/getData/track?genome=hg38&track=ncbiRefSeq&chrom=chr15&start=27754858&end=28322179&maxItemsOutput=10000",
-      "retrieved_at_utc": "2026-12-12T20:26:35.949662+00:00",
-      "response_sha256": "72046a6b8ff1ac0ad8eb4ed437bec2309391ada3b5e66b7bbc1ff8b6976b0f10",
+      "retrieved_at_utc": "2026-12-12T22:45:46.080823+00:00",
+      "response_sha256": "670ce01fb6a3069a4d6ea72116582391d33213863858bf3704f2962efa4237ae",
       "raw_file": "data/raw/oca2_herc2-ucsc-ncbirefseq.json",
       "database_version": "hg38, trilha ncbiRefSeq (RefSeq público); dataTime retornado: 2025-08-13T08:30:38",
       "assembly": "GRCh38",
@@ -864,21 +2023,32 @@
       "provenance_id": "oca2_herc2-ensembl-variation-rs12913832",
       "database": "Ensembl REST",
       "query_url": "https://rest.ensembl.org/variation/human/rs12913832?content-type=application/json;pops=1",
-      "retrieved_at_utc": "2026-12-12T20:26:37.209330+00:00",
-      "response_sha256": "fc4a1f30495926f69d94cdbea2d548efc3de3536936aab169e75ea063b615ae9",
+      "retrieved_at_utc": "2026-12-12T22:45:48.225497+00:00",
+      "response_sha256": "12da5715c342906a65f42d60dcc9b0cdb96d03168d6dd62aa8bb29a79d147ef5",
       "raw_file": "data/raw/oca2_herc2-ensembl-variation-rs12913832.json",
       "database_version": "versão não retornada neste endpoint; vale a data da coleta",
       "assembly": "GRCh38",
       "method": "GET"
     },
     {
+      "provenance_id": "oca2_herc2-abraom-rs12913832",
+      "database": "ABraOM via UCSC Genome Browser (trilha varFreqs)",
+      "query_url": "https://hgdownload.soe.ucsc.edu/gbdb/hg38/varFreqs/abraom/abraom.vcf.gz",
+      "retrieved_at_utc": "2026-12-12T22:45:52.230520+00:00",
+      "database_version": "SABE-WGS-1171; uso acadêmico, citar Naslavsky et al. Nat Commun 2022",
+      "method": "consulta tabix por intervalo (range request), extrato auditado",
+      "raw_file": "data/raw/oca2_herc2-abraom-rs12913832.json",
+      "response_sha256": "e5a4d657833b52170f2cee0fed1dd5adec5093022bb914cbd8d691daff22d11e",
+      "assembly": "GRCh38"
+    },
+    {
       "provenance_id": "oca2_herc2-gwas-associations-p0",
       "database": "GWAS Catalog REST v2",
       "query_url": "https://www.ebi.ac.uk/gwas/rest/api/v2/associations?efo_trait=eye%20colour%20measurement&size=100&page=0",
-      "retrieved_at_utc": "2026-12-12T20:26:45.255742+00:00",
+      "retrieved_at_utc": "2026-12-12T22:46:00.803967+00:00",
       "response_sha256": "640451e1cda6aa15a5790cb3de4ffbaa045db46783d12557953171f3b845007e",
       "raw_file": "data/raw/oca2_herc2-gwas-associations-p0.json",
-      "database_version": "GWAS Catalog, trait EFO eye colour measurement",
+      "database_version": "GWAS Catalog, termo de ontologia eye colour measurement",
       "assembly": "GRCh38",
       "method": "GET"
     },
@@ -886,10 +2056,10 @@
       "provenance_id": "oca2_herc2-gwas-associations-p1",
       "database": "GWAS Catalog REST v2",
       "query_url": "https://www.ebi.ac.uk/gwas/rest/api/v2/associations?efo_trait=eye%20colour%20measurement&size=100&page=1",
-      "retrieved_at_utc": "2026-12-12T20:26:53.335879+00:00",
+      "retrieved_at_utc": "2026-12-12T22:46:09.245505+00:00",
       "response_sha256": "268caf69bc0669f87688b5e5516b29aacc449ff41bbe0e29fbe0c80c8d356a40",
       "raw_file": "data/raw/oca2_herc2-gwas-associations-p1.json",
-      "database_version": "GWAS Catalog, trait EFO eye colour measurement",
+      "database_version": "GWAS Catalog, termo de ontologia eye colour measurement",
       "assembly": "GRCh38",
       "method": "GET"
     },
@@ -897,10 +2067,10 @@
       "provenance_id": "oca2_herc2-gwas-associations-p2",
       "database": "GWAS Catalog REST v2",
       "query_url": "https://www.ebi.ac.uk/gwas/rest/api/v2/associations?efo_trait=eye%20colour%20measurement&size=100&page=2",
-      "retrieved_at_utc": "2026-12-12T20:26:57.136588+00:00",
+      "retrieved_at_utc": "2026-12-12T22:46:13.179644+00:00",
       "response_sha256": "67d44ec8d93425d4f8c59f5f5889e4b0d2df3b9737a95ca24b49ad5df8d6ab54",
       "raw_file": "data/raw/oca2_herc2-gwas-associations-p2.json",
-      "database_version": "GWAS Catalog, trait EFO eye colour measurement",
+      "database_version": "GWAS Catalog, termo de ontologia eye colour measurement",
       "assembly": "GRCh38",
       "method": "GET"
     },
@@ -908,7 +2078,7 @@
       "provenance_id": "oca2_herc2-pubmed-claims",
       "database": "NCBI PubMed E-utilities",
       "query_url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esummary.fcgi?db=pubmed&id=18172690%2C18252222%2C19278628%2C19619260%2C20947461%2C22234890&retmode=json&tool=genoma_espacial",
-      "retrieved_at_utc": "2026-12-12T20:26:58.067959+00:00",
+      "retrieved_at_utc": "2026-12-12T22:46:14.397801+00:00",
       "response_sha256": "4ae9bf954721f0761a1d4a60fa5a961531c7f915dd9f347d16a1701fa434e8c3",
       "raw_file": "data/raw/oca2_herc2-pubmed-claims.json",
       "database_version": "metadados bibliográficos; sem republicar resumos",
