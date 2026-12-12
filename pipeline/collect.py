@@ -17,10 +17,10 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 CONFIG = json.loads((ROOT / "config" / "loci.json").read_text(encoding="utf-8"))
-SYMBOLS = CONFIG["symbols"]
 ASSEMBLY = CONFIG["assembly"]
+CURRENT = {}  # característica em coleta (config/loci.json -> traits)
 RAW_DIR = ROOT / "data" / "raw"
-OUT = ROOT / "data" / "published" / f"{CONFIG['locus_id']}.json"
+OUT_DIR = ROOT / "data" / "published"
 USER_AGENT = "GenomaEspacial/0.1 (atlas educacional; pipeline em lote)"
 SOURCES = []
 
@@ -53,20 +53,20 @@ def fetch_json(name, database, url, payload=None, pause=0.5, version=""):
 
 
 def collect_ensembl():
-    info = fetch_json("ensembl-info-data", "Ensembl REST",
+    info = fetch_json(f"{CURRENT['locus_id']}-ensembl-info-data", "Ensembl REST",
                       "https://rest.ensembl.org/info/data/?content-type=application/json")
     releases = info.get("releases") or []
     release = f"Ensembl release {releases[0]}" if releases else ""
-    asm = fetch_json("ensembl-info-assembly", "Ensembl REST",
+    asm = fetch_json(f"{CURRENT['locus_id']}-ensembl-info-assembly", "Ensembl REST",
                      "https://rest.ensembl.org/info/assembly/homo_sapiens?content-type=application/json",
                      version=release)
     if not str(asm.get("assembly_name", "")).startswith(ASSEMBLY):
         raise SystemExit(f"Ensembl assembly inesperado: {asm.get('assembly_name')}")
     url = "https://rest.ensembl.org/lookup/symbol/homo_sapiens"
-    body = fetch_json("ensembl-lookup-symbol", "Ensembl REST", url,
-                      {"symbols": SYMBOLS}, version=release)
+    body = fetch_json(f"{CURRENT['locus_id']}-ensembl-lookup-symbol", "Ensembl REST", url,
+                      {"symbols": CURRENT["symbols"]}, version=release)
     genes = {}
-    for symbol in SYMBOLS:
+    for symbol in CURRENT["symbols"]:
         rec = body.get(symbol)
         if not rec or rec.get("assembly_name") != ASSEMBLY:
             raise SystemExit(f"Ensembl {symbol} inválido: {rec}")
@@ -86,9 +86,9 @@ def collect_ensembl():
 
 def collect_ncbi():
     genes = {}
-    for symbol in SYMBOLS:
+    for symbol in CURRENT["symbols"]:
         url = f"https://api.ncbi.nlm.nih.gov/datasets/v2/gene/symbol/{symbol}/taxon/human"
-        body = fetch_json(f"ncbi-datasets-{symbol.lower()}", "NCBI Datasets v2", url)
+        body = fetch_json(f"{CURRENT['locus_id']}-ncbi-datasets-{symbol.lower()}", "NCBI Datasets v2", url)
         reports = body.get("reports") or []
         if len(reports) != 1:
             raise SystemExit(f"NCBI Datasets {symbol}: {len(reports)} relatórios")
@@ -126,10 +126,10 @@ def collect_ncbi():
 
 def check_identity_xrefs(ensembl, ncbi):
     """O NCBI Gene ID precisa aparecer nos xrefs do Ensembl, e vice-versa."""
-    for symbol in SYMBOLS:
+    for symbol in CURRENT["symbols"]:
         ens_id = ensembl[symbol]["ensembl_id"]
         url = f"https://rest.ensembl.org/xrefs/id/{ens_id}?content-type=application/json"
-        xrefs = fetch_json(f"ensembl-xrefs-{symbol.lower()}", "Ensembl REST", url)
+        xrefs = fetch_json(f"{CURRENT['locus_id']}-ensembl-xrefs-{symbol.lower()}", "Ensembl REST", url)
         entrez = [x for x in xrefs if x.get("dbname") == "EntrezGene"]
         if not entrez or str(entrez[0].get("primary_id")) != ncbi[symbol]["ncbi_gene_id"]:
             raise SystemExit(f"Identidade cruzada falhou para {symbol}: {entrez}")
@@ -153,10 +153,10 @@ def collect_ucsc(ensembl):
         "genome": "hg38", "track": "ncbiRefSeq", "chrom": f"chr{chrom}",
         "start": start0, "end": end0, "maxItemsOutput": 10000})
     url = f"https://api.genome.ucsc.edu/getData/track?{q}"
-    body = fetch_json("ucsc-ncbirefseq", "UCSC Genome Browser REST", url, pause=1.5,
+    body = fetch_json(f"{CURRENT['locus_id']}-ucsc-ncbirefseq", "UCSC Genome Browser REST", url, pause=1.5,
                       version="hg38, trilha ncbiRefSeq (RefSeq público)")
     SOURCES[-1]["database_version"] += f"; dataTime retornado: {body.get('dataTime')}"
-    by_symbol = {s: [] for s in SYMBOLS}
+    by_symbol = {s: [] for s in CURRENT["symbols"]}
     for rec in body.get("ncbiRefSeq") or []:
         if rec.get("name2") in by_symbol:
             start1, end1 = ucsc_0based_to_1based(rec["txStart"], rec["txEnd"])
@@ -176,7 +176,7 @@ def collect_ucsc(ensembl):
 
 def cross_check(ensembl, ncbi, ucsc):
     checks = []
-    for symbol in SYMBOLS:
+    for symbol in CURRENT["symbols"]:
         e, n, u = ensembl[symbol], ncbi[symbol], ucsc[symbol]
         spans = [(e["start_1based_inclusive"], e["end_1based_inclusive"]),
                  (n["start_1based_inclusive"], n["end_1based_inclusive"]),
@@ -215,12 +215,16 @@ POPULATION_LABELS_PT = {
 }
 
 
-def collect_variant():
+def collect_variants():
+    return [collect_one_variant(spec) for spec in CURRENT.get("variants", [])]
+
+
+def collect_one_variant(spec):
     """Variante do interruptor: posição, alelos e frequências por ancestralidade."""
-    variant_id = CONFIG["variant_id"]
+    variant_id = spec["variant_id"]
     url = (f"https://rest.ensembl.org/variation/human/{variant_id}"
            "?content-type=application/json;pops=1")
-    body = fetch_json(f"ensembl-variation-{variant_id}", "Ensembl REST", url)
+    body = fetch_json(f"{CURRENT['locus_id']}-ensembl-variation-{variant_id}", "Ensembl REST", url)
     mappings = [m for m in body.get("mappings", [])
                 if m.get("assembly_name") == ASSEMBLY and m.get("coord_system") == "chromosome"]
     if len(mappings) != 1:
@@ -240,17 +244,19 @@ def collect_variant():
                 "allele_frequencies": alleles,
                 # G na fita de referência do GRCh38 = C na fita oposta,
                 # a letra citada em parte da literatura clássica.
-                "blue_associated_allele_frequency": alleles.get("G"),
+                "associated_allele_frequency": alleles.get(spec["associated_allele_reference_strand"], 0.0),
             })
-    frequencies.sort(key=lambda f: -(f["blue_associated_allele_frequency"] or 0))
+    frequencies.sort(key=lambda f: -(f["associated_allele_frequency"] or 0))
     return {
         "variant_id": variant_id,
         "chromosome": str(m["seq_region_name"]),
         "position_1based": m["start"],
         "allele_string_reference_strand": m["allele_string"],
         "ancestral_allele": m.get("ancestral_allele"),
-        "blue_associated_allele_reference_strand": "G",
-        "blue_associated_allele_opposite_strand": "C",
+        "label_pt": spec.get("label_pt"),
+        "origin_label_pt": spec.get("origin_label_pt"),
+        "associated_allele_reference_strand": spec["associated_allele_reference_strand"],
+        "associated_allele_opposite_strand": spec.get("associated_allele_opposite_strand"),
         "most_severe_consequence": body.get("most_severe_consequence"),
         "frequencies_by_ancestry": frequencies,
         "frequency_source_note_pt": "Frequências gnomAD (genomas) servidas pelo Ensembl; "
@@ -260,12 +266,14 @@ def collect_variant():
 
 def collect_gwas():
     """Camada poligênica: associações do GWAS Catalog para a característica."""
-    trait = CONFIG["gwas_trait"]
+    if not CURRENT.get("gwas_trait"):
+        return None
+    trait = CURRENT["gwas_trait"]
     base = ("https://www.ebi.ac.uk/gwas/rest/api/v2/associations?efo_trait="
             + urllib.parse.quote(trait))
     rows, page = [], 0
     while True:
-        body = fetch_json(f"gwas-associations-p{page}", "GWAS Catalog REST v2",
+        body = fetch_json(f"{CURRENT['locus_id']}-gwas-associations-p{page}", "GWAS Catalog REST v2",
                           f"{base}&size=100&page={page}",
                           version="GWAS Catalog, trait EFO eye colour measurement")
         batch = body.get("_embedded", {}).get("associations", [])
@@ -298,7 +306,7 @@ def collect_gwas():
 
 def verify_claims():
     """Toda afirmação precisa de PMID cujo título confere no PubMed."""
-    claims = json.loads(json.dumps(CONFIG.get("claims", [])))
+    claims = json.loads(json.dumps(CURRENT.get("claims", [])))
     pmids = sorted({ev["identifier"] for c in claims for ev in c["evidence"]
                     if ev["id_type"] == "PMID"})
     if not pmids:
@@ -306,7 +314,7 @@ def verify_claims():
     q = urllib.parse.urlencode({"db": "pubmed", "id": ",".join(pmids),
                                 "retmode": "json", "tool": "genoma_espacial"})
     url = f"https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esummary.fcgi?{q}"
-    body = fetch_json("pubmed-claims", "NCBI PubMed E-utilities", url,
+    body = fetch_json(f"{CURRENT['locus_id']}-pubmed-claims", "NCBI PubMed E-utilities", url,
                       version="metadados bibliográficos; sem republicar resumos")
     now = datetime.now(timezone.utc).isoformat()
     for claim in claims:
@@ -332,36 +340,46 @@ def verify_claims():
     return claims
 
 
-def main():
+def collect_trait(trait):
+    global SOURCES
+    CURRENT.clear(); CURRENT.update(trait)
+    SOURCES = []
     ensembl = collect_ensembl()
     ncbi = collect_ncbi()
     check_identity_xrefs(ensembl, ncbi)
     ucsc = collect_ucsc(ensembl)
-    variant = collect_variant()
-    gwas = collect_gwas()
-    claims = verify_claims()
     doc = {
-        "schema_version": "0.1.0",
+        "schema_version": "0.2.0",
         "project": "Genoma Espacial",
         "subtitle_pt": "Atlas visual do território do DNA humano",
-        "locus_id": CONFIG["locus_id"],
-        "trait": {"id": CONFIG["trait_id"], "label_pt": CONFIG["trait_label_pt"],
-                  "status": "fase-1-mvp"},
+        "locus_id": trait["locus_id"],
+        "trait": {"id": trait["trait_id"], "label_pt": trait["trait_label_pt"],
+                  "status": trait.get("status", "")},
         "assembly": ASSEMBLY,
         "coord_system": "1-based-inclusive",
         "generated_at_utc": datetime.now(timezone.utc).isoformat(),
         "genes": {s: {"ensembl": ensembl[s], "ncbi": ncbi[s], "ucsc_ncbi_refseq": ucsc[s]}
-                  for s in SYMBOLS},
+                  for s in trait["symbols"]},
         "cross_checks": cross_check(ensembl, ncbi, ucsc),
-        "variant": variant,
-        "gwas": gwas,
-        "claims": claims,
+        "variants": collect_variants(),
+        "gwas": collect_gwas(),
+        "claims": verify_claims(),
         "sources": SOURCES,
         "disclaimer_pt": "Atlas educacional — não é ferramenta diagnóstica nem orientação médica.",
     }
-    OUT.parent.mkdir(parents=True, exist_ok=True)
-    OUT.write_text(json.dumps(doc, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
-    print(f"OK: {OUT.relative_to(ROOT)} gerado com {len(SOURCES)} fontes auditadas.")
+    OUT_DIR.mkdir(parents=True, exist_ok=True)
+    out = OUT_DIR / f"{trait['locus_id']}.json"
+    out.write_text(json.dumps(doc, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    print(f"OK: {out.relative_to(ROOT)} gerado com {len(SOURCES)} fontes auditadas.")
+    return {"locus_id": trait["locus_id"], "trait_id": trait["trait_id"],
+            "label_pt": trait["trait_label_pt"], "file": f"data/{trait['locus_id']}.json"}
+
+
+def main():
+    index = [collect_trait(trait) for trait in CONFIG["traits"]]
+    (OUT_DIR / "index.json").write_text(
+        json.dumps({"traits": index}, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    print(f"OK: índice com {len(index)} características.")
     return 0
 
 
