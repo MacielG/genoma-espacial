@@ -1,101 +1,238 @@
 {
-  "locus_id": "oca2_herc2",
-  "trait_id": "eye-color",
-  "trait_label_pt": "Cor dos olhos",
-  "symbols": [
-    "OCA2",
-    "HERC2"
-  ],
-  "species": "homo_sapiens",
   "assembly": "GRCh38",
-  "variant_id": "rs12913832",
-  "gwas_trait": "eye colour measurement",
-  "claims": [
+  "traits": [
     {
-      "claim_id": "interruptor-no-vizinho",
-      "section": "onde_atua",
-      "layer": 1,
-      "text_pt": "O interruptor mais famoso da cor dos olhos não fica dentro do gene da pigmentação: fica dentro do gene vizinho HERC2 e regula o OCA2 ao lado.",
-      "evidence": [
+      "locus_id": "oca2_herc2",
+      "trait_id": "eye-color",
+      "trait_label_pt": "Cor dos olhos",
+      "symbols": [
+        "OCA2",
+        "HERC2"
+      ],
+      "species": "homo_sapiens",
+      "assembly": "GRCh38",
+      "gwas_trait": "eye colour measurement",
+      "claims": [
         {
-          "id_type": "PMID",
-          "identifier": "18172690",
-          "expected_title_contains": "regulatory element located within the HERC2 gene"
+          "claim_id": "interruptor-no-vizinho",
+          "section": "onde_atua",
+          "layer": 1,
+          "text_pt": "O interruptor mais famoso da cor dos olhos não fica dentro do gene da pigmentação: fica dentro do gene vizinho HERC2 e regula o OCA2 ao lado.",
+          "evidence": [
+            {
+              "id_type": "PMID",
+              "identifier": "18172690",
+              "expected_title_contains": "regulatory element located within the HERC2 gene"
+            },
+            {
+              "id_type": "PMID",
+              "identifier": "18252222",
+              "expected_title_contains": "Intron 86 of the HERC2 Gene"
+            }
+          ]
         },
         {
-          "id_type": "PMID",
-          "identifier": "18252222",
-          "expected_title_contains": "Intron 86 of the HERC2 Gene"
-        }
-      ]
-    },
-    {
-      "claim_id": "melanina-e-volume",
-      "section": "como_funciona",
-      "layer": 1,
-      "text_pt": "A cor vem principalmente da quantidade de melanina na íris: com menos atividade do OCA2, menos melanina é produzida e o olho tende ao azul; com mais, tende ao castanho. É volume, não liga e desliga.",
-      "evidence": [
-        {
-          "id_type": "PMID",
-          "identifier": "19619260",
-          "expected_title_contains": "Genetics of human iris colour"
-        }
-      ]
-    },
-    {
-      "claim_id": "laco-de-cromatina",
-      "section": "como_funciona",
-      "layer": 2,
-      "text_pt": "O mecanismo é físico: a região do interruptor encosta no promotor do OCA2 por uma alça de cromatina. A versão associada a olhos claros enfraquece essa alça e reduz a expressão do OCA2 nos melanócitos da íris.",
-      "evidence": [
-        {
-          "id_type": "PMID",
-          "identifier": "22234890",
-          "expected_title_contains": "chromatin-loop formation"
-        }
-      ]
-    },
-    {
-      "claim_id": "nao-e-um-endereco-so",
-      "section": "o_que_nao_vemos",
-      "layer": 1,
-      "text_pt": "Azul contra castanho é só a parte fácil da história. Verde, mel e tons intermediários emergem de várias regiões somadas — por isso prever o tom intermediário é o ponto fraco dos modelos.",
-      "evidence": [
-        {
-          "id_type": "PMID",
-          "identifier": "20947461",
-          "expected_title_contains": "IrisPlex"
+          "claim_id": "melanina-e-volume",
+          "section": "como_funciona",
+          "layer": 1,
+          "text_pt": "A cor vem principalmente da quantidade de melanina na íris: com menos atividade do OCA2, menos melanina é produzida e o olho tende ao azul; com mais, tende ao castanho. É volume, não liga e desliga.",
+          "evidence": [
+            {
+              "id_type": "PMID",
+              "identifier": "19619260",
+              "expected_title_contains": "Genetics of human iris colour"
+            }
+          ]
         },
         {
-          "id_type": "PMID",
-          "identifier": "19278628",
-          "expected_title_contains": "prediction of complex phenotypes"
+          "claim_id": "laco-de-cromatina",
+          "section": "como_funciona",
+          "layer": 2,
+          "text_pt": "O mecanismo é físico: a região do interruptor encosta no promotor do OCA2 por uma alça de cromatina. A versão associada a olhos claros enfraquece essa alça e reduz a expressão do OCA2 nos melanócitos da íris.",
+          "evidence": [
+            {
+              "id_type": "PMID",
+              "identifier": "22234890",
+              "expected_title_contains": "chromatin-loop formation"
+            }
+          ]
+        },
+        {
+          "claim_id": "nao-e-um-endereco-so",
+          "section": "o_que_nao_vemos",
+          "layer": 1,
+          "text_pt": "Azul contra castanho é só a parte fácil da história. Verde, mel e tons intermediários emergem de várias regiões somadas — por isso prever o tom intermediário é o ponto fraco dos modelos.",
+          "evidence": [
+            {
+              "id_type": "PMID",
+              "identifier": "20947461",
+              "expected_title_contains": "IrisPlex"
+            },
+            {
+              "id_type": "PMID",
+              "identifier": "19278628",
+              "expected_title_contains": "prediction of complex phenotypes"
+            }
+          ]
+        },
+        {
+          "claim_id": "frequencia-depende-da-ancestralidade",
+          "section": "o_que_nao_vemos",
+          "layer": 2,
+          "text_pt": "A versão associada a olhos azuis é comum em algumas ancestralidades e raríssima em outras. Um mapa feito só com europeus enxerga o mundo por um ângulo limitado — as frequências abaixo mostram isso com dados.",
+          "evidence": [
+            {
+              "id_type": "PMID",
+              "identifier": "18172690",
+              "expected_title_contains": "founder mutation"
+            }
+          ]
+        },
+        {
+          "claim_id": "associacao-nao-e-destino",
+          "section": "o_que_nao_vemos",
+          "layer": 1,
+          "text_pt": "Contra-exemplo para guardar: carregar a versão associada a olhos azuis não é destino individual, e não carregá-la não impede olhos claros por outros caminhos. Associação estatística em população não é sentença sobre uma pessoa.",
+          "evidence": [
+            {
+              "id_type": "PMID",
+              "identifier": "19278628",
+              "expected_title_contains": "prediction of complex phenotypes"
+            }
+          ]
+        }
+      ],
+      "status": "fase-1-mvp",
+      "variants": [
+        {
+          "variant_id": "rs12913832",
+          "label_pt": "Interruptor da cor dos olhos",
+          "origin_label_pt": "associada a olhos azuis",
+          "associated_allele_reference_strand": "G",
+          "associated_allele_opposite_strand": "C"
         }
       ]
     },
     {
-      "claim_id": "frequencia-depende-da-ancestralidade",
-      "section": "o_que_nao_vemos",
-      "layer": 2,
-      "text_pt": "A versão associada a olhos azuis é comum em algumas ancestralidades e raríssima em outras. Um mapa feito só com europeus enxerga o mundo por um ângulo limitado — as frequências abaixo mostram isso com dados.",
-      "evidence": [
+      "locus_id": "lct_mcm6",
+      "trait_id": "lactase-persistence",
+      "trait_label_pt": "Persistência da lactase",
+      "status": "fase-2",
+      "symbols": [
+        "LCT",
+        "MCM6"
+      ],
+      "species": "homo_sapiens",
+      "assembly": "GRCh38",
+      "gwas_trait": "lactose tolerance test",
+      "variants": [
         {
-          "id_type": "PMID",
-          "identifier": "18172690",
-          "expected_title_contains": "founder mutation"
+          "variant_id": "rs4988235",
+          "label_pt": "Solução europeia (−13910)",
+          "origin_label_pt": "Europa e regiões vizinhas",
+          "associated_allele_reference_strand": "A",
+          "associated_allele_opposite_strand": "T"
+        },
+        {
+          "variant_id": "rs41380347",
+          "label_pt": "Solução do Oriente Médio (−13915)",
+          "origin_label_pt": "populações árabes e do Oriente Médio",
+          "associated_allele_reference_strand": "C",
+          "associated_allele_opposite_strand": "G"
+        },
+        {
+          "variant_id": "rs145946881",
+          "label_pt": "Solução leste-africana (−14010)",
+          "origin_label_pt": "Quênia, Tanzânia e África do Sul",
+          "associated_allele_reference_strand": "G",
+          "associated_allele_opposite_strand": "C"
+        },
+        {
+          "variant_id": "rs41525747",
+          "label_pt": "Solução etíope/sudanesa (−13907)",
+          "origin_label_pt": "Etiópia e Sudão",
+          "associated_allele_reference_strand": "C",
+          "associated_allele_opposite_strand": "G"
         }
-      ]
-    },
-    {
-      "claim_id": "associacao-nao-e-destino",
-      "section": "o_que_nao_vemos",
-      "layer": 1,
-      "text_pt": "Contra-exemplo para guardar: carregar a versão associada a olhos azuis não é destino individual, e não carregá-la não impede olhos claros por outros caminhos. Associação estatística em população não é sentença sobre uma pessoa.",
-      "evidence": [
+      ],
+      "claims": [
         {
-          "id_type": "PMID",
-          "identifier": "19278628",
-          "expected_title_contains": "prediction of complex phenotypes"
+          "claim_id": "interruptores-no-vizinho-mcm6",
+          "section": "onde_atua",
+          "layer": 1,
+          "text_pt": "De novo o interruptor mora no vizinho: as variantes que mantêm a lactase ligada na vida adulta ficam dentro do gene MCM6, ao lado do LCT, que é quem produz a enzima.",
+          "evidence": [
+            {
+              "id_type": "PMID",
+              "identifier": "28426286",
+              "expected_title_contains": "Evolution of Lactase Persistence"
+            }
+          ]
+        },
+        {
+          "claim_id": "desligar-e-o-padrao",
+          "section": "como_funciona",
+          "layer": 1,
+          "text_pt": "O padrão da nossa espécie é desligar a lactase depois do desmame. Continuar digerindo o açúcar do leite na vida adulta é a exceção — e foi essa exceção que a cultura do leite selecionou.",
+          "evidence": [
+            {
+              "id_type": "PMID",
+              "identifier": "28426286",
+              "expected_title_contains": "Evolution of Lactase Persistence"
+            }
+          ]
+        },
+        {
+          "claim_id": "mesma-solucao-mutacoes-diferentes",
+          "section": "como_funciona",
+          "layer": 1,
+          "text_pt": "Povos diferentes chegaram à mesma solução por mutações diferentes, a poucos pares de bases de distância: europeus por um caminho, africanos e árabes por outros. É evolução convergente acontecendo no mesmo quarteirão do DNA.",
+          "evidence": [
+            {
+              "id_type": "PMID",
+              "identifier": "17159977",
+              "expected_title_contains": "Convergent adaptation of human lactase persistence"
+            }
+          ]
+        },
+        {
+          "claim_id": "teste-europeu-nao-preve-africano",
+          "section": "o_que_nao_vemos",
+          "layer": 1,
+          "text_pt": "Contra-exemplo para guardar: o teste genético feito com a variante europeia não prevê quem digere leite na África. Quem olha só pelo ângulo europeu conclui errado sobre o resto do mundo.",
+          "evidence": [
+            {
+              "id_type": "PMID",
+              "identifier": "15106124",
+              "expected_title_contains": "does not predict"
+            }
+          ]
+        },
+        {
+          "claim_id": "base-quase-nao-ve-africa",
+          "section": "o_que_nao_vemos",
+          "layer": 2,
+          "text_pt": "As frequências abaixo quase não enxergam as soluções africanas — não porque elas sejam raras onde surgiram, mas porque as grandes bases amostram mal os povos pastoris da África Oriental. Ausência na base não é ausência no mundo.",
+          "evidence": [
+            {
+              "id_type": "PMID",
+              "identifier": "24630847",
+              "expected_title_contains": "lactase persistence"
+            }
+          ]
+        },
+        {
+          "claim_id": "gene-e-cultura-juntos",
+          "section": "o_que_nao_vemos",
+          "layer": 2,
+          "text_pt": "Aqui gene e cultura evoluíram juntos: domesticar gado criou a pressão que selecionou o interruptor. E ainda há perguntas abertas, como pastores da Ásia Central com pouca persistência apesar do leite.",
+          "evidence": [
+            {
+              "id_type": "PMID",
+              "identifier": "28426286",
+              "expected_title_contains": "Evolution of Lactase Persistence"
+            }
+          ]
         }
       ]
     }
