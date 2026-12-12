@@ -477,6 +477,123 @@
           ]
         }
       ]
+    },
+    {
+      "locus_id": "ancestralidade_brasileira",
+      "trait_id": "ancestralidade-brasileira",
+      "trait_label_pt": "Ancestralidade brasileira",
+      "kind": "ancestry",
+      "symbols": [],
+      "status": "Fase 5B — o genoma admisto que explica as outras fichas",
+      "ancestry_estimates": [
+        {
+          "label_pt": "DNA do Brasil (Science, 2025) — 2.723 genomas, cinco regiões",
+          "note_pt": "Média nacional do maior sequenciamento brasileiro até aqui; cada pessoa varia muito em torno dela.",
+          "components": [
+            {
+              "label_pt": "Europeia",
+              "percent": 59
+            },
+            {
+              "label_pt": "Africana",
+              "percent": 27
+            },
+            {
+              "label_pt": "Indígena",
+              "percent": 13
+            }
+          ]
+        },
+        {
+          "label_pt": "Idosos de São Paulo (SABE/ABraOM, 2022) — a amostra das barras verdes",
+          "note_pt": "São Paulo recebeu imigração europeia e asiática intensa; por isso difere da média nacional. É esta amostra, não o país, que aparece nas outras fichas.",
+          "components": [
+            {
+              "label_pt": "Europeia",
+              "percent": 72.6
+            },
+            {
+              "label_pt": "Africana",
+              "percent": 17.8
+            },
+            {
+              "label_pt": "Indígena",
+              "percent": 6.7
+            },
+            {
+              "label_pt": "Leste-asiática",
+              "percent": 2.8
+            }
+          ]
+        }
+      ],
+      "claims": [
+        {
+          "claim_id": "tres-raizes",
+          "section": "onde_atua",
+          "layer": 1,
+          "text_pt": "O genoma brasileiro médio mistura três raízes principais — europeia, africana e indígena — em proporções que variam por região e, sobretudo, de pessoa para pessoa.",
+          "evidence": [
+            {
+              "id_type": "DOI",
+              "identifier": "10.1126/science.adl3564",
+              "expected_title_contains": "Admixture"
+            }
+          ]
+        },
+        {
+          "claim_id": "linhagens-assimetricas",
+          "section": "como_funciona",
+          "layer": 2,
+          "text_pt": "As linhagens contam uma história assimétrica e violenta: os cromossomos Y (linhagem paterna) são majoritariamente europeus, enquanto o DNA mitocondrial (linhagem materna) é majoritariamente africano e indígena — assinatura de séculos de colonização e escravidão.",
+          "evidence": [
+            {
+              "id_type": "DOI",
+              "identifier": "10.1126/science.adl3564",
+              "expected_title_contains": "Admixture"
+            }
+          ]
+        },
+        {
+          "claim_id": "cor-nao-preve",
+          "section": "como_funciona",
+          "layer": 1,
+          "text_pt": "No Brasil, cor autodeclarada não prevê ancestralidade genômica, nem o contrário: dentro de cada categoria de cor há uma dispersão enorme, e irmãos podem se declarar de cores diferentes.",
+          "evidence": [
+            {
+              "id_type": "PMID",
+              "identifier": "21359226",
+              "expected_title_contains": "Genomic Ancestry of Individuals"
+            }
+          ]
+        },
+        {
+          "claim_id": "amostra-sabe",
+          "section": "o_que_nao_vemos",
+          "layer": 2,
+          "text_pt": "A barra verde das outras fichas vem de 1.171 idosos paulistanos sequenciados por completo. É dado brasileiro de verdade, mas de uma cidade e de uma geração — o Norte e o Nordeste, por exemplo, têm proporções diferentes.",
+          "evidence": [
+            {
+              "id_type": "DOI",
+              "identifier": "10.1038/s41467-022-28648-3",
+              "expected_title_contains": "Whole-genome sequencing of 1,171"
+            }
+          ]
+        },
+        {
+          "claim_id": "exemplos-vivos",
+          "section": "o_que_nao_vemos",
+          "layer": 1,
+          "text_pt": "É essa mistura que explica as outras fichas: a versão dos olhos azuis a 26,9% e a lactase europeia a 25,4% nos idosos paulistanos são ecos da raiz europeia; as soluções africanas da lactase não aparecerem na amostra mostra como povos específicos ainda estão mal representados nos bancos.",
+          "evidence": [
+            {
+              "id_type": "DOI",
+              "identifier": "10.1038/s41467-022-28648-3",
+              "expected_title_contains": "Whole-genome sequencing of 1,171"
+            }
+          ]
+        }
+      ]
     }
   ]
 }
