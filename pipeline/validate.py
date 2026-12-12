@@ -108,7 +108,7 @@ def validate_frontend():
 
 
 def main(argv):
-    paths = argv[1:] or [str(p) for p in sorted((ROOT / "data" / "published").glob("*.json"))]
+    paths = argv[1:] or [str(p) for p in sorted((ROOT / "data" / "published").glob("*.json")) if p.name != "index.json"]
     if not paths:
         print("Nenhum JSON publicado para validar.")
         return 1
