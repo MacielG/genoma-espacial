@@ -1,0 +1,10 @@
+{
+  "variant_id": "rs143384",
+  "chromosome": "20",
+  "position_1based": 35437976,
+  "vcf_lines": [
+    "chr20\t35437976\trs143384\tG\tA\t.\tPASS\tFunction=UTR5;Gene=GDF5;AF=0.474808"
+  ],
+  "source_vcf": "https://hgdownload.soe.ucsc.edu/gbdb/hg38/varFreqs/abraom/abraom.vcf.gz",
+  "cohort": "SABE-WGS-1171 (ABraOM)"
+}

@@ -1,0 +1,8 @@
+{
+  "variant_id": "rs41525747",
+  "chromosome": "2",
+  "position_1based": 135851073,
+  "vcf_lines": [],
+  "source_vcf": "https://hgdownload.soe.ucsc.edu/gbdb/hg38/varFreqs/abraom/abraom.vcf.gz",
+  "cohort": "SABE-WGS-1171 (ABraOM)"
+}

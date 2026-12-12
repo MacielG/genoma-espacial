@@ -1,0 +1,10 @@
+{
+  "variant_id": "rs17822931",
+  "chromosome": "16",
+  "position_1based": 48224287,
+  "vcf_lines": [
+    "chr16\t48224287\trs17822931\tC\tT\t.\tPASS\tFunction=nonsynonymous_SNV;Gene=ABCC11;AF=0.136208"
+  ],
+  "source_vcf": "https://hgdownload.soe.ucsc.edu/gbdb/hg38/varFreqs/abraom/abraom.vcf.gz",
+  "cohort": "SABE-WGS-1171 (ABraOM)"
+}

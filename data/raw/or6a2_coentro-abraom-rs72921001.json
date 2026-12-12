@@ -1,0 +1,10 @@
+{
+  "variant_id": "rs72921001",
+  "chromosome": "11",
+  "position_1based": 6868417,
+  "vcf_lines": [
+    "chr11\t6868417\trs72921001\tC\tA\t.\tPASS\tFunction=intergenic;Gene=OR10A2,OR10A5;AF=0.329633"
+  ],
+  "source_vcf": "https://hgdownload.soe.ucsc.edu/gbdb/hg38/varFreqs/abraom/abraom.vcf.gz",
+  "cohort": "SABE-WGS-1171 (ABraOM)"
+}

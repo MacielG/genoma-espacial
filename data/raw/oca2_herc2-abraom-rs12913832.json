@@ -1,0 +1,10 @@
+{
+  "variant_id": "rs12913832",
+  "chromosome": "15",
+  "position_1based": 28120472,
+  "vcf_lines": [
+    "chr15\t28120472\trs12913832\tA\tG\t.\tPASS\tFunction=intronic;Gene=HERC2;AF=0.269001"
+  ],
+  "source_vcf": "https://hgdownload.soe.ucsc.edu/gbdb/hg38/varFreqs/abraom/abraom.vcf.gz",
+  "cohort": "SABE-WGS-1171 (ABraOM)"
+}

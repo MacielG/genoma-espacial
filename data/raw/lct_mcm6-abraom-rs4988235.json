@@ -1,0 +1,10 @@
+{
+  "variant_id": "rs4988235",
+  "chromosome": "2",
+  "position_1based": 135851076,
+  "vcf_lines": [
+    "chr2\t135851076\trs4988235\tG\tA\t.\tPASS\tFunction=intronic;Gene=MCM6;AF=0.253629"
+  ],
+  "source_vcf": "https://hgdownload.soe.ucsc.edu/gbdb/hg38/varFreqs/abraom/abraom.vcf.gz",
+  "cohort": "SABE-WGS-1171 (ABraOM)"
+}
