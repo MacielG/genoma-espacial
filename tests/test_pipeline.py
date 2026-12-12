@@ -50,7 +50,7 @@ class TestValidador(unittest.TestCase):
         self.assertTrue(any("hash" in e for e in self._validate(doc)))
 
     def test_variante_e_gwas_presentes(self):
-        for nome in ("oca2_herc2", "lct_mcm6", "or6a2_coentro", "abcc11_cerume"):
+        for nome in ("oca2_herc2", "lct_mcm6", "or6a2_coentro", "abcc11_cerume", "gdf5_altura"):
             doc = json.loads((ROOT / "data" / "published" / f"{nome}.json").read_text())
             self.assertTrue(doc["variants"])
             for variant in doc["variants"]:
@@ -66,7 +66,7 @@ class TestValidador(unittest.TestCase):
     def test_config_sem_numeros_genomicos(self):
         config = json.loads((ROOT / "config" / "loci.json").read_text(encoding="utf-8"))
         self.assertEqual([tr["symbols"] for tr in config["traits"]],
-                         [["OCA2", "HERC2"], ["LCT", "MCM6"], ["OR6A2", "OR10A2"], ["ABCC11", "LONP2"]])
+                         [["OCA2", "HERC2"], ["LCT", "MCM6"], ["OR6A2", "OR10A2"], ["ABCC11", "LONP2"], ["GDF5", "UQCC1"]])
         # IDs bibliográficos e de variante são permitidos; coordenadas, não.
         def chaves(obj):
             if isinstance(obj, dict):
