@@ -137,6 +137,8 @@ function renderAncestry(doc){
   document.getElementById("genes").innerHTML =
     `<p class="small muted">Médias de amostra, não destino de ninguém: dentro de cada barra há milhões de mosaicos individuais diferentes.</p>`;
   document.getElementById("frequencies").innerHTML = "";
+  document.getElementById("gwas").innerHTML =
+    "<p class='small muted'>Esta ficha não tem um bairro nem um interruptor: é o mosaico inteiro que explica as outras.</p>";
   for (const section of ["onde_atua", "como_funciona", "o_que_nao_vemos"]){
     document.getElementById("claims-" + section).innerHTML =
       (doc.claims || []).filter(c => c.section === section).map(c =>
