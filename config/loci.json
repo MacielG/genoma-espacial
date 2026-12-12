@@ -387,6 +387,96 @@
           ]
         }
       ]
+    },
+    {
+      "locus_id": "gdf5_altura",
+      "trait_id": "body-height",
+      "trait_label_pt": "Altura",
+      "status": "fase-4",
+      "symbols": [
+        "GDF5",
+        "UQCC1"
+      ],
+      "species": "homo_sapiens",
+      "assembly": "GRCh38",
+      "gwas_trait": "body height",
+      "gwas_max_pages": 25,
+      "variants": [
+        {
+          "variant_id": "rs143384",
+          "label_pt": "Um bairro exemplar (GDF5)",
+          "origin_label_pt": "efeito de frações de centímetro",
+          "associated_allele_reference_strand": "A",
+          "associated_allele_opposite_strand": "T"
+        }
+      ],
+      "claims": [
+        {
+          "claim_id": "nao-ha-um-bairro",
+          "section": "onde_atua",
+          "layer": 1,
+          "text_pt": "Altura não mora num bairro só: mora na cidade inteira. O mapa acima mostra um endereço exemplar, no GDF5, gene de desenvolvimento de ossos e articulações — mas ele é um entre milhares.",
+          "evidence": [
+            {
+              "id_type": "PMID",
+              "identifier": "20881960",
+              "expected_title_contains": "affect human height"
+            }
+          ]
+        },
+        {
+          "claim_id": "milhares-de-efeitos-minusculos",
+          "section": "como_funciona",
+          "layer": 1,
+          "text_pt": "Cada variante comum desloca a altura em frações de centímetro. Somadas aos milhares, elas explicam grande parte das diferenças entre pessoas — é a mesa de som com milhares de canais, nenhum no máximo.",
+          "evidence": [
+            {
+              "id_type": "PMID",
+              "identifier": "36224396",
+              "expected_title_contains": "saturated map"
+            }
+          ]
+        },
+        {
+          "claim_id": "mapa-saturado-europeu",
+          "section": "o_que_nao_vemos",
+          "layer": 1,
+          "text_pt": "Com milhões de pessoas estudadas, o mapa das variantes comuns saturou para ancestralidade europeia: mais gente não revela bairros novos. Para outras ancestralidades, o mapa continua incompleto — a névoa de guerra é desigual.",
+          "evidence": [
+            {
+              "id_type": "PMID",
+              "identifier": "36224396",
+              "expected_title_contains": "human height"
+            }
+          ]
+        },
+        {
+          "claim_id": "predicao-desigual",
+          "section": "o_que_nao_vemos",
+          "layer": 2,
+          "text_pt": "A mesma soma de variantes prevê bem a altura em europeus e bem menos em outras ancestralidades. Não é a biologia que muda: são as frequências e as vizinhanças dos marcadores, amostradas de forma desigual.",
+          "evidence": [
+            {
+              "id_type": "PMID",
+              "identifier": "36224396",
+              "expected_title_contains": "human height"
+            }
+          ]
+        },
+        {
+          "claim_id": "ambiente-conta",
+          "section": "como_funciona",
+          "layer": 2,
+          "text_pt": "Herdabilidade alta não é destino: nutrição, doenças na infância e condições de vida deslocam a altura média de populações inteiras em poucos centímetros por geração, sem mudar o DNA.",
+          "evidence": [
+            {
+              "id_type": "PMID",
+              "identifier": "20881960",
+              "expected_title_contains": "human height"
+            }
+          ]
+        }
+      ]
     }
   ]
 }
