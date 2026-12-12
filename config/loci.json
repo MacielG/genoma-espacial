@@ -1,1 +1,103 @@
-{"assembly":"GRCh38","claims":[],"locus_id":"oca2_herc2","species":"homo_sapiens","symbols":["OCA2","HERC2"],"trait_id":"eye-color","trait_label_pt":"Cor dos olhos"}
+{
+  "locus_id": "oca2_herc2",
+  "trait_id": "eye-color",
+  "trait_label_pt": "Cor dos olhos",
+  "symbols": [
+    "OCA2",
+    "HERC2"
+  ],
+  "species": "homo_sapiens",
+  "assembly": "GRCh38",
+  "variant_id": "rs12913832",
+  "gwas_trait": "eye colour measurement",
+  "claims": [
+    {
+      "claim_id": "interruptor-no-vizinho",
+      "section": "onde_atua",
+      "layer": 1,
+      "text_pt": "O interruptor mais famoso da cor dos olhos não fica dentro do gene da pigmentação: fica dentro do gene vizinho HERC2 e regula o OCA2 ao lado.",
+      "evidence": [
+        {
+          "id_type": "PMID",
+          "identifier": "18172690",
+          "expected_title_contains": "regulatory element located within the HERC2 gene"
+        },
+        {
+          "id_type": "PMID",
+          "identifier": "18252222",
+          "expected_title_contains": "Intron 86 of the HERC2 Gene"
+        }
+      ]
+    },
+    {
+      "claim_id": "melanina-e-volume",
+      "section": "como_funciona",
+      "layer": 1,
+      "text_pt": "A cor vem principalmente da quantidade de melanina na íris: com menos atividade do OCA2, menos melanina é produzida e o olho tende ao azul; com mais, tende ao castanho. É volume, não liga e desliga.",
+      "evidence": [
+        {
+          "id_type": "PMID",
+          "identifier": "19619260",
+          "expected_title_contains": "Genetics of human iris colour"
+        }
+      ]
+    },
+    {
+      "claim_id": "laco-de-cromatina",
+      "section": "como_funciona",
+      "layer": 2,
+      "text_pt": "O mecanismo é físico: a região do interruptor encosta no promotor do OCA2 por uma alça de cromatina. A versão associada a olhos claros enfraquece essa alça e reduz a expressão do OCA2 nos melanócitos da íris.",
+      "evidence": [
+        {
+          "id_type": "PMID",
+          "identifier": "22234890",
+          "expected_title_contains": "chromatin-loop formation"
+        }
+      ]
+    },
+    {
+      "claim_id": "nao-e-um-endereco-so",
+      "section": "o_que_nao_vemos",
+      "layer": 1,
+      "text_pt": "Azul contra castanho é só a parte fácil da história. Verde, mel e tons intermediários emergem de várias regiões somadas — por isso prever o tom intermediário é o ponto fraco dos modelos.",
+      "evidence": [
+        {
+          "id_type": "PMID",
+          "identifier": "20947461",
+          "expected_title_contains": "IrisPlex"
+        },
+        {
+          "id_type": "PMID",
+          "identifier": "19278628",
+          "expected_title_contains": "prediction of complex phenotypes"
+        }
+      ]
+    },
+    {
+      "claim_id": "frequencia-depende-da-ancestralidade",
+      "section": "o_que_nao_vemos",
+      "layer": 2,
+      "text_pt": "A versão associada a olhos azuis é comum em algumas ancestralidades e raríssima em outras. Um mapa feito só com europeus enxerga o mundo por um ângulo limitado — as frequências abaixo mostram isso com dados.",
+      "evidence": [
+        {
+          "id_type": "PMID",
+          "identifier": "18172690",
+          "expected_title_contains": "founder mutation"
+        }
+      ]
+    },
+    {
+      "claim_id": "associacao-nao-e-destino",
+      "section": "o_que_nao_vemos",
+      "layer": 1,
+      "text_pt": "Contra-exemplo para guardar: carregar a versão associada a olhos azuis não é destino individual, e não carregá-la não impede olhos claros por outros caminhos. Associação estatística em população não é sentença sobre uma pessoa.",
+      "evidence": [
+        {
+          "id_type": "PMID",
+          "identifier": "19278628",
+          "expected_title_contains": "prediction of complex phenotypes"
+        }
+      ]
+    }
+  ]
+}
