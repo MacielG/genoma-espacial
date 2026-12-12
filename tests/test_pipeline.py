@@ -66,7 +66,7 @@ class TestValidador(unittest.TestCase):
     def test_config_sem_numeros_genomicos(self):
         config = json.loads((ROOT / "config" / "loci.json").read_text(encoding="utf-8"))
         self.assertEqual([tr["symbols"] for tr in config["traits"]],
-                         [["OCA2", "HERC2"], ["LCT", "MCM6"], ["OR6A2", "OR10A2"], ["ABCC11", "LONP2"], ["GDF5", "UQCC1"]])
+                         [["OCA2", "HERC2"], ["LCT", "MCM6"], ["OR6A2", "OR10A2"], ["ABCC11", "LONP2"], ["GDF5", "UQCC1"], []])
         # IDs bibliográficos e de variante são permitidos; coordenadas, não.
         def chaves(obj):
             if isinstance(obj, dict):
