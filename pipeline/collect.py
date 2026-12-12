@@ -215,6 +215,122 @@ POPULATION_LABELS_PT = {
 }
 
 
+ABRAOM_VCF = "https://hgdownload.soe.ucsc.edu/gbdb/hg38/varFreqs/abraom/abraom.vcf.gz"
+_ABRAOM_INDEX = None
+
+
+def _fetch_bytes(url, byte_range=None):
+    req = urllib.request.Request(url, headers={"User-Agent": USER_AGENT})
+    if byte_range:
+        req.add_header("Range", f"bytes={byte_range[0]}-{byte_range[1]}")
+    with urllib.request.urlopen(req, timeout=120) as resp:
+        return resp.read()
+
+
+def _abraom_index():
+    """Índice tabix da trilha ABraOM no UCSC (coorte SABE-WGS-1171)."""
+    global _ABRAOM_INDEX
+    if _ABRAOM_INDEX is not None:
+        return _ABRAOM_INDEX
+    import gzip as gz
+    import struct
+    raw = gz.decompress(_fetch_bytes(ABRAOM_VCF + ".tbi"))
+    off = 4
+    n_ref, _fmt, _cs, _cb, _ce, _meta, _skip, l_nm = struct.unpack_from("<8i", raw, off)
+    off += 32
+    names = raw[off:off + l_nm].split(b"\x00")
+    off += l_nm
+    refs = {}
+    for name in names:
+        if not name:
+            continue
+        n_bin, = struct.unpack_from("<i", raw, off); off += 4
+        bins = {}
+        for _ in range(n_bin):
+            bin_id, n_chunk = struct.unpack_from("<Ii", raw, off); off += 8
+            chunks = []
+            for _ in range(n_chunk):
+                beg, end = struct.unpack_from("<QQ", raw, off); off += 16
+                chunks.append((beg, end))
+            bins[bin_id] = chunks
+        n_intv, = struct.unpack_from("<i", raw, off); off += 4 + 8 * n_intv
+        refs[name.decode()] = bins
+    _ABRAOM_INDEX = refs
+    return refs
+
+
+def collect_brazilian_frequency(chromosome, position, associated_allele, variant_id):
+    """Frequência brasileira (ABraOM/SABE) via consulta tabix por intervalo.
+
+    Uso acadêmico/educacional; citar Naslavsky et al., Nat Commun 2022.
+    Amostra: idosos de São Paulo — não representa o país inteiro.
+    """
+    import zlib
+    refs = _abraom_index()
+    bins = refs.get("chr" + str(chromosome), {})
+    beg, end = position - 1, position
+    bin_ids = [0]
+    for k in range(1, 8):
+        offset = ((1 << (3 * k)) - 1) // 7
+        bin_ids += list(range(offset + (beg >> (29 - 3 * k)),
+                              offset + ((end - 1) >> (29 - 3 * k)) + 1))
+    chunks = [c for b in bin_ids for c in bins.get(b, [])]
+    lines = set()
+    for cb, ce in chunks:
+        data = _fetch_bytes(ABRAOM_VCF, (cb >> 16, (ce >> 16) + 65536))
+        text, rest = "", data
+        while rest:
+            dec = zlib.decompressobj(31)
+            try:
+                text += dec.decompress(rest).decode("utf-8", "replace")
+            except Exception:
+                break
+            if not dec.unused_data:
+                break
+            rest = dec.unused_data
+        for line in text.splitlines():
+            f = line.split("\t")
+            if len(f) > 7 and f[0] == "chr" + str(chromosome) and int(f[1]) == position:
+                lines.add(line)
+    extract = {
+        "variant_id": variant_id, "chromosome": str(chromosome),
+        "position_1based": position, "vcf_lines": sorted(lines),
+        "source_vcf": ABRAOM_VCF, "cohort": "SABE-WGS-1171 (ABraOM)",
+    }
+    RAW_DIR.mkdir(parents=True, exist_ok=True)
+    name = f"{CURRENT['locus_id']}-abraom-{variant_id}"
+    raw_path = RAW_DIR / f"{name}.json"
+    raw_path.write_text(json.dumps(extract, ensure_ascii=False, indent=2), encoding="utf-8")
+    SOURCES.append({
+        "provenance_id": name,
+        "database": "ABraOM via UCSC Genome Browser (trilha varFreqs)",
+        "query_url": ABRAOM_VCF,
+        "retrieved_at_utc": datetime.now(timezone.utc).isoformat(),
+        "database_version": "SABE-WGS-1171; uso acadêmico, citar Naslavsky et al. Nat Commun 2022",
+        "assembly": ASSEMBLY,
+        "method": "consulta tabix por intervalo (range request), extrato auditado",
+        "raw_file": f"data/raw/{name}.json",
+        "response_sha256": hashlib.sha256(raw_path.read_bytes()).hexdigest(),
+    })
+    result = {
+        "cohort_label_pt": "Brasil — idosos de São Paulo (ABraOM/SABE)",
+        "associated_allele": associated_allele,
+        "observed": bool(lines),
+        "associated_allele_frequency": None,
+        "note_pt": "Amostra de idosos paulistanos da coorte SABE; não representa o Brasil inteiro.",
+    }
+    for line in lines:
+        f = line.split("\t")
+        ref, alt = f[3], f[4].split(",")
+        info = dict(kv.split("=", 1) for kv in f[7].split(";") if "=" in kv)
+        afs = [float(x) for x in info.get("AF", "").split(",") if x]
+        if associated_allele in alt and len(afs) == len(alt):
+            result["associated_allele_frequency"] = afs[alt.index(associated_allele)]
+        elif associated_allele == ref and afs:
+            result["associated_allele_frequency"] = round(1 - sum(afs), 6)
+    return result
+
+
 def collect_variants():
     return [collect_one_variant(spec) for spec in CURRENT.get("variants", [])]
 
@@ -258,6 +374,9 @@ def collect_one_variant(spec):
         "associated_allele_reference_strand": spec["associated_allele_reference_strand"],
         "associated_allele_opposite_strand": spec.get("associated_allele_opposite_strand"),
         "most_severe_consequence": body.get("most_severe_consequence"),
+        "brazilian_frequency": collect_brazilian_frequency(
+            str(m["seq_region_name"]), m["start"],
+            spec["associated_allele_reference_strand"], variant_id),
         "frequencies_by_ancestry": frequencies,
         "frequency_source_note_pt": "Frequências gnomAD (genomas) servidas pelo Ensembl; "
                                     "rótulos de ancestralidade são os do gnomAD, traduzidos.",
