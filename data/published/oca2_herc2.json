@@ -6,11 +6,11 @@
   "trait": {
     "id": "eye-color",
     "label_pt": "Cor dos olhos",
-    "status": "fase-0-teste"
+    "status": "fase-1-mvp"
   },
   "assembly": "GRCh38",
   "coord_system": "1-based-inclusive",
-  "generated_at_utc": "2026-12-12T07:57:09.496003+00:00",
+  "generated_at_utc": "2026-12-12T08:15:10.321776+00:00",
   "genes": {
     "OCA2": {
       "ensembl": {
@@ -407,13 +407,372 @@
       "note": "Ensembl/GENCODE e NCBI RefSeq anotam fronteiras de gene de formas diferentes; exigimos mesmo cromossomo, mesma fita, identidade cruzada e sobreposição comum — e exibimos a diferença, nunca a escondemos."
     }
   ],
-  "claims": [],
+  "variant": {
+    "variant_id": "rs12913832",
+    "chromosome": "15",
+    "position_1based": 28120472,
+    "allele_string_reference_strand": "A/C/G",
+    "ancestral_allele": "A",
+    "blue_associated_allele_reference_strand": "G",
+    "blue_associated_allele_opposite_strand": "C",
+    "most_severe_consequence": "intron_variant",
+    "frequencies_by_ancestry": [
+      {
+        "population_code": "gnomADg:fin",
+        "population_label_pt": "Finlandeses",
+        "allele_frequencies": {
+          "G": 0.8855,
+          "A": 0.1145
+        },
+        "blue_associated_allele_frequency": 0.8855
+      },
+      {
+        "population_code": "gnomADg:nfe",
+        "population_label_pt": "Europeus não finlandeses",
+        "allele_frequencies": {
+          "G": 0.7636,
+          "A": 0.2364
+        },
+        "blue_associated_allele_frequency": 0.7636
+      },
+      {
+        "population_code": "gnomADg:ami",
+        "population_label_pt": "Amish",
+        "allele_frequencies": {
+          "A": 0.3772,
+          "G": 0.6228
+        },
+        "blue_associated_allele_frequency": 0.6228
+      },
+      {
+        "population_code": "gnomADg:asj",
+        "population_label_pt": "Judeus asquenazes",
+        "allele_frequencies": {
+          "G": 0.572,
+          "A": 0.428
+        },
+        "blue_associated_allele_frequency": 0.572
+      },
+      {
+        "population_code": "gnomADg:remaining",
+        "population_label_pt": "Outros grupos",
+        "allele_frequencies": {
+          "A": 0.654,
+          "G": 0.346
+        },
+        "blue_associated_allele_frequency": 0.346
+      },
+      {
+        "population_code": "gnomADg:amr",
+        "population_label_pt": "Latino-americanos (amostra admista)",
+        "allele_frequencies": {
+          "A": 0.7571,
+          "G": 0.2429
+        },
+        "blue_associated_allele_frequency": 0.2429
+      },
+      {
+        "population_code": "gnomADg:mid",
+        "population_label_pt": "Oriente Médio",
+        "allele_frequencies": {
+          "A": 0.7891,
+          "G": 0.2109
+        },
+        "blue_associated_allele_frequency": 0.2109
+      },
+      {
+        "population_code": "gnomADg:afr",
+        "population_label_pt": "Africanos",
+        "allele_frequencies": {
+          "G": 0.1261,
+          "A": 0.8739
+        },
+        "blue_associated_allele_frequency": 0.1261
+      },
+      {
+        "population_code": "gnomADg:sas",
+        "population_label_pt": "Sul-asiáticos",
+        "allele_frequencies": {
+          "G": 0.09097,
+          "A": 0.909
+        },
+        "blue_associated_allele_frequency": 0.09097
+      },
+      {
+        "population_code": "gnomADg:eas",
+        "population_label_pt": "Leste-asiáticos",
+        "allele_frequencies": {
+          "G": 0.001737,
+          "A": 0.9983
+        },
+        "blue_associated_allele_frequency": 0.001737
+      }
+    ],
+    "frequency_source_note_pt": "Frequências gnomAD (genomas) servidas pelo Ensembl; rótulos de ancestralidade são os do gnomAD, traduzidos."
+  },
+  "gwas": {
+    "trait_query": "eye colour measurement",
+    "association_count": 236,
+    "study_count": 10,
+    "distinct_mapped_genes": 248,
+    "chromosomes_with_associations": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      "10",
+      "11",
+      "12",
+      "13",
+      "14",
+      "15",
+      "16",
+      "17",
+      "18",
+      "19",
+      "20",
+      "21",
+      "22"
+    ],
+    "top_mapped_genes": [
+      {
+        "gene": "HERC2",
+        "associations": 14
+      },
+      {
+        "gene": "OCA2",
+        "associations": 11
+      },
+      {
+        "gene": "SLC24A5",
+        "associations": 6
+      },
+      {
+        "gene": "SLC45A2",
+        "associations": 5
+      },
+      {
+        "gene": "ZNF804A",
+        "associations": 4
+      },
+      {
+        "gene": "IRF4",
+        "associations": 3
+      },
+      {
+        "gene": "LURAP1L-AS1",
+        "associations": 3
+      },
+      {
+        "gene": "RPL18AP17",
+        "associations": 2
+      }
+    ],
+    "reported_traits": [
+      {
+        "trait": [
+          "Iris color (b* coordinate)"
+        ],
+        "associations": 45
+      },
+      {
+        "trait": [
+          "Iris color (L* coordinate)"
+        ],
+        "associations": 42
+      },
+      {
+        "trait": [
+          "Iris heterochromicity"
+        ],
+        "associations": 37
+      },
+      {
+        "trait": [
+          "Retina colour"
+        ],
+        "associations": 34
+      },
+      {
+        "trait": [
+          "Iris color (a* coordinate)"
+        ],
+        "associations": 34
+      },
+      {
+        "trait": [
+          "Skin, hair and eye pigmentation (multivariate analysis)"
+        ],
+        "associations": 11
+      },
+      {
+        "trait": [
+          "Eye color (brightness)"
+        ],
+        "associations": 11
+      },
+      {
+        "trait": [
+          "Eye color (saturation)"
+        ],
+        "associations": 10
+      },
+      {
+        "trait": [
+          "Eye color"
+        ],
+        "associations": 9
+      },
+      {
+        "trait": [
+          "Eye color (hue)"
+        ],
+        "associations": 3
+      }
+    ],
+    "note_pt": "Associações curadas pelo GWAS Catalog sob o termo de ontologia 'eye colour measurement', que reúne medidas diferentes de cor da íris (e até de retina). Contagem de associações não é contagem de causas: GWAS aponta o quarteirão, não o culpado."
+  },
+  "claims": [
+    {
+      "claim_id": "interruptor-no-vizinho",
+      "section": "onde_atua",
+      "layer": 1,
+      "text_pt": "O interruptor mais famoso da cor dos olhos não fica dentro do gene da pigmentação: fica dentro do gene vizinho HERC2 e regula o OCA2 ao lado.",
+      "evidence": [
+        {
+          "id_type": "PMID",
+          "identifier": "18172690",
+          "title": "Blue eye color in humans may be caused by a perfectly associated founder mutation in a regulatory element located within the HERC2 gene inhibiting OCA2 expression.",
+          "journal": "Human genetics",
+          "pubdate": "2008 Mar",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/18172690/",
+          "verified_via": "NCBI PubMed E-utilities esummary (título conferido)",
+          "verified_at_utc": "2026-12-12T08:15:10.321694+00:00"
+        },
+        {
+          "id_type": "PMID",
+          "identifier": "18252222",
+          "title": "A single SNP in an evolutionary conserved region within intron 86 of the HERC2 gene determines human blue-brown eye color.",
+          "journal": "American journal of human genetics",
+          "pubdate": "2008 Feb",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/18252222/",
+          "verified_via": "NCBI PubMed E-utilities esummary (título conferido)",
+          "verified_at_utc": "2026-12-12T08:15:10.321694+00:00"
+        }
+      ]
+    },
+    {
+      "claim_id": "melanina-e-volume",
+      "section": "como_funciona",
+      "layer": 1,
+      "text_pt": "A cor vem principalmente da quantidade de melanina na íris: com menos atividade do OCA2, menos melanina é produzida e o olho tende ao azul; com mais, tende ao castanho. É volume, não liga e desliga.",
+      "evidence": [
+        {
+          "id_type": "PMID",
+          "identifier": "19619260",
+          "title": "Genetics of human iris colour and patterns.",
+          "journal": "Pigment cell & melanoma research",
+          "pubdate": "2009 Oct",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/19619260/",
+          "verified_via": "NCBI PubMed E-utilities esummary (título conferido)",
+          "verified_at_utc": "2026-12-12T08:15:10.321694+00:00"
+        }
+      ]
+    },
+    {
+      "claim_id": "laco-de-cromatina",
+      "section": "como_funciona",
+      "layer": 2,
+      "text_pt": "O mecanismo é físico: a região do interruptor encosta no promotor do OCA2 por uma alça de cromatina. A versão associada a olhos claros enfraquece essa alça e reduz a expressão do OCA2 nos melanócitos da íris.",
+      "evidence": [
+        {
+          "id_type": "PMID",
+          "identifier": "22234890",
+          "title": "HERC2 rs12913832 modulates human pigmentation by attenuating chromatin-loop formation between a long-range enhancer and the OCA2 promoter.",
+          "journal": "Genome research",
+          "pubdate": "2012 Mar",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/22234890/",
+          "verified_via": "NCBI PubMed E-utilities esummary (título conferido)",
+          "verified_at_utc": "2026-12-12T08:15:10.321694+00:00"
+        }
+      ]
+    },
+    {
+      "claim_id": "nao-e-um-endereco-so",
+      "section": "o_que_nao_vemos",
+      "layer": 1,
+      "text_pt": "Azul contra castanho é só a parte fácil da história. Verde, mel e tons intermediários emergem de várias regiões somadas — por isso prever o tom intermediário é o ponto fraco dos modelos.",
+      "evidence": [
+        {
+          "id_type": "PMID",
+          "identifier": "20947461",
+          "title": "Developmental validation of the IrisPlex system: determination of blue and brown iris colour for forensic intelligence.",
+          "journal": "Forensic science international. Genetics",
+          "pubdate": "2011 Nov",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/20947461/",
+          "verified_via": "NCBI PubMed E-utilities esummary (título conferido)",
+          "verified_at_utc": "2026-12-12T08:15:10.321694+00:00"
+        },
+        {
+          "id_type": "PMID",
+          "identifier": "19278628",
+          "title": "Eye color and the prediction of complex phenotypes from genotypes.",
+          "journal": "Current biology : CB",
+          "pubdate": "2009 Mar 10",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/19278628/",
+          "verified_via": "NCBI PubMed E-utilities esummary (título conferido)",
+          "verified_at_utc": "2026-12-12T08:15:10.321694+00:00"
+        }
+      ]
+    },
+    {
+      "claim_id": "frequencia-depende-da-ancestralidade",
+      "section": "o_que_nao_vemos",
+      "layer": 2,
+      "text_pt": "A versão associada a olhos azuis é comum em algumas ancestralidades e raríssima em outras. Um mapa feito só com europeus enxerga o mundo por um ângulo limitado — as frequências abaixo mostram isso com dados.",
+      "evidence": [
+        {
+          "id_type": "PMID",
+          "identifier": "18172690",
+          "title": "Blue eye color in humans may be caused by a perfectly associated founder mutation in a regulatory element located within the HERC2 gene inhibiting OCA2 expression.",
+          "journal": "Human genetics",
+          "pubdate": "2008 Mar",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/18172690/",
+          "verified_via": "NCBI PubMed E-utilities esummary (título conferido)",
+          "verified_at_utc": "2026-12-12T08:15:10.321694+00:00"
+        }
+      ]
+    },
+    {
+      "claim_id": "associacao-nao-e-destino",
+      "section": "o_que_nao_vemos",
+      "layer": 1,
+      "text_pt": "Contra-exemplo para guardar: carregar a versão associada a olhos azuis não é destino individual, e não carregá-la não impede olhos claros por outros caminhos. Associação estatística em população não é sentença sobre uma pessoa.",
+      "evidence": [
+        {
+          "id_type": "PMID",
+          "identifier": "19278628",
+          "title": "Eye color and the prediction of complex phenotypes from genotypes.",
+          "journal": "Current biology : CB",
+          "pubdate": "2009 Mar 10",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/19278628/",
+          "verified_via": "NCBI PubMed E-utilities esummary (título conferido)",
+          "verified_at_utc": "2026-12-12T08:15:10.321694+00:00"
+        }
+      ]
+    }
+  ],
   "sources": [
     {
       "provenance_id": "ensembl-info-data",
       "database": "Ensembl REST",
       "query_url": "https://rest.ensembl.org/info/data/?content-type=application/json",
-      "retrieved_at_utc": "2026-12-12T07:56:47.827533+00:00",
+      "retrieved_at_utc": "2026-12-12T08:14:17.543614+00:00",
       "response_sha256": "86e87c46ae1a424702676493d024d0508ce60f6c951b0b2803ce10269e09c20c",
       "raw_file": "data/raw/ensembl-info-data.json",
       "database_version": "versão não retornada neste endpoint; vale a data da coleta",
@@ -424,8 +783,8 @@
       "provenance_id": "ensembl-info-assembly",
       "database": "Ensembl REST",
       "query_url": "https://rest.ensembl.org/info/assembly/homo_sapiens?content-type=application/json",
-      "retrieved_at_utc": "2026-12-12T07:56:49.738231+00:00",
-      "response_sha256": "6ebb026e68f41997cfac7f4b8d4f483cf63dd088c5d5d3c5c2f8130f4cadcf88",
+      "retrieved_at_utc": "2026-12-12T08:14:19.239198+00:00",
+      "response_sha256": "6cb6ec1aca578e505b6574953771c61ae5ff68689abc2602120032ecf6fac8cb",
       "raw_file": "data/raw/ensembl-info-assembly.json",
       "database_version": "Ensembl release 116",
       "assembly": "GRCh38",
@@ -435,8 +794,8 @@
       "provenance_id": "ensembl-lookup-symbol",
       "database": "Ensembl REST",
       "query_url": "https://rest.ensembl.org/lookup/symbol/homo_sapiens",
-      "retrieved_at_utc": "2026-12-12T07:56:51.404906+00:00",
-      "response_sha256": "217de065fcaa414c5e464f2da4831976246af9b2a23e5035edf1df6ab4ed9e0b",
+      "retrieved_at_utc": "2026-12-12T08:14:24.752322+00:00",
+      "response_sha256": "fd52268fe5ce683ed653bd260e484354ca1176ba8f97ebc2862d45e34ec22071",
       "raw_file": "data/raw/ensembl-lookup-symbol.json",
       "database_version": "Ensembl release 116",
       "assembly": "GRCh38",
@@ -446,7 +805,7 @@
       "provenance_id": "ncbi-datasets-oca2",
       "database": "NCBI Datasets v2",
       "query_url": "https://api.ncbi.nlm.nih.gov/datasets/v2/gene/symbol/OCA2/taxon/human",
-      "retrieved_at_utc": "2026-12-12T07:56:52.642388+00:00",
+      "retrieved_at_utc": "2026-12-12T08:14:25.769110+00:00",
       "response_sha256": "8519a3bb934753db832008d98231f007b30e37130ec162d38dec7e0ea9195062",
       "raw_file": "data/raw/ncbi-datasets-oca2.json",
       "database_version": "anotação GCF_000001405.40-RS_2026_11 (GRCh38.p14, 2026-11-07)",
@@ -457,7 +816,7 @@
       "provenance_id": "ncbi-datasets-herc2",
       "database": "NCBI Datasets v2",
       "query_url": "https://api.ncbi.nlm.nih.gov/datasets/v2/gene/symbol/HERC2/taxon/human",
-      "retrieved_at_utc": "2026-12-12T07:56:53.755301+00:00",
+      "retrieved_at_utc": "2026-12-12T08:14:26.775106+00:00",
       "response_sha256": "9dadc0038c32d71964eef51d711e47d99ec23eb2ebabe862827603cfdd9bc336",
       "raw_file": "data/raw/ncbi-datasets-herc2.json",
       "database_version": "anotação GCF_000001405.40-RS_2026_11 (GRCh38.p14, 2026-11-07)",
@@ -468,8 +827,8 @@
       "provenance_id": "ensembl-xrefs-oca2",
       "database": "Ensembl REST",
       "query_url": "https://rest.ensembl.org/xrefs/id/ENSG00000104044?content-type=application/json",
-      "retrieved_at_utc": "2026-12-12T07:57:01.690337+00:00",
-      "response_sha256": "91621138827ebfdbee98e8932e2ff17606a8af4079668f04deb8b0b3fd4a0365",
+      "retrieved_at_utc": "2026-12-12T08:14:34.287210+00:00",
+      "response_sha256": "89fedf2fccf3f9eb03a74a39907f6e06ed15bcb669f902f2c932922c17180215",
       "raw_file": "data/raw/ensembl-xrefs-oca2.json",
       "database_version": "versão não retornada neste endpoint; vale a data da coleta",
       "assembly": "GRCh38",
@@ -479,8 +838,8 @@
       "provenance_id": "ensembl-xrefs-herc2",
       "database": "Ensembl REST",
       "query_url": "https://rest.ensembl.org/xrefs/id/ENSG00000128731?content-type=application/json",
-      "retrieved_at_utc": "2026-12-12T07:57:06.937460+00:00",
-      "response_sha256": "b2fac4beeee4a0f887d1bd352f812804dccc1025c015d00cd40a2096d692c0e7",
+      "retrieved_at_utc": "2026-12-12T08:14:40.030603+00:00",
+      "response_sha256": "325bc5c1eb1af1afc56840bebae1daf235ea614bc0dce1a438fea3a2b0042d05",
       "raw_file": "data/raw/ensembl-xrefs-herc2.json",
       "database_version": "versão não retornada neste endpoint; vale a data da coleta",
       "assembly": "GRCh38",
@@ -490,10 +849,65 @@
       "provenance_id": "ucsc-ncbirefseq",
       "database": "UCSC Genome Browser REST",
       "query_url": "https://api.genome.ucsc.edu/getData/track?genome=hg38&track=ncbiRefSeq&chrom=chr15&start=27754858&end=28322179&maxItemsOutput=10000",
-      "retrieved_at_utc": "2026-12-12T07:57:09.495242+00:00",
-      "response_sha256": "3b82e390f4f63342a5c9581d0c875101c2f5235b3896b0ad5073aa70cff815f6",
+      "retrieved_at_utc": "2026-12-12T08:14:42.219408+00:00",
+      "response_sha256": "a641cf19c951e8e1b1df1d247a5dbf72b4800abfd440b0cc1146e1011c5b960c",
       "raw_file": "data/raw/ucsc-ncbirefseq.json",
       "database_version": "hg38, trilha ncbiRefSeq (RefSeq público); dataTime retornado: 2025-08-13T08:30:38",
+      "assembly": "GRCh38",
+      "method": "GET"
+    },
+    {
+      "provenance_id": "ensembl-variation-rs12913832",
+      "database": "Ensembl REST",
+      "query_url": "https://rest.ensembl.org/variation/human/rs12913832?content-type=application/json;pops=1",
+      "retrieved_at_utc": "2026-12-12T08:14:48.642504+00:00",
+      "response_sha256": "f587a78f6b090284dce29cb46c086de556621d0b9ab3150430c2b89b4cbe8b8d",
+      "raw_file": "data/raw/ensembl-variation-rs12913832.json",
+      "database_version": "versão não retornada neste endpoint; vale a data da coleta",
+      "assembly": "GRCh38",
+      "method": "GET"
+    },
+    {
+      "provenance_id": "gwas-associations-p0",
+      "database": "GWAS Catalog REST v2",
+      "query_url": "https://www.ebi.ac.uk/gwas/rest/api/v2/associations?efo_trait=eye%20colour%20measurement&size=100&page=0",
+      "retrieved_at_utc": "2026-12-12T08:14:57.028920+00:00",
+      "response_sha256": "640451e1cda6aa15a5790cb3de4ffbaa045db46783d12557953171f3b845007e",
+      "raw_file": "data/raw/gwas-associations-p0.json",
+      "database_version": "GWAS Catalog, trait EFO eye colour measurement",
+      "assembly": "GRCh38",
+      "method": "GET"
+    },
+    {
+      "provenance_id": "gwas-associations-p1",
+      "database": "GWAS Catalog REST v2",
+      "query_url": "https://www.ebi.ac.uk/gwas/rest/api/v2/associations?efo_trait=eye%20colour%20measurement&size=100&page=1",
+      "retrieved_at_utc": "2026-12-12T08:15:05.445964+00:00",
+      "response_sha256": "268caf69bc0669f87688b5e5516b29aacc449ff41bbe0e29fbe0c80c8d356a40",
+      "raw_file": "data/raw/gwas-associations-p1.json",
+      "database_version": "GWAS Catalog, trait EFO eye colour measurement",
+      "assembly": "GRCh38",
+      "method": "GET"
+    },
+    {
+      "provenance_id": "gwas-associations-p2",
+      "database": "GWAS Catalog REST v2",
+      "query_url": "https://www.ebi.ac.uk/gwas/rest/api/v2/associations?efo_trait=eye%20colour%20measurement&size=100&page=2",
+      "retrieved_at_utc": "2026-12-12T08:15:09.226899+00:00",
+      "response_sha256": "67d44ec8d93425d4f8c59f5f5889e4b0d2df3b9737a95ca24b49ad5df8d6ab54",
+      "raw_file": "data/raw/gwas-associations-p2.json",
+      "database_version": "GWAS Catalog, trait EFO eye colour measurement",
+      "assembly": "GRCh38",
+      "method": "GET"
+    },
+    {
+      "provenance_id": "pubmed-claims",
+      "database": "NCBI PubMed E-utilities",
+      "query_url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esummary.fcgi?db=pubmed&id=18172690%2C18252222%2C19278628%2C19619260%2C20947461%2C22234890&retmode=json&tool=genoma_espacial",
+      "retrieved_at_utc": "2026-12-12T08:15:10.321161+00:00",
+      "response_sha256": "4ae9bf954721f0761a1d4a60fa5a961531c7f915dd9f347d16a1701fa434e8c3",
+      "raw_file": "data/raw/pubmed-claims.json",
+      "database_version": "metadados bibliográficos; sem republicar resumos",
       "assembly": "GRCh38",
       "method": "GET"
     }
