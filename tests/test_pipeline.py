@@ -49,11 +49,30 @@ class TestValidador(unittest.TestCase):
         doc["sources"][0]["response_sha256"] = "0" * 64
         self.assertTrue(any("hash" in e for e in self._validate(doc)))
 
+    def test_variante_e_gwas_presentes(self):
+        doc = self._doc()
+        self.assertEqual(doc["variant"]["variant_id"], "rs12913832")
+        self.assertGreaterEqual(len(doc["variant"]["frequencies_by_ancestry"]), 5)
+        self.assertGreater(doc["gwas"]["association_count"], 0)
+        for claim in doc["claims"]:
+            for ev in claim["evidence"]:
+                self.assertTrue(ev.get("title") and ev.get("verified_at_utc"))
+
     def test_config_sem_numeros_genomicos(self):
         config = json.loads((ROOT / "config" / "loci.json").read_text(encoding="utf-8"))
         self.assertEqual(config["symbols"], ["OCA2", "HERC2"])
-        texto = json.dumps(config)
-        self.assertNotRegex(texto, r"\d{6,}")
+        # IDs bibliográficos e de variante são permitidos; coordenadas, não.
+        def chaves(obj):
+            if isinstance(obj, dict):
+                for k, v in obj.items():
+                    yield k
+                    yield from chaves(v)
+            elif isinstance(obj, list):
+                for v in obj:
+                    yield from chaves(v)
+        proibidas = {"start", "end", "position", "chromosome", "coordinate",
+                     "start_1based_inclusive", "end_1based_inclusive"}
+        self.assertFalse(proibidas & set(chaves(config)))
 
 
 if __name__ == "__main__":
