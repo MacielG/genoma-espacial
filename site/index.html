@@ -89,7 +89,7 @@
 const fmt = n => n.toLocaleString("pt-BR");
 async function loadJson(paths){
   for (const path of paths){
-    try { const r = await fetch(path); if (r.ok) return await r.json(); } catch(e){}
+    try { const r = await fetch(path, {cache: "no-cache"}); if (r.ok) return await r.json(); } catch(e){}
   }
   throw new Error("JSON não encontrado");
 }
@@ -131,7 +131,7 @@ function render(doc){
   }
   document.getElementById("variant-note").textContent =
     "Frequência da versão associada à característica, por ancestralidade. " +
-    ((doc.variants[0] || {}).frequency_source_note_pt || "");
+    (((doc.variants || [])[0] || {}).frequency_source_note_pt || "");
   document.getElementById("frequencies").innerHTML = (doc.variants || []).map(v => {
     const bars = v.frequencies_by_ancestry.filter(f => f.associated_allele_frequency > 0).slice(0, 6).map(f => {
       const pct = f.associated_allele_frequency * 100;
