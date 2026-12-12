@@ -23,6 +23,12 @@
       "trait_id": "earwax-type",
       "label_pt": "Cerume seco ou molhado",
       "file": "data/abcc11_cerume.json"
+    },
+    {
+      "locus_id": "gdf5_altura",
+      "trait_id": "body-height",
+      "label_pt": "Altura",
+      "file": "data/gdf5_altura.json"
     }
   ]
 }
