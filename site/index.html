@@ -80,7 +80,7 @@
 
   <footer class="muted small">
     <p id="disclaimer"></p>
-    <p>Fase 2 — cor dos olhos e persistência da lactase sobre a fundação verificável. Esta página não consulta nenhuma API no seu navegador; lê só o JSON auditado gerado em lote.</p>
+    <p>Fase 3 — cor dos olhos, lactase, coentro e cerume sobre a fundação verificável. Esta página não consulta nenhuma API no seu navegador; lê só o JSON auditado gerado em lote.</p>
     <p>Projeto educacional aberto e gratuito. Não oferece diagnóstico, aconselhamento médico ou interpretação de exames e não coleta nem aceita envio de DNA de usuários. Dados de referência em GRCh38/hg38 derivados de NCBI/NLM (domínio público nos EUA; sem endosso governamental), Ensembl/EMBL-EBI (dados abertos sob os termos do EMBL-EBI, sem garantia) e UCSC Genome Browser (genome.ucsc.edu). Versões, datas de coleta e hashes estão na camada de auditoria acima.</p>
     <p>Sobre o nome: aqui, “espacial” é o território e as coordenadas do DNA humano — não é astronomia nem a técnica laboratorial de transcriptômica espacial.</p>
   </footer>
@@ -125,7 +125,7 @@ function render(doc){
   }).join("");
   const renderClaims = section => (doc.claims || []).filter(c => c.section === section).map(c =>
     `<div class="claim"><p>${c.text_pt}</p><p class="refs">${c.evidence.map(ev =>
-      `<a href="${ev.url}">PMID ${ev.identifier}</a> · ${ev.journal || ""} ${ev.pubdate || ""}`).join(" &nbsp;|&nbsp; ")}</p></div>`).join("");
+      `<a href="${ev.url}">${ev.id_type} ${ev.identifier}</a> · ${ev.journal || ""} ${ev.pubdate || ""}`).join(" &nbsp;|&nbsp; ")}</p></div>`).join("");
   for (const section of ["onde_atua", "como_funciona", "o_que_nao_vemos"]){
     document.getElementById("claims-" + section).innerHTML = renderClaims(section);
   }
