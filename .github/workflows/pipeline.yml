@@ -1,0 +1,50 @@
+name: Pipeline — coleta auditada, validação e Pages
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+  schedule:
+    - cron: "37 6 * * 1"  # semanal, fora do pico; dados mudam devagar
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  coletar-e-validar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Coletar das APIs (Ensembl, NCBI Datasets, UCSC)
+        run: python3 pipeline/collect.py
+      - name: Validar blindagens (reprova a publicação se falhar)
+        run: python3 pipeline/validate.py
+      - name: Testes
+        run: python3 -m unittest discover -s tests -v
+      - name: Montar site estático (página + JSON, sem API no navegador)
+        run: |
+          mkdir -p _site/data
+          cp site/index.html _site/index.html
+          cp data/published/*.json _site/data/
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+
+  publicar:
+    needs: coletar-e-validar
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - id: deploy
+        uses: actions/deploy-pages@v4
