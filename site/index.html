@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Genoma Espacial — Atlas visual do território do DNA humano</title>
+<meta name="description" content="Atlas visual do território do DNA humano: onde cada característica atua, como funciona e o que ainda não vemos. Projeto educacional gratuito, sem uso clínico e sem envio de DNA.">
+<style>
+  :root{color-scheme:dark;--bg:#070b1a;--card:#101736;--ink:#eef1ff;--muted:#aab3d6;--accent:#7dd3fc;--accent2:#fbbf24}
+  *{box-sizing:border-box} body{margin:0;font-family:system-ui,-apple-system,sans-serif;background:var(--bg);color:var(--ink);line-height:1.55}
+  main{max-width:760px;margin:0 auto;padding:20px 16px 48px}
+  h1{font-size:2rem;margin:.2em 0 .1em} .sub{color:var(--muted);margin-top:0}
+  .card{background:var(--card);border:1px solid #26306b;border-radius:16px;padding:16px;margin:16px 0}
+  .gene{border-left:4px solid var(--accent);padding:4px 0 4px 12px;margin:14px 0}
+  .gene:nth-child(even){border-color:var(--accent2)}
+  .muted{color:var(--muted)} .small{font-size:.85rem} a{color:var(--accent)}
+  details{margin:10px 0} summary{cursor:pointer;font-weight:600;padding:12px 0;min-height:44px}
+  .seal{display:inline-block;border:1px solid var(--accent2);color:var(--accent2);border-radius:999px;padding:2px 10px;font-size:.8rem}
+  svg{width:100%;height:auto;display:block}
+  code{word-break:break-all}
+</style>
+</head>
+<body>
+<main>
+  <p class="seal" id="seal">Atlas educacional</p>
+  <h1>Genoma Espacial</h1>
+  <p class="sub"><strong>Atlas visual do território do DNA humano.</strong> Onde cada característica atua, como funciona e o que ainda não vemos — para todos, em camadas.</p>
+
+  <section class="card">
+    <h2 id="trait">Carregando a ficha…</h2>
+    <p><strong>Onde atua?</strong> Abaixo, o bairro genômico da característica, desenhado só com dados coletados das bases públicas — nenhum número digitado à mão.</p>
+    <div id="map" aria-label="Mapa da região genômica"></div>
+    <div id="genes"></div>
+  </section>
+
+  <section class="card">
+    <h2>Camadas para todos</h2>
+    <details open>
+      <summary>Para quem está chegando</summary>
+      <p>Genes não trabalham sozinhos: ao redor deles existem regiões que funcionam como botões de volume, aumentando ou diminuindo a atividade de um gene. Este mapa mostra o gene e a vizinhança dele, porque é na vizinhança que mora boa parte da história.</p>
+    </details>
+    <details>
+      <summary>Para quem quer ir além</summary>
+      <p>Cada ficha responde três perguntas: onde atua, como funciona e o que ainda não vemos — incluindo regulação fora do gene, efeito de várias regiões somadas e os vieses de quem foi estudado nas bases de dados.</p>
+    </details>
+    <details>
+      <summary>Camada técnica e auditoria</summary>
+      <p class="small" id="audit">Carregando proveniência…</p>
+      <div id="sources" class="small"></div>
+    </details>
+  </section>
+
+  <footer class="muted small">
+    <p id="disclaimer"></p>
+    <p>Fase 0 — página de teste da fundação verificável. Esta página não consulta nenhuma API no seu navegador; lê só o JSON auditado gerado em lote.</p>
+    <p>Projeto educacional aberto e gratuito. Não oferece diagnóstico, aconselhamento médico ou interpretação de exames e não coleta nem aceita envio de DNA de usuários. Dados de referência em GRCh38/hg38 derivados de NCBI/NLM (domínio público nos EUA; sem endosso governamental), Ensembl/EMBL-EBI (dados abertos sob os termos do EMBL-EBI, sem garantia) e UCSC Genome Browser (genome.ucsc.edu). Versões, datas de coleta e hashes estão na camada de auditoria acima.</p>
+    <p>Sobre o nome: aqui, “espacial” é o território e as coordenadas do DNA humano — não é astronomia nem a técnica laboratorial de transcriptômica espacial.</p>
+  </footer>
+</main>
+<script>
+async function loadData(){
+  for (const path of ["data/oca2_herc2.json", "../data/published/oca2_herc2.json"]){
+    try { const r = await fetch(path); if (r.ok) return await r.json(); } catch(e){}
+  }
+  throw new Error("JSON não encontrado");
+}
+const fmt = n => n.toLocaleString("pt-BR");
+loadData().then(doc => {
+  document.getElementById("trait").textContent = doc.trait.label_pt + " — o bairro genômico";
+  document.getElementById("disclaimer").textContent = doc.disclaimer_pt;
+  const symbols = Object.keys(doc.genes);
+  const starts = symbols.map(s => doc.genes[s].ensembl.start_1based_inclusive);
+  const ends = symbols.map(s => doc.genes[s].ensembl.end_1based_inclusive);
+  const min = Math.min(...starts), max = Math.max(...ends), span = max - min;
+  const W = 720, H = 46 + symbols.length * 44;
+  let svg = `<svg viewBox="0 0 ${W} ${H}" role="img">`;
+  symbols.forEach((s, i) => {
+    const g = doc.genes[s].ensembl;
+    const x = 10 + (g.start_1based_inclusive - min) / span * (W - 20);
+    const w = Math.max(4, (g.end_1based_inclusive - g.start_1based_inclusive) / span * (W - 20));
+    const y = 18 + i * 44;
+    svg += `<rect x="${x}" y="${y}" width="${w}" height="18" rx="4" fill="${i ? "#fbbf24" : "#7dd3fc"}"></rect>`;
+    svg += `<text x="${x}" y="${y - 4}" fill="#eef1ff" font-size="14" font-weight="600">${s}</text>`;
+  });
+  svg += `<text x="10" y="${H - 4}" fill="#aab3d6" font-size="12">escala: ${fmt(Math.round(span / 1000))} kb · ${doc.assembly} · cromossomo ${doc.genes[symbols[0]].ensembl.chromosome}</text></svg>`;
+  document.getElementById("map").innerHTML = svg;
+  document.getElementById("genes").innerHTML = symbols.map(s => {
+    const g = doc.genes[s];
+    return `<div class="gene"><strong>${s}</strong> <span class="muted">${g.ensembl.description || ""}</span><br>
+      <span class="small">Ensembl ${g.ensembl.ensembl_id}: chr${g.ensembl.chromosome}:${fmt(g.ensembl.start_1based_inclusive)}–${fmt(g.ensembl.end_1based_inclusive)} (${doc.assembly})<br>
+      NCBI Gene ${g.ncbi.ncbi_gene_id}: ${fmt(g.ncbi.start_1based_inclusive)}–${fmt(g.ncbi.end_1based_inclusive)} · UCSC: ${g.ucsc_ncbi_refseq.transcript_count} transcritos RefSeq na região</span></div>`;
+  }).join("");
+  document.getElementById("audit").textContent =
+    `JSON gerado em ${doc.generated_at_utc} · schema ${doc.schema_version} · assembly ${doc.assembly}. ` +
+    `Cruzamento Ensembl × NCBI: mesmo cromossomo, mesma fita e intervalos sobrepostos para ${doc.cross_checks.map(c => c.symbol).join(" e ")}.`;
+  document.getElementById("sources").innerHTML = "<p><strong>Fontes coletadas</strong></p>" + doc.sources.map(s =>
+    `<p>${s.database} — <a href="${s.query_url}">consulta</a> · coletado em ${s.retrieved_at_utc} · ${s.database_version}<br><code>sha256 ${s.response_sha256}</code></p>`).join("");
+}).catch(err => {
+  document.getElementById("trait").textContent = "Não foi possível carregar a ficha.";
+  document.getElementById("genes").textContent = String(err);
+});
+</script>
+</body>
+</html>
