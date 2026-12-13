@@ -36,3 +36,17 @@ python3 pipeline/validate.py
 python3 -m unittest discover -s tests -v
 python3 -m http.server --directory . 8000   # abrir /site/ no navegador
 ```
+
+
+## Estado (12/12/2026)
+
+Seis fichas no ar: cor dos olhos, lactase, coentro, cerume, altura e
+ancestralidade brasileira, com barra brasileira ABraOM/SABE nas fichas de
+variante. Fase 6 de consolidação em execução: 6A saneamento (precisão
+científica, ausência ≠ zero, denominadores, tradutor alelo→fenótipo,
+licenças de código × dados em DATA_LICENSES.md) e 6B zoom cromossômico
+com links permanentes. Promessa honesta: coordenadas e frequências são
+coletadas automaticamente de fontes identificadas com hash; valores de
+artigos são transcritos com referência e conferência documentadas;
+PMID/DOI conferido significa referência bibliográfica conferida, e a
+sustentação de cada afirmação passa por revisão editorial registrada.
