@@ -26,8 +26,12 @@
   .chips{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0}
   .chip{border:1px solid #26306b;border-radius:999px;padding:4px 12px;font-size:.88rem;background:#0b1230}
   .chip strong{color:var(--accent)}
-  button.chip{color:var(--text);cursor:pointer;font:inherit;min-height:44px}
+  button.chip{color:var(--ink);cursor:pointer;font:inherit;min-height:44px}
   button.chip[aria-pressed="true"]{background:var(--accent);color:#081026;font-weight:700}
+  .zoom-row{display:flex;align-items:center;gap:8px;margin:2px 0;font-size:12px}
+  .zoom-row>span:first-child{width:22px;text-align:right}
+  .zoom-bar{position:relative;display:inline-block;height:10px;background:#2a3358;border-radius:5px;min-width:30px}
+  .zoom-mark{position:absolute;top:-3px;width:16px;height:16px;margin-left:-8px;border-radius:50%;background:#f472b6;border:2px solid #0b1020;cursor:pointer;padding:0}
 </style>
 </head>
 <body>
@@ -39,8 +43,15 @@
   <nav class="chips" id="trait-picker" aria-label="Características do atlas"></nav>
 
   <section class="card">
+    <h2>O território inteiro — zoom cromossômico</h2>
+    <p class="small muted">Cada barra é um cromossomo (comprimento em GRCh38); cada ponto rosa é uma ficha deste atlas. Toque num ponto para abrir a ficha — cada ficha tem link próprio, compartilhável.</p>
+    <div id="zoom"></div>
+  </section>
+
+  <section class="card">
     <h2 id="trait">Carregando a ficha…</h2>
-    <p><strong>Onde atua?</strong> Abaixo, o bairro genômico da característica, desenhado só com dados coletados das bases públicas — nenhum número digitado à mão.</p>
+    <details><summary>Glossário rápido</summary><p class="small"><strong>Gene:</strong> trecho de DNA com função. <strong>Variante:</strong> diferença na sequência. <strong>Alelo:</strong> uma versão possível. <strong>Frequência do alelo:</strong> proporção de cópias da versão numa amostra — não é % de pessoas com a característica.</p></details>
+    <p><strong>Onde atua?</strong> Abaixo, o bairro genômico da característica, desenhado só com dados coletados das bases públicas — coordenadas e frequências coletadas das bases; valores de artigos são transcritos com referência e conferência documentadas.</p>
     <div id="map" aria-label="Mapa da região genômica"></div>
     <div id="genes"></div>
     <div id="claims-onde_atua"></div>
@@ -49,7 +60,8 @@
   <section class="card">
     <h2>Como funciona?</h2>
     <div id="claims-como_funciona"></div>
-    <h3>O interruptor em números auditados</h3>
+    <h3>A variante associada em números auditados</h3>
+    <p class="small" id="phenotype-note"></p>
     <p class="small muted" id="variant-note">Carregando a variante…</p>
     <div id="frequencies"></div>
   </section>
@@ -80,8 +92,8 @@
 
   <footer class="muted small">
     <p id="disclaimer"></p>
-    <p>Fase 5 — barra brasileira (ABraOM/SABE) e ficha Ancestralidade brasileira. Esta página não consulta nenhuma API no seu navegador; lê só o JSON auditado gerado em lote.</p>
-    <p>Projeto educacional aberto e gratuito. Não oferece diagnóstico, aconselhamento médico ou interpretação de exames e não coleta nem aceita envio de DNA de usuários. Dados de referência em GRCh38/hg38 derivados de NCBI/NLM (domínio público nos EUA; sem endosso governamental), Ensembl/EMBL-EBI (dados abertos sob os termos do EMBL-EBI, sem garantia) e UCSC Genome Browser (genome.ucsc.edu). Versões, datas de coleta e hashes estão na camada de auditoria acima.</p>
+    <p>Fase 6 — consolidação: saneamento e zoom cromossômico. Esta página não consulta nenhuma API no seu navegador; lê só o JSON auditado gerado em lote.</p>
+    <p>Projeto educacional aberto e gratuito. Não oferece diagnóstico, aconselhamento médico ou interpretação de exames e não coleta nem aceita envio de DNA de usuários. Dados de referência em GRCh38/hg38 derivados de NCBI/NLM (domínio público nos EUA; sem endosso governamental), Ensembl/EMBL-EBI (dados abertos sob os termos do EMBL-EBI, sem garantia) UCSC Genome Browser (genome.ucsc.edu) e ABraOM/SABE (USP; frequências agregadas de idosos paulistanos, uso acadêmico/educacional, citar Naslavsky et al., Nat Commun 2022; licença dos dados separada da do código — ver DATA_LICENSES.md no repositório). Versões, datas de coleta e hashes estão na camada de auditoria acima.</p>
     <p>Sobre o nome: aqui, “espacial” é o território e as coordenadas do DNA humano — não é astronomia nem a técnica laboratorial de transcriptômica espacial.</p>
   </footer>
 </main>
@@ -145,6 +157,7 @@ function renderAncestry(doc){
         `<div class="claim"><p>${c.text_pt}</p><p class="refs">${c.evidence.map(ev =>
           `<a href="${ev.url}">${ev.id_type} ${ev.identifier}</a> · ${ev.journal || ""} ${ev.pubdate || ""}`).join(" &nbsp;|&nbsp; ")}</p></div>`).join("");
   }
+  document.getElementById("phenotype-note").textContent = doc.phenotype_note_pt || "";
   document.getElementById("variant-note").textContent = "";
   document.getElementById("sources").innerHTML = (doc.sources || []).map(s =>
     `<li>${s.database} — <a href="${s.query_url}">${s.provenance_id}</a> · coletado em ${s.retrieved_at_utc.slice(0,10)} · sha256 ${s.response_sha256.slice(0,12)}…</li>`).join("");
@@ -187,15 +200,18 @@ function render(doc){
   for (const section of ["onde_atua", "como_funciona", "o_que_nao_vemos"]){
     document.getElementById("claims-" + section).innerHTML = renderClaims(section);
   }
+  document.getElementById("phenotype-note").textContent = doc.phenotype_note_pt || "";
   document.getElementById("variant-note").textContent =
     "Frequência da versão associada à característica, por ancestralidade. " +
     (((doc.variants || [])[0] || {}).frequency_source_note_pt || "");
   document.getElementById("frequencies").innerHTML = (doc.variants || []).map(v => {
-    const bars = v.frequencies_by_ancestry.filter(f => f.associated_allele_frequency > 0).slice(0, 6).map(f => {
+    const bars = v.frequencies_by_ancestry.map(f => {
+      if (f.associated_allele_frequency == null)
+        return `<div class="bar-row"><span>${f.population_label_pt}</span><strong>não reportado</strong><span class="bar"></span></div>`;
       const pct = f.associated_allele_frequency * 100;
       return `<div class="bar-row"><span>${f.population_label_pt}</span><strong>${pct.toLocaleString("pt-BR",{maximumFractionDigits:2})}%</strong>` +
         `<span class="bar"><i style="width:${Math.max(pct, .6)}%"></i></span></div>`;
-    }).join("");
+    }).join("") + `<p class="small muted">Grupos de referência do gnomAD (via Ensembl, sem denominador nesta fonte); barra verde: ABraOM/SABE, n=1.171 idosos paulistanos.</p>`;
     const br = v.brazilian_frequency;
     const brBar = br ? (br.observed && br.associated_allele_frequency != null
       ? `<div class="bar-row"><span><strong>${br.cohort_label_pt}</strong></span><strong>${(br.associated_allele_frequency*100).toLocaleString("pt-BR",{maximumFractionDigits:2})}%</strong><span class="bar"><i style="width:${Math.max(br.associated_allele_frequency*100,.6)}%;background:#4ade80"></i></span></div>`
@@ -226,6 +242,7 @@ function render(doc){
 }
 async function showTrait(locusId){
   const doc = await loadJson([`data/${locusId}.json`, `../data/published/${locusId}.json`]);
+  if (location.hash !== "#" + locusId) history.replaceState(null, "", "#" + locusId);
   render(doc);
   document.querySelectorAll("#trait-picker button").forEach(b =>
     b.setAttribute("aria-pressed", String(b.dataset.locus === locusId)));
@@ -236,7 +253,19 @@ loadJson(["data/index.json", "../data/published/index.json"]).then(index => {
     `<button class="chip" data-locus="${tr.locus_id}" aria-pressed="false">${tr.label_pt}</button>`).join("");
   picker.querySelectorAll("button").forEach(b =>
     b.addEventListener("click", () => showTrait(b.dataset.locus)));
-  return showTrait(index.traits[0].locus_id);
+  const lengths = index.chromosome_lengths || {};
+  const order = [...Array(22)].map((_, i) => String(i + 1)).concat(["X", "Y"]);
+  const maxLen = Math.max(...order.map(c => lengths[c] || 0), 1);
+  document.getElementById("zoom").innerHTML = order.filter(c => lengths[c]).map(c => {
+    const marks = index.traits.filter(tr => tr.chromosome === c).map(tr =>
+      `<button class="zoom-mark" data-locus="${tr.locus_id}" title="${tr.label_pt}" aria-label="${tr.label_pt}" style="left:${(tr.position_1based / lengths[c] * 100).toFixed(2)}%"></button>`).join("");
+    return `<div class="zoom-row"><span>${c}</span><span class="zoom-bar" style="width:${(lengths[c] / maxLen * 100).toFixed(1)}%">${marks}</span><span class="small muted">${Math.round(lengths[c] / 1e6)} Mb</span></div>`;
+  }).join("");
+  document.querySelectorAll(".zoom-mark").forEach(b =>
+    b.addEventListener("click", () => showTrait(b.dataset.locus)));
+  const fromHash = location.hash.slice(1);
+  const start = index.traits.some(tr => tr.locus_id === fromHash) ? fromHash : index.traits[0].locus_id;
+  return showTrait(start);
 }).catch(err => {
   document.getElementById("trait").textContent = "Não foi possível carregar a ficha.";
   document.getElementById("genes").textContent = String(err);
