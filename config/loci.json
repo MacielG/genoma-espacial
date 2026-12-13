@@ -111,7 +111,8 @@
           "associated_allele_reference_strand": "G",
           "associated_allele_opposite_strand": "C"
         }
-      ]
+      ],
+      "phenotype_note_pt": "A versão associada aumenta a chance de olhos azuis, mas cor dos olhos é oligogênica: outros genes decidem verdes e avelãs. Frequência do alelo não é % de pessoas de olhos azuis."
     },
     {
       "locus_id": "lct_mcm6",
@@ -234,7 +235,8 @@
             }
           ]
         }
-      ]
+      ],
+      "phenotype_note_pt": "Persistência da lactase é dominante: uma cópia já mantém a enzima ligada. Por isso % de pessoas persistentes é maior que % do alelo (ilustração: alelo a 25% ≈ 44% de pessoas com ao menos uma cópia, se a amostra fosse aleatória — aqui é só ilustração, não prevalência medida)."
     },
     {
       "locus_id": "or6a2_coentro",
@@ -288,7 +290,7 @@
           "claim_id": "efeito-pequeno",
           "section": "o_que_nao_vemos",
           "layer": 1,
-          "text_pt": "Contra-exemplo para guardar: aqui o interruptor explica pouco. A herdabilidade capturada por variantes comuns foi baixa no estudo, então cultura, exposição e hábito pesam muito — muita gente aprende a gostar de coentro.",
+          "text_pt": "Contra-exemplo para guardar: aqui a variante associada explica pouco. A herdabilidade capturada por variantes comuns foi baixa no estudo, então cultura, exposição e hábito pesam muito — muita gente aprende a gostar de coentro.",
           "evidence": [
             {
               "id_type": "DOI",
@@ -309,8 +311,22 @@
               "expected_title_contains": "cilantro preference"
             }
           ]
+        },
+        {
+          "claim_id": "candidato-or6a2",
+          "section": "o_que_nao_vemos",
+          "layer": 2,
+          "text_pt": "A variante associada fica dentro de OR10A2, num agrupamento de receptores olfatórios. OR6A2 é o candidato funcional favorito porque seu receptor reconhece aldeídos do coentro — mas não está demonstrado que esta variante altere OR6A2. E o gosto de sabão é sobretudo olfato retronasal, não língua.",
+          "evidence": [
+            {
+              "id_type": "DOI",
+              "identifier": "10.1186/2044-7248-1-22",
+              "expected_title_contains": "genetic variant near olfactory receptor genes"
+            }
+          ]
         }
-      ]
+      ],
+      "phenotype_note_pt": "Efeito pequeno: a variante inclina a percepção, não decide. Cultura e exposição ao coentro pesam mais que o alelo."
     },
     {
       "locus_id": "abcc11_cerume",
@@ -364,7 +380,7 @@
           "claim_id": "mesmo-interruptor-odor",
           "section": "o_que_nao_vemos",
           "layer": 1,
-          "text_pt": "O mesmo interruptor aparece em outro lugar do corpo: a versão do cerume molhado é a que permite formar o odor das axilas. Quem tem cerume seco tende a ter bem menos odor corporal.",
+          "text_pt": "A mesma variante aparece em outro lugar do corpo: a versão do cerume molhado é a que permite formar o odor das axilas. Quem tem cerume seco tende a ter bem menos odor corporal.",
           "evidence": [
             {
               "id_type": "PMID",
@@ -386,7 +402,8 @@
             }
           ]
         }
-      ]
+      ],
+      "phenotype_note_pt": "Cerume seco é recessivo: só com duas cópias. Alelo a 13,6% nos idosos paulistanos não significa 13,6% de cerume seco — seria ~1,9% se a amostra fosse aleatória (ilustração, não prevalência medida)."
     },
     {
       "locus_id": "gdf5_altura",
@@ -476,7 +493,8 @@
             }
           ]
         }
-      ]
+      ],
+      "phenotype_note_pt": "Um locus entre milhares: a frequência desta versão não diz a altura de ninguém."
     },
     {
       "locus_id": "ancestralidade_brasileira",
@@ -487,8 +505,8 @@
       "status": "Fase 5B — o genoma admisto que explica as outras fichas",
       "ancestry_estimates": [
         {
-          "label_pt": "DNA do Brasil (Science, 2025) — 2.723 genomas, cinco regiões",
-          "note_pt": "Média nacional do maior sequenciamento brasileiro até aqui; cada pessoa varia muito em torno dela.",
+          "label_pt": "DNA do Brasil (Science, 2025) — média entre os 2.723 participantes",
+          "note_pt": "Participantes de cinco regiões e comunidades diversas, recrutados por estudos diferentes: não é amostra censitária do país nem diretamente comparável à barra abaixo.",
           "components": [
             {
               "label_pt": "Europeia",
@@ -506,23 +524,27 @@
         },
         {
           "label_pt": "Idosos de São Paulo (SABE/ABraOM, 2022) — a amostra das barras verdes",
-          "note_pt": "São Paulo recebeu imigração europeia e asiática intensa; por isso difere da média nacional. É esta amostra, não o país, que aparece nas outras fichas.",
+          "note_pt": "São Paulo recebeu imigração europeia e asiática intensa. Médias com dispersão enorme entre indivíduos (desvio-padrão ao lado): não existe um brasileiro típico nestas barras.",
           "components": [
             {
               "label_pt": "Europeia",
-              "percent": 72.6
+              "percent": 72.6,
+              "sd_percent": 26.3
             },
             {
               "label_pt": "Africana",
-              "percent": 17.8
+              "percent": 17.8,
+              "sd_percent": 20.9
             },
             {
               "label_pt": "Indígena",
-              "percent": 6.7
+              "percent": 6.7,
+              "sd_percent": 6.6
             },
             {
               "label_pt": "Leste-asiática",
-              "percent": 2.8
+              "percent": 2.8,
+              "sd_percent": 16.2
             }
           ]
         }
@@ -558,7 +580,7 @@
           "claim_id": "cor-nao-preve",
           "section": "como_funciona",
           "layer": 1,
-          "text_pt": "No Brasil, cor autodeclarada não prevê ancestralidade genômica, nem o contrário: dentro de cada categoria de cor há uma dispersão enorme, e irmãos podem se declarar de cores diferentes.",
+          "text_pt": "Cor autodeclarada e ancestralidade genômica têm associação em médias de grupo, mas uma não estima a outra numa pessoa: dentro de cada categoria de cor a dispersão é enorme, as distribuições se sobrepõem e irmãos podem se declarar de cores diferentes.",
           "evidence": [
             {
               "id_type": "PMID",
