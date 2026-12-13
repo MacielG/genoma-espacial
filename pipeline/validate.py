@@ -80,7 +80,7 @@ def validate_doc(path):
             errors.append(f"frequências insuficientes: {variant.get('variant_id')}")
         for freq in freqs:
             value = freq.get("associated_allele_frequency")
-            if not isinstance(value, (int, float)) or not 0 <= value <= 1:
+            if value is not None and (not isinstance(value, (int, float)) or not 0 <= value <= 1):  # None = não reportado, ausência ≠ zero
                 errors.append(f"frequência inválida: {variant.get('variant_id')} {freq.get('population_code')}")
     gwas = doc.get("gwas")
     if gwas is not None and not (gwas.get("association_count", 0) > 0):

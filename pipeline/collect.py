@@ -29,12 +29,19 @@ def fetch_json(name, database, url, payload=None, pause=0.5, version=""):
     """Busca JSON, salva o bruto e registra a proveniência com hash."""
     time.sleep(pause)  # educado com os limites: NCBI 5/s, Ensembl ~15/s, UCSC ~1/s
     data = json.dumps(payload).encode() if payload is not None else None
-    req = urllib.request.Request(
-        url, data=data,
-        headers={"User-Agent": USER_AGENT, "Accept": "application/json",
-                 "Content-Type": "application/json"})
-    with urllib.request.urlopen(req, timeout=60) as resp:
-        raw = resp.read()
+    for attempt in range(5):
+        req = urllib.request.Request(
+            url, data=data,
+            headers={"User-Agent": USER_AGENT, "Accept": "application/json",
+                     "Content-Type": "application/json"})
+        try:
+            with urllib.request.urlopen(req, timeout=60) as resp:
+                raw = resp.read()
+            break
+        except Exception:
+            if attempt == 4:
+                raise
+            time.sleep(2 * (attempt + 1))
     RAW_DIR.mkdir(parents=True, exist_ok=True)
     raw_path = RAW_DIR / f"{name}.json"
     raw_path.write_bytes(raw)
@@ -360,7 +367,7 @@ def collect_one_variant(spec):
                 "allele_frequencies": alleles,
                 # G na fita de referência do GRCh38 = C na fita oposta,
                 # a letra citada em parte da literatura clássica.
-                "associated_allele_frequency": alleles.get(spec["associated_allele_reference_strand"], 0.0),
+                "associated_allele_frequency": alleles.get(spec["associated_allele_reference_strand"]),  # ausência ≠ zero
             })
     frequencies.sort(key=lambda f: -(f["associated_allele_frequency"] or 0))
     return {
@@ -554,6 +561,7 @@ def collect_trait(trait):
         "cross_checks": cross_check(ensembl, ncbi, ucsc),
         "variants": collect_variants(),
         "gwas": collect_gwas(),
+        "phenotype_note_pt": trait.get("phenotype_note_pt", ""),
         "claims": verify_claims(),
         "sources": SOURCES,
         "disclaimer_pt": "Atlas educacional — não é ferramenta diagnóstica nem orientação médica.",
@@ -568,8 +576,25 @@ def collect_trait(trait):
 
 def main():
     index = [collect_trait(trait) for trait in CONFIG["traits"]]
+    # Zoom cromossômico: comprimentos do assembly (payload já coletado) e
+    # posição de cada ficha, para o mapa do território inteiro.
+    lengths = {}
+    for raw in sorted(RAW_DIR.glob("*-ensembl-info-assembly.json")):
+        asm = json.loads(raw.read_text(encoding="utf-8"))
+        for region in asm.get("top_level_region", []):
+            if region.get("coord_system") == "chromosome":
+                lengths[str(region["name"])] = region["length"]
+        if lengths:
+            break
+    for entry in index:
+        doc = json.loads((OUT_DIR / f"{entry['locus_id']}.json").read_text(encoding="utf-8"))
+        variants = doc.get("variants") or []
+        if variants:
+            entry["chromosome"] = variants[0]["chromosome"]
+            entry["position_1based"] = variants[0]["position_1based"]
     (OUT_DIR / "index.json").write_text(
-        json.dumps({"traits": index}, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+        json.dumps({"traits": index, "chromosome_lengths": lengths},
+                   ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     print(f"OK: índice com {len(index)} características.")
     return 0
 
