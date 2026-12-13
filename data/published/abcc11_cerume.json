@@ -10,7 +10,7 @@
   },
   "assembly": "GRCh38",
   "coord_system": "1-based-inclusive",
-  "generated_at_utc": "2026-12-12T22:48:53.281336+00:00",
+  "generated_at_utc": "2026-12-13T00:29:26.010692+00:00",
   "genes": {
     "ABCC11": {
       "ensembl": {
@@ -291,8 +291,8 @@
           "population_code": "gnomADg:eas",
           "population_label_pt": "Leste-asiáticos",
           "allele_frequencies": {
-            "C": 0.1612,
-            "T": 0.8388
+            "T": 0.8388,
+            "C": 0.1612
           },
           "associated_allele_frequency": 0.8388
         },
@@ -300,8 +300,8 @@
           "population_code": "gnomADg:sas",
           "population_label_pt": "Sul-asiáticos",
           "allele_frequencies": {
-            "C": 0.5738,
-            "T": 0.4262
+            "T": 0.4262,
+            "C": 0.5738
           },
           "associated_allele_frequency": 0.4262
         },
@@ -336,8 +336,8 @@
           "population_code": "gnomADg:remaining",
           "population_label_pt": "Outros grupos",
           "allele_frequencies": {
-            "T": 0.1252,
-            "C": 0.8748
+            "C": 0.8748,
+            "T": 0.1252
           },
           "associated_allele_frequency": 0.1252
         },
@@ -345,8 +345,8 @@
           "population_code": "gnomADg:asj",
           "population_label_pt": "Judeus asquenazes",
           "allele_frequencies": {
-            "T": 0.1132,
-            "C": 0.8868
+            "C": 0.8868,
+            "T": 0.1132
           },
           "associated_allele_frequency": 0.1132
         },
@@ -354,8 +354,8 @@
           "population_code": "gnomADg:amr",
           "population_label_pt": "Latino-americanos (amostra admista)",
           "allele_frequencies": {
-            "C": 0.8875,
-            "T": 0.1125
+            "T": 0.1125,
+            "C": 0.8875
           },
           "associated_allele_frequency": 0.1125
         },
@@ -363,8 +363,8 @@
           "population_code": "gnomADg:mid",
           "population_label_pt": "Oriente Médio",
           "allele_frequencies": {
-            "C": 0.9252,
-            "T": 0.07483
+            "T": 0.07483,
+            "C": 0.9252
           },
           "associated_allele_frequency": 0.07483
         },
@@ -372,8 +372,8 @@
           "population_code": "gnomADg:afr",
           "population_label_pt": "Africanos",
           "allele_frequencies": {
-            "T": 0.02848,
-            "C": 0.9715
+            "C": 0.9715,
+            "T": 0.02848
           },
           "associated_allele_frequency": 0.02848
         }
@@ -382,6 +382,7 @@
     }
   ],
   "gwas": null,
+  "phenotype_note_pt": "Cerume seco é recessivo: só com duas cópias. Alelo a 13,6% nos idosos paulistanos não significa 13,6% de cerume seco — seria ~1,9% se a amostra fosse aleatória (ilustração, não prevalência medida).",
   "claims": [
     {
       "claim_id": "um-transportador-decide",
@@ -397,7 +398,7 @@
           "pubdate": "2006 Mar",
           "url": "https://pubmed.ncbi.nlm.nih.gov/16444273/",
           "verified_via": "NCBI PubMed E-utilities esummary (título conferido)",
-          "verified_at_utc": "2026-12-12T22:49:02.334304+00:00"
+          "verified_at_utc": "2026-12-13T00:29:33.982730+00:00"
         }
       ]
     },
@@ -415,7 +416,7 @@
           "pubdate": "2006 Mar",
           "url": "https://pubmed.ncbi.nlm.nih.gov/16444273/",
           "verified_via": "NCBI PubMed E-utilities esummary (título conferido)",
-          "verified_at_utc": "2026-12-12T22:49:02.334304+00:00"
+          "verified_at_utc": "2026-12-13T00:29:33.982730+00:00"
         }
       ]
     },
@@ -423,7 +424,7 @@
       "claim_id": "mesmo-interruptor-odor",
       "section": "o_que_nao_vemos",
       "layer": 1,
-      "text_pt": "O mesmo interruptor aparece em outro lugar do corpo: a versão do cerume molhado é a que permite formar o odor das axilas. Quem tem cerume seco tende a ter bem menos odor corporal.",
+      "text_pt": "A mesma variante aparece em outro lugar do corpo: a versão do cerume molhado é a que permite formar o odor das axilas. Quem tem cerume seco tende a ter bem menos odor corporal.",
       "evidence": [
         {
           "id_type": "PMID",
@@ -433,7 +434,7 @@
           "pubdate": "2010 Feb",
           "url": "https://pubmed.ncbi.nlm.nih.gov/19710689/",
           "verified_via": "NCBI PubMed E-utilities esummary (título conferido)",
-          "verified_at_utc": "2026-12-12T22:49:02.334304+00:00"
+          "verified_at_utc": "2026-12-13T00:29:33.982730+00:00"
         }
       ]
     },
@@ -451,7 +452,7 @@
           "pubdate": "2006 Mar",
           "url": "https://pubmed.ncbi.nlm.nih.gov/16444273/",
           "verified_via": "NCBI PubMed E-utilities esummary (título conferido)",
-          "verified_at_utc": "2026-12-12T22:49:02.334304+00:00"
+          "verified_at_utc": "2026-12-13T00:29:33.982730+00:00"
         }
       ]
     }
@@ -461,7 +462,7 @@
       "provenance_id": "abcc11_cerume-ensembl-info-data",
       "database": "Ensembl REST",
       "query_url": "https://rest.ensembl.org/info/data/?content-type=application/json",
-      "retrieved_at_utc": "2026-12-12T22:48:13.652871+00:00",
+      "retrieved_at_utc": "2026-12-13T00:29:01.899591+00:00",
       "response_sha256": "86e87c46ae1a424702676493d024d0508ce60f6c951b0b2803ce10269e09c20c",
       "raw_file": "data/raw/abcc11_cerume-ensembl-info-data.json",
       "database_version": "versão não retornada neste endpoint; vale a data da coleta",
@@ -472,8 +473,8 @@
       "provenance_id": "abcc11_cerume-ensembl-info-assembly",
       "database": "Ensembl REST",
       "query_url": "https://rest.ensembl.org/info/assembly/homo_sapiens?content-type=application/json",
-      "retrieved_at_utc": "2026-12-12T22:48:14.983268+00:00",
-      "response_sha256": "8a3550ee13afbe6fce64d03b267b1281916dfadd8794d6d46267c94b085f4c3e",
+      "retrieved_at_utc": "2026-12-13T00:29:11.561183+00:00",
+      "response_sha256": "d5333a7ac9061cb454b55d54b493648a0cd87c67abddee9fd42eb1125fbf58ac",
       "raw_file": "data/raw/abcc11_cerume-ensembl-info-assembly.json",
       "database_version": "Ensembl release 116",
       "assembly": "GRCh38",
@@ -483,8 +484,8 @@
       "provenance_id": "abcc11_cerume-ensembl-lookup-symbol",
       "database": "Ensembl REST",
       "query_url": "https://rest.ensembl.org/lookup/symbol/homo_sapiens",
-      "retrieved_at_utc": "2026-12-12T22:48:40.714610+00:00",
-      "response_sha256": "990cfff35c6d5451ef7867c12115083c5da29f5e0ac45d1dab86f662265130a5",
+      "retrieved_at_utc": "2026-12-13T00:29:14.069099+00:00",
+      "response_sha256": "a9dbf75b0695bb830bce937f1b01ea174382feb1054532ca615dc9833e7c137e",
       "raw_file": "data/raw/abcc11_cerume-ensembl-lookup-symbol.json",
       "database_version": "Ensembl release 116",
       "assembly": "GRCh38",
@@ -494,7 +495,7 @@
       "provenance_id": "abcc11_cerume-ncbi-datasets-abcc11",
       "database": "NCBI Datasets v2",
       "query_url": "https://api.ncbi.nlm.nih.gov/datasets/v2/gene/symbol/ABCC11/taxon/human",
-      "retrieved_at_utc": "2026-12-12T22:48:41.970235+00:00",
+      "retrieved_at_utc": "2026-12-13T00:29:15.264013+00:00",
       "response_sha256": "82e42ebac9bf6f5cc28c6d856075a7d7f9c0677fb71700a6eecb2138670f46dd",
       "raw_file": "data/raw/abcc11_cerume-ncbi-datasets-abcc11.json",
       "database_version": "anotação GCF_000001405.40-RS_2026_11 (GRCh38.p14, 2026-11-07)",
@@ -505,7 +506,7 @@
       "provenance_id": "abcc11_cerume-ncbi-datasets-lonp2",
       "database": "NCBI Datasets v2",
       "query_url": "https://api.ncbi.nlm.nih.gov/datasets/v2/gene/symbol/LONP2/taxon/human",
-      "retrieved_at_utc": "2026-12-12T22:48:43.116781+00:00",
+      "retrieved_at_utc": "2026-12-13T00:29:16.957809+00:00",
       "response_sha256": "1b52daa51411e4292212ebde67a064c1478cd460954f1fa493a33a76226d79d9",
       "raw_file": "data/raw/abcc11_cerume-ncbi-datasets-lonp2.json",
       "database_version": "anotação GCF_000001405.40-RS_2026_11 (GRCh38.p14, 2026-11-07)",
@@ -516,8 +517,8 @@
       "provenance_id": "abcc11_cerume-ensembl-xrefs-abcc11",
       "database": "Ensembl REST",
       "query_url": "https://rest.ensembl.org/xrefs/id/ENSG00000121270?content-type=application/json",
-      "retrieved_at_utc": "2026-12-12T22:48:45.402755+00:00",
-      "response_sha256": "c16f6656171d5aaf130ebbf3984b580c8071a31b6789ec9cf048516c017b97a8",
+      "retrieved_at_utc": "2026-12-13T00:29:19.459214+00:00",
+      "response_sha256": "9002e6d77c2949989d9d85ea505b2d2c13f57300f67dd467ccb2b84c431d6f6f",
       "raw_file": "data/raw/abcc11_cerume-ensembl-xrefs-abcc11.json",
       "database_version": "versão não retornada neste endpoint; vale a data da coleta",
       "assembly": "GRCh38",
@@ -527,8 +528,8 @@
       "provenance_id": "abcc11_cerume-ensembl-xrefs-lonp2",
       "database": "Ensembl REST",
       "query_url": "https://rest.ensembl.org/xrefs/id/ENSG00000102910?content-type=application/json",
-      "retrieved_at_utc": "2026-12-12T22:48:51.030672+00:00",
-      "response_sha256": "18716dfeebda651700f78304474795662fcd258cdcc324269d240ab93407127f",
+      "retrieved_at_utc": "2026-12-13T00:29:24.018581+00:00",
+      "response_sha256": "28e17df6b75bfae054d7ca5eee93ded38b7bffa0a01f31fc214ef19b819187df",
       "raw_file": "data/raw/abcc11_cerume-ensembl-xrefs-lonp2.json",
       "database_version": "versão não retornada neste endpoint; vale a data da coleta",
       "assembly": "GRCh38",
@@ -538,8 +539,8 @@
       "provenance_id": "abcc11_cerume-ucsc-ncbirefseq",
       "database": "UCSC Genome Browser REST",
       "query_url": "https://api.genome.ucsc.edu/getData/track?genome=hg38&track=ncbiRefSeq&chrom=chr16&start=48165772&end=48363122&maxItemsOutput=10000",
-      "retrieved_at_utc": "2026-12-12T22:48:53.280843+00:00",
-      "response_sha256": "68d3ecd26a53cd97e8442cd63cc1c758a675f7ad19cc484063e6ef048c2c093c",
+      "retrieved_at_utc": "2026-12-13T00:29:26.010191+00:00",
+      "response_sha256": "16697fcc5df253c65f965c5c5b11d71a327cfe5ac38b6949c8e4061040e72a24",
       "raw_file": "data/raw/abcc11_cerume-ucsc-ncbirefseq.json",
       "database_version": "hg38, trilha ncbiRefSeq (RefSeq público); dataTime retornado: 2025-08-13T08:30:38",
       "assembly": "GRCh38",
@@ -549,8 +550,8 @@
       "provenance_id": "abcc11_cerume-ensembl-variation-rs17822931",
       "database": "Ensembl REST",
       "query_url": "https://rest.ensembl.org/variation/human/rs17822931?content-type=application/json;pops=1",
-      "retrieved_at_utc": "2026-12-12T22:49:00.161042+00:00",
-      "response_sha256": "c371e7312415238e1e5827c20888d8b55618b5125e21beb59b50d9b25aed0da7",
+      "retrieved_at_utc": "2026-12-13T00:29:31.672970+00:00",
+      "response_sha256": "61bc1c645ee096918ec11f7502ea54b832d9c115fb68a76e247c652a4beda9ee",
       "raw_file": "data/raw/abcc11_cerume-ensembl-variation-rs17822931.json",
       "database_version": "versão não retornada neste endpoint; vale a data da coleta",
       "assembly": "GRCh38",
@@ -560,18 +561,18 @@
       "provenance_id": "abcc11_cerume-abraom-rs17822931",
       "database": "ABraOM via UCSC Genome Browser (trilha varFreqs)",
       "query_url": "https://hgdownload.soe.ucsc.edu/gbdb/hg38/varFreqs/abraom/abraom.vcf.gz",
-      "retrieved_at_utc": "2026-12-12T22:49:01.230616+00:00",
+      "retrieved_at_utc": "2026-12-13T00:29:32.640998+00:00",
       "database_version": "SABE-WGS-1171; uso acadêmico, citar Naslavsky et al. Nat Commun 2022",
+      "assembly": "GRCh38",
       "method": "consulta tabix por intervalo (range request), extrato auditado",
       "raw_file": "data/raw/abcc11_cerume-abraom-rs17822931.json",
-      "response_sha256": "7e48ed576a8b4b5c1046e6fd87e34c3f084258390de17c5d1b81f9c4f6f8c248",
-      "assembly": "GRCh38"
+      "response_sha256": "7e48ed576a8b4b5c1046e6fd87e34c3f084258390de17c5d1b81f9c4f6f8c248"
     },
     {
       "provenance_id": "abcc11_cerume-pubmed-claims",
       "database": "NCBI PubMed E-utilities",
       "query_url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esummary.fcgi?db=pubmed&id=16444273%2C19710689&retmode=json&tool=genoma_espacial",
-      "retrieved_at_utc": "2026-12-12T22:49:02.334007+00:00",
+      "retrieved_at_utc": "2026-12-13T00:29:33.982412+00:00",
       "response_sha256": "2fb8f73a2535f3e92e69477845dfdaeb08e0b57db5cea72034e29226ca4ea0e5",
       "raw_file": "data/raw/abcc11_cerume-pubmed-claims.json",
       "database_version": "metadados bibliográficos; sem republicar resumos",

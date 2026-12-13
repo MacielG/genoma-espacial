@@ -4,31 +4,41 @@
       "locus_id": "oca2_herc2",
       "trait_id": "eye-color",
       "label_pt": "Cor dos olhos",
-      "file": "data/oca2_herc2.json"
+      "file": "data/oca2_herc2.json",
+      "chromosome": "15",
+      "position_1based": 28120472
     },
     {
       "locus_id": "lct_mcm6",
       "trait_id": "lactase-persistence",
       "label_pt": "Persistência da lactase",
-      "file": "data/lct_mcm6.json"
+      "file": "data/lct_mcm6.json",
+      "chromosome": "2",
+      "position_1based": 135851076
     },
     {
       "locus_id": "or6a2_coentro",
       "trait_id": "cilantro-soap",
       "label_pt": "Coentro com gosto de sabão",
-      "file": "data/or6a2_coentro.json"
+      "file": "data/or6a2_coentro.json",
+      "chromosome": "11",
+      "position_1based": 6868417
     },
     {
       "locus_id": "abcc11_cerume",
       "trait_id": "earwax-type",
       "label_pt": "Cerume seco ou molhado",
-      "file": "data/abcc11_cerume.json"
+      "file": "data/abcc11_cerume.json",
+      "chromosome": "16",
+      "position_1based": 48224287
     },
     {
       "locus_id": "gdf5_altura",
       "trait_id": "body-height",
       "label_pt": "Altura",
-      "file": "data/gdf5_altura.json"
+      "file": "data/gdf5_altura.json",
+      "chromosome": "20",
+      "position_1based": 35437976
     },
     {
       "locus_id": "ancestralidade_brasileira",
@@ -36,5 +46,32 @@
       "label_pt": "Ancestralidade brasileira",
       "file": "data/ancestralidade_brasileira.json"
     }
-  ]
+  ],
+  "chromosome_lengths": {
+    "Y": 57227415,
+    "20": 64444167,
+    "X": 156040895,
+    "13": 114364328,
+    "22": 50818468,
+    "10": 133797422,
+    "6": 170805979,
+    "19": 58617616,
+    "14": 107043718,
+    "18": 80373285,
+    "2": 242193529,
+    "4": 190214555,
+    "21": 46709983,
+    "9": 138394717,
+    "11": 135086622,
+    "17": 83257441,
+    "8": 145138636,
+    "7": 159345973,
+    "15": 101991189,
+    "12": 133275309,
+    "1": 248956422,
+    "16": 90338345,
+    "5": 181538259,
+    "3": 198295559,
+    "MT": 16569
+  }
 }

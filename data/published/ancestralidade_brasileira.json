@@ -11,15 +11,15 @@
   },
   "assembly": "GRCh38",
   "coord_system": "1-based-inclusive",
-  "generated_at_utc": "2026-12-12T23:34:30.936107+00:00",
+  "generated_at_utc": "2026-12-13T00:33:38.964694+00:00",
   "genes": {},
   "cross_checks": [],
   "variants": [],
   "gwas": null,
   "ancestry_estimates": [
     {
-      "label_pt": "DNA do Brasil (Science, 2025) — 2.723 genomas, cinco regiões",
-      "note_pt": "Média nacional do maior sequenciamento brasileiro até aqui; cada pessoa varia muito em torno dela.",
+      "label_pt": "DNA do Brasil (Science, 2025) — média entre os 2.723 participantes",
+      "note_pt": "Participantes de cinco regiões e comunidades diversas, recrutados por estudos diferentes: não é amostra censitária do país nem diretamente comparável à barra abaixo.",
       "components": [
         {
           "label_pt": "Europeia",
@@ -37,23 +37,27 @@
     },
     {
       "label_pt": "Idosos de São Paulo (SABE/ABraOM, 2022) — a amostra das barras verdes",
-      "note_pt": "São Paulo recebeu imigração europeia e asiática intensa; por isso difere da média nacional. É esta amostra, não o país, que aparece nas outras fichas.",
+      "note_pt": "São Paulo recebeu imigração europeia e asiática intensa. Médias com dispersão enorme entre indivíduos (desvio-padrão ao lado): não existe um brasileiro típico nestas barras.",
       "components": [
         {
           "label_pt": "Europeia",
-          "percent": 72.6
+          "percent": 72.6,
+          "sd_percent": 26.3
         },
         {
           "label_pt": "Africana",
-          "percent": 17.8
+          "percent": 17.8,
+          "sd_percent": 20.9
         },
         {
           "label_pt": "Indígena",
-          "percent": 6.7
+          "percent": 6.7,
+          "sd_percent": 6.6
         },
         {
           "label_pt": "Leste-asiática",
-          "percent": 2.8
+          "percent": 2.8,
+          "sd_percent": 16.2
         }
       ]
     }
@@ -73,7 +77,7 @@
           "pubdate": "2025",
           "url": "https://doi.org/10.1126/science.adl3564",
           "verified_via": "Crossref REST (título conferido)",
-          "verified_at_utc": "2026-12-12T23:34:32.102700+00:00"
+          "verified_at_utc": "2026-12-13T00:33:40.312910+00:00"
         }
       ]
     },
@@ -91,7 +95,7 @@
           "pubdate": "2025",
           "url": "https://doi.org/10.1126/science.adl3564",
           "verified_via": "Crossref REST (título conferido)",
-          "verified_at_utc": "2026-12-12T23:34:33.234768+00:00"
+          "verified_at_utc": "2026-12-13T00:33:41.478677+00:00"
         }
       ]
     },
@@ -99,7 +103,7 @@
       "claim_id": "cor-nao-preve",
       "section": "como_funciona",
       "layer": 1,
-      "text_pt": "No Brasil, cor autodeclarada não prevê ancestralidade genômica, nem o contrário: dentro de cada categoria de cor há uma dispersão enorme, e irmãos podem se declarar de cores diferentes.",
+      "text_pt": "Cor autodeclarada e ancestralidade genômica têm associação em médias de grupo, mas uma não estima a outra numa pessoa: dentro de cada categoria de cor a dispersão é enorme, as distribuições se sobrepõem e irmãos podem se declarar de cores diferentes.",
       "evidence": [
         {
           "id_type": "PMID",
@@ -109,7 +113,7 @@
           "pubdate": "2011 Feb 16",
           "url": "https://pubmed.ncbi.nlm.nih.gov/21359226/",
           "verified_via": "NCBI PubMed E-utilities esummary (título conferido)",
-          "verified_at_utc": "2026-12-12T23:34:37.009812+00:00"
+          "verified_at_utc": "2026-12-13T00:33:44.862691+00:00"
         }
       ]
     },
@@ -127,7 +131,7 @@
           "pubdate": "2022",
           "url": "https://doi.org/10.1038/s41467-022-28648-3",
           "verified_via": "Crossref REST (título conferido)",
-          "verified_at_utc": "2026-12-12T23:34:34.803907+00:00"
+          "verified_at_utc": "2026-12-13T00:33:42.798006+00:00"
         }
       ]
     },
@@ -145,7 +149,7 @@
           "pubdate": "2022",
           "url": "https://doi.org/10.1038/s41467-022-28648-3",
           "verified_via": "Crossref REST (título conferido)",
-          "verified_at_utc": "2026-12-12T23:34:35.880332+00:00"
+          "verified_at_utc": "2026-12-13T00:33:43.822004+00:00"
         }
       ]
     }
@@ -155,7 +159,7 @@
       "provenance_id": "ancestralidade_brasileira-crossref-science.adl3564",
       "database": "Crossref REST",
       "query_url": "https://api.crossref.org/works/10.1126%2Fscience.adl3564",
-      "retrieved_at_utc": "2026-12-12T23:34:32.101846+00:00",
+      "retrieved_at_utc": "2026-12-13T00:33:40.312345+00:00",
       "response_sha256": "f9e3ab0d09c4cd3c7979ef2338665d1cb7f7f1c05e195d63c3a846e2471cedb0",
       "raw_file": "data/raw/ancestralidade_brasileira-crossref-science.adl3564.json",
       "database_version": "metadados bibliográficos; sem republicar resumos",
@@ -166,7 +170,7 @@
       "provenance_id": "ancestralidade_brasileira-crossref-science.adl3564",
       "database": "Crossref REST",
       "query_url": "https://api.crossref.org/works/10.1126%2Fscience.adl3564",
-      "retrieved_at_utc": "2026-12-12T23:34:33.234024+00:00",
+      "retrieved_at_utc": "2026-12-13T00:33:41.478069+00:00",
       "response_sha256": "f9e3ab0d09c4cd3c7979ef2338665d1cb7f7f1c05e195d63c3a846e2471cedb0",
       "raw_file": "data/raw/ancestralidade_brasileira-crossref-science.adl3564.json",
       "database_version": "metadados bibliográficos; sem republicar resumos",
@@ -177,7 +181,7 @@
       "provenance_id": "ancestralidade_brasileira-crossref-s41467-022-28648-3",
       "database": "Crossref REST",
       "query_url": "https://api.crossref.org/works/10.1038%2Fs41467-022-28648-3",
-      "retrieved_at_utc": "2026-12-12T23:34:34.803124+00:00",
+      "retrieved_at_utc": "2026-12-13T00:33:42.796012+00:00",
       "response_sha256": "b9bf0900505a5b77f865983d1f3a7f5bd74bd4fa96f770b53da4fcb1d374ba13",
       "raw_file": "data/raw/ancestralidade_brasileira-crossref-s41467-022-28648-3.json",
       "database_version": "metadados bibliográficos; sem republicar resumos",
@@ -188,7 +192,7 @@
       "provenance_id": "ancestralidade_brasileira-crossref-s41467-022-28648-3",
       "database": "Crossref REST",
       "query_url": "https://api.crossref.org/works/10.1038%2Fs41467-022-28648-3",
-      "retrieved_at_utc": "2026-12-12T23:34:35.879516+00:00",
+      "retrieved_at_utc": "2026-12-13T00:33:43.821278+00:00",
       "response_sha256": "b9bf0900505a5b77f865983d1f3a7f5bd74bd4fa96f770b53da4fcb1d374ba13",
       "raw_file": "data/raw/ancestralidade_brasileira-crossref-s41467-022-28648-3.json",
       "database_version": "metadados bibliográficos; sem republicar resumos",
@@ -199,7 +203,7 @@
       "provenance_id": "ancestralidade_brasileira-pubmed-claims",
       "database": "NCBI PubMed E-utilities",
       "query_url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esummary.fcgi?db=pubmed&id=21359226&retmode=json&tool=genoma_espacial",
-      "retrieved_at_utc": "2026-12-12T23:34:37.009544+00:00",
+      "retrieved_at_utc": "2026-12-13T00:33:44.862388+00:00",
       "response_sha256": "ed6039196b715a290c6188bc8d20d077ef07d7c6c458f25a293accb8867929b8",
       "raw_file": "data/raw/ancestralidade_brasileira-pubmed-claims.json",
       "database_version": "metadados bibliográficos; sem republicar resumos",
