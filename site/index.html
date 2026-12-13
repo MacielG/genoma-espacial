@@ -143,7 +143,7 @@ function renderAncestry(doc){
     const segs = est.components.map(c =>
       `<span style="display:inline-block;height:26px;width:${c.percent}%;background:${colors[c.label_pt]||"#aab3d6"}" title="${c.label_pt} ${c.percent}%"></span>`).join("");
     const legend = est.components.map(c =>
-      `<span style="color:${colors[c.label_pt]||"#aab3d6"}">■</span> ${c.label_pt} ${String(c.percent).replace(".",",")}%`).join(" · ");
+      `<span style="color:${colors[c.label_pt]||"#aab3d6"}">■</span> ${c.label_pt} ${String(c.percent).replace(".",",")}%${c.sd_percent ? " ±" + String(c.sd_percent).replace(".",",") : ""}`).join(" · ");
     return `<h4>${est.label_pt}</h4><div style="border-radius:8px;overflow:hidden;line-height:0">${segs}</div><p class="small">${legend}</p><p class="small muted">${est.note_pt}</p>`;
   }).join("");
   document.getElementById("genes").innerHTML =
